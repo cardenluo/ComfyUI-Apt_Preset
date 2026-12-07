@@ -12510,7 +12510,49 @@
   },
 
 
+"text_Prompt_library": {
+    "display_name": "text_提示词库",
+   "inputs": {
+      "text_type": {"name": "类型" },
+      "template": {"name": "模板" }},    
+    "outputs": { "0": { "name": "提示词"} } 
+   },
 
+
+"fx_KandinskySR": {
+    "display_name": "fx_Kandinsky超分",
+    "inputs": {
+      "unet_name": {
+        "name": "UNet名称"
+      },
+      "vae_name": {
+        "name": "VAE"
+      },
+      "image": {
+        "name": "图像"
+      },
+      "upscale_by": {
+        "name": "放大倍数"
+      },
+      "creativity": {
+        "name": "创意度"
+      },
+      "precision": {
+        "name": "精度"
+      },
+      "residual_dtype": {
+        "name": "残差数据类型"
+      },
+      "band_px": {
+        "name": "分块像素"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      }
+    }
+  },
 
   "csv_write_data": {
     "display_name": "CSV_写入数据",
@@ -12534,7 +12576,7 @@
       }
     }
   }
-    }  
+    } 
 
 
     

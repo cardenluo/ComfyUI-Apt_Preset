@@ -50,7 +50,6 @@ def handle_execute(class_type, last_node_id, prompt_id, server, unique_id, node_
 
         end_vram = get_peak_memory()
         vram_used = end_vram - start_vram
-        print(f"end_vram - start_vram: {end_vram} - {start_vram} = {vram_used}")
         if server.client_id is not None and last_node_id != server.last_node_id:
             data = {"node": unique_id, "prompt_id": prompt_id, "execution_time": int(execution_time * 1000),
                     "vram_used": vram_used, "class_type": class_type}
@@ -62,7 +61,6 @@ def handle_execute(class_type, last_node_id, prompt_id, server, unique_id, node_
                 data,
                 server.client_id
             )
-        print(f"#{unique_id} [{class_type}]: {execution_time:.2f}s - vram {vram_used}b")
 
 
 # We avoid monkeypatching at import time because new ComfyUI versions

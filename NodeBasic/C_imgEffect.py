@@ -1227,6 +1227,7 @@ class lay_images_free_layout:   # 废除
 
 
 
+
 class lay_image_grid_note:
     @classmethod
     def INPUT_TYPES(cls) -> dict[str, t.Any]:

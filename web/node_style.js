@@ -42,6 +42,7 @@ app.registerExtension({
             nodeData.name.startsWith('create_') ||
             nodeData.name.startsWith('sch_') ||
             nodeData.name.startsWith('AI_') ||
+            nodeData.name.startsWith('fx_') ||
             nodeData.name.startsWith('flow_') ||
             nodeData.name.startsWith('AD_')||
             nodeData.name.startsWith('Coordinate_')||

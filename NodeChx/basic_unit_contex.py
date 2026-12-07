@@ -198,6 +198,15 @@ class UC_edit(Data_basic):
 
     def sample(self, context, model=None, latent=None, latent_image=None,
                latent_mask=None, pos="", neg=""):
+        if latent_image is not None:
+            vae = context.get("vae")
+            if vae is None:
+                raise ValueError("UC_edit needs VAE in context to encode latent_image")
+            latent = VAEEncode().encode(vae, latent_image)[0]
+            if latent_mask is not None:
+                latent = self.set_latent_mask2(latent, latent_mask)
+            context = new_context(context, latent=latent, images=latent_image, mask=latent_mask)
+            latent_image = None
         result = super().sample(
             context, model=model, latent=latent, latent_image=latent_image,
             latent_mask=latent_mask,

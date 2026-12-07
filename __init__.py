@@ -40,6 +40,7 @@ from .NodeBasic.C_imgEffect import Image_effect_Load
 
 from .NodeBasic.C_type import *
 from .NodeExcel.ExcelOP import *
+from .NodeExcel.text_roles_template import text_Prompt_library
 from .NodeExcel.AIagent import *
 from .NodeExcel.AI_Qwen_skill import AI_Qwen_skill
 from .NodeExcel.doubao_web_node import *
@@ -56,6 +57,7 @@ from .NodeChx.sum_text_yaml import *
 from .NodeChx.edit_imge import*
 from .NodeChx.Qwen_Image2 import sum_QwenImage2, sum_qwenImage21, sum_H3ImageEdit
 from .NodeChx.execution_time import ExecutionTime
+from .NodeChx.KandinskySR.KandinskySR import fx_KandinskySR
 
 from .NodeBasic.minimaxH3 import *
 from .NodeBasic.selflift_h3 import AD_selfliftH3_Sampler
@@ -75,7 +77,6 @@ from .NodeBasic.C_test import *
 
 
 NODE_CLASS_MAPPINGS= {
-
 
 
 
@@ -547,6 +548,9 @@ NODE_CLASS_MAPPINGS= {
 
 
 
+"fx_KandinskySR": fx_KandinskySR,
+
+
 
 #-----------------mask----------------------
 
@@ -579,13 +583,9 @@ NODE_CLASS_MAPPINGS= {
 
 #----------prompt----------------
 
-"excel_qwen_artistic":excel_qwen_artistic,    #N------------     
 
 
-"excel_VedioPrompt":excel_VedioPrompt,       #N------------
-"excel_roles":excel_roles,   
-"excel_Prompter":excel_Prompter,       
-"excel_Qwen_camera": excel_Qwen_camera,
+#"excel_Prompter":excel_Prompter,       
 "excel_row_diff":excel_row_diff,
 "excel_column_diff":excel_column_diff,         
 "excel_insert_image_easy":excel_insert_image_easy,
@@ -595,9 +595,9 @@ NODE_CLASS_MAPPINGS= {
 
 
 
-
+"text_Prompt_library": text_Prompt_library,
 "text_sum": text_sum,#web
-"text_sum_edit": text_sum_edit,
+#"text_sum_edit": text_sum_edit,
 "text_converter":text_converter, 
 "text_filter":text_filter,  
 "text_Splitter":text_Splitter,
@@ -676,7 +676,7 @@ NODE_CLASS_MAPPINGS= {
 "flow_stage_odd_even_hold":flow_stage_odd_even_hold,
 "flow_forStart": flow_forStart,
 "flow_forEnd": flow_forEnd,
-"flow_sch_control":flow_sch_control,    #    CATEGORY = "Apt_Preset/flow/other"
+"flow_sch_control":flow_sch_control,      #  CATEGORY = "Apt_Preset/flow/other"
 "flow_whileStart": flow_whileStart,
 "flow_whileEnd": flow_whileEnd,
 
@@ -687,8 +687,7 @@ NODE_CLASS_MAPPINGS= {
 #----------------------外部导入节点-register-----------------------
 
 "InputShareNode": InputShareNode,
-"flow_createbatch": flow_createbatch,  #    CATEGORY = "Apt_Preset/stack/register"
-
+"flow_createbatch": flow_createbatch,      # CATEGORY = "Apt_Preset/stack/register"
 "Easy_QwenEdit2509": Easy_QwenEdit2509,
 
 #----------------------外部导入节点-----------------------
@@ -701,11 +700,8 @@ NODE_CLASS_MAPPINGS= {
 "flow_QueueTrigger":flow_QueueTrigger,
 
 
-
 "IO_EasyMark": IO_EasyMark,
- #(Deprecated) #TITLE = "load_FLUX (Deprecated)"    CATEGORY = "Apt_Preset/🚫Deprecated/🚫"
 "Image_Resize2": Image_Resize2,#(Deprecated)
-
 
 "Data_sampleData": Data_sampleData,#(Deprecated)
 "Data_presetData":Data_presetData,#(Deprecated)
@@ -716,12 +712,12 @@ NODE_CLASS_MAPPINGS= {
 "img_effect_Liquify": img_effect_Liquify,#(Deprecated)
 
 
-
 "load_Nanchaku":load_Nanchaku,
 "load_GGUF": UnetLoaderGGUF2,
 
-#------------------------隐藏节点-------------------------
 
+#------------------------隐藏节点-------------------------
+#(Deprecated) TITLE = "load_FLUX (Deprecated)"    CATEGORY = "Apt_Preset/🚫Deprecated/🚫"
 #"sum_stack_Wan": sum_stack_Wan,
 #"Stack_WanFunControlToVideo": Stack_WanFunControlToVideo,
 #"Stack_Wan22FunControlToVideo": Stack_Wan22FunControlToVideo,

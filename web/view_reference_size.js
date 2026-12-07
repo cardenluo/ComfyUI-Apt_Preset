@@ -44,11 +44,13 @@ function setWidgetVisible(widget, visible) {
 function syncModeVisibility(node) {
     const mode = widgetValue(node, "size_mode", "指定宽高");
     setWidgetVisible(getWidget(node, "target_size"), ["长边缩放", "短边缩放", "按宽缩放", "按高缩放"].includes(mode));
+    setWidgetVisible(getWidget(node, "fixed_size"), mode === "固定尺寸");
     setWidgetVisible(getWidget(node, "width"), mode === "指定宽高");
     setWidgetVisible(getWidget(node, "height"), mode === "指定宽高");
     setWidgetVisible(getWidget(node, "aspect_ratio"), mode === "像素量 + 比例");
     setWidgetVisible(getWidget(node, "megapixels"), mode === "像素量 + 比例");
     setWidgetVisible(getWidget(node, "resolution"), mode === "分辨率");
+    setWidgetVisible(getWidget(node, "size_multiple"), mode !== "固定尺寸");
     const size = node.computeSize?.();
     if (size) node.setSize([Math.max(node.size?.[0] || 0, size[0]), size[1]]);
     node.setDirtyCanvas?.(true, true);
@@ -59,7 +61,13 @@ function calculateReferenceImageSize(node, sourceWidth, sourceHeight) {
     const mode = widgetValue(node, "size_mode", "指定宽高");
     let width = Number(widgetValue(node, "width", 1344));
     let height = Number(widgetValue(node, "height", 768));
-    if (mode === "像素量 + 比例") {
+    if (mode === "固定尺寸") {
+        const match = String(widgetValue(node, "fixed_size", "[1344×768]16:9")).match(/^\[(\d+)×(\d+)\]/);
+        if (match) return { width: Number(match[1]), height: Number(match[2]) };
+    } else if (mode === "原尺寸整除") {
+        width = sourceWidth;
+        height = sourceHeight;
+    } else if (mode === "像素量 + 比例") {
         const ratio = ASPECT_RATIOS[widgetValue(node, "aspect_ratio", "16:9（横屏）")] || [16, 9];
         const scale = Math.sqrt(Number(widgetValue(node, "megapixels", 1.0)) * 1024 * 1024 / (ratio[0] * ratio[1]));
         width = ratio[0] * scale;
@@ -92,6 +100,9 @@ function calculateReferenceImageSize(node, sourceWidth, sourceHeight) {
 }
 
 function defaultReferenceSourceSize(node) {
+    if (widgetValue(node, "size_mode", "指定宽高") === "原尺寸整除") {
+        return { source_width: Number(widgetValue(node, "width", 1344)), source_height: Number(widgetValue(node, "height", 768)) };
+    }
     const ratio = ASPECT_RATIOS[widgetValue(node, "aspect_ratio", "16:9（横屏）")] || [16, 9];
     return { source_width: ratio[0] * 1024, source_height: ratio[1] * 1024 };
 }
@@ -247,7 +258,7 @@ app.registerExtension({
                 if (!self.graph) return;
                 syncConnectedSizes(self);
             }, 1000);
-            for (const name of ["size_mode", "target_size", "width", "height", "megapixels", "aspect_ratio", "resolution", "size_multiple"]) {
+            for (const name of ["size_mode", "fixed_size", "target_size", "width", "height", "megapixels", "aspect_ratio", "resolution", "size_multiple"]) {
                 const widget = getWidget(this, name);
                 if (!widget) continue;
                 const original = widget.callback;
