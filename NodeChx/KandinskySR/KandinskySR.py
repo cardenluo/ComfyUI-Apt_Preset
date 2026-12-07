@@ -824,7 +824,6 @@ import folder_paths
 K = sys.modules[__name__]
 
 FOLDER = "diffusion_models"
-DEFAULT_FILE = "kandinsky_image_sr_2.0_int8_convrot.safetensors"
 KANDINSKY_SR = "KANDINSKY_SR"
 CATEGORY = "image/upscaling/Kandinsky ImageSR"
 #: what one transformer pass on a 1024 x 1024 tile needs beside its weights: measured on an RTX 2060 with the int8
@@ -838,7 +837,6 @@ STEP_MEMORY = 3 * 1024 ** 3 // 2
 # underestimate on an unusual card)
 VAE_MEM_ENCODE = int(1.30 * 1024 ** 3)
 VAE_MEM_DECODE = int(1.85 * 1024 ** 3)
-_HEADERS = {}        # path -> ((size, mtime), is a transformer file)
 _LOADED = {}         # (path, stamp, precision) -> KandinskySRModel; only the last one is kept
 
 
@@ -851,18 +849,6 @@ def _intermediate_dtype():
 def _stamp(path):
     st = os.stat(path)
     return st.st_size, st.st_mtime_ns
-
-
-def _is_transformer_file(path):
-    try:
-        stamp = _stamp(path)
-    except OSError:
-        return False
-    hit = _HEADERS.get(path)
-    if hit is None or hit[0] != stamp:
-        hit = (stamp, K.is_transformer_file(path))
-        _HEADERS[path] = hit
-    return hit[1]
 
 
 def _release_folders():
@@ -883,10 +869,9 @@ def _release_folders():
 
 
 def _choices():
-    files = [n for n in folder_paths.get_filename_list(FOLDER)
-             if n.endswith(".safetensors") and _is_transformer_file(folder_paths.get_full_path(FOLDER, n) or "")]
+    files = [n for n in folder_paths.get_filename_list(FOLDER) if n.endswith(".safetensors")]
     names = sorted(set(files)) + sorted(set(_release_folders()))
-    return names or [DEFAULT_FILE]
+    return names or ["None"]
 
 
 def _resolve(name):
@@ -899,8 +884,8 @@ def _resolve(name):
         path = folder_paths.get_full_path(FOLDER, name)
         if path and os.path.isfile(path):
             return path
-    raise FileNotFoundError(f"Kandinsky ImageSR: '{name}' is not in ComfyUI/models/{FOLDER}. Put "
-                            f"{DEFAULT_FILE} there (or the official Kandinsky-ImageSR-2.0 folder).")
+    raise FileNotFoundError(f"Kandinsky ImageSR: '{name}' is not a Kandinsky ImageSR transformer in "
+                            f"ComfyUI/models/{FOLDER}.")
 
 
 class KandinskySRModel:
@@ -1144,7 +1129,7 @@ class fx_KandinskySR:
     def INPUT_TYPES(cls):
         return {
             "required": {
-                "unet_name": (_choices(),{"default": "kandinsky_image_sr_2.0_int8_convrot.safetensors"}),
+                "unet_name": (_choices(), {"default": "kandinsky_image_sr_2.0_int8_convrot.safetensors"}),
                 "vae_name": (folder_paths.get_filename_list("vae"),{"default": "ae.safetensors"}),
                 "image": ("IMAGE",),
                 "upscale_by": ("INT", {"default": 2, "min": 1, "max": 4, "step": 1}),
