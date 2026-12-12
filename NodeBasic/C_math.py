@@ -1,5 +1,8 @@
+import ast
 import math
+import operator
 import torch
+
 from typing import Any, Callable, Mapping
 import comfy
 import numpy as np
@@ -162,9 +165,94 @@ class math_Remap_data:
 
 
 
+def safe_eval_math(expression, a, b, c):
+    if not isinstance(expression, str) or len(expression) > 1500:
+        raise ValueError("表达式非法或超过长度上限")
+    funcs = {
+        'sin': math.sin, 'cos': math.cos, 'tan': math.tan,
+        'asin': math.asin, 'acos': math.acos, 'atan': math.atan, 'atan2': math.atan2,
+        'pow': math.pow, 'sqrt': math.sqrt, 'hypot': math.hypot,
+        'log': math.log, 'log10': math.log10, 'exp': math.exp,
+        'sinh': math.sinh, 'cosh': math.cosh, 'tanh': math.tanh,
+        'asinh': math.asinh, 'acosh': math.acosh, 'atanh': math.atanh,
+        'radians': math.radians, 'degrees': math.degrees,
+        'fabs': math.fabs, 'abs': abs, 'ceil': math.ceil, 'floor': math.floor,
+        'round': round, 'max': max, 'min': min,
+        'copysign': math.copysign, 'fmod': math.fmod,
+        'clamp': lambda x, min_val, max_val: max(min(x, max_val), min_val),
+        'lerp': lambda x, y, t: x + (y - x) * t,
+    }
+    constants = ('pi', 'e', 'tau', 'inf', 'nan')
+    names = {'a': a, 'b': b, 'c': c}
+    names.update((key, getattr(math, key)) for key in constants)
+    binops: dict[type, Any] = {
+        ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
+        ast.Div: operator.truediv, ast.FloorDiv: operator.floordiv,
+        ast.Mod: operator.mod, ast.Pow: operator.pow,
+        ast.BitAnd: operator.and_, ast.BitOr: operator.or_, ast.BitXor: operator.xor,
+        ast.LShift: operator.lshift, ast.RShift: operator.rshift,
+    }
+    unops: dict[type, Any] = {ast.UAdd: operator.pos, ast.USub: operator.neg,
+                              ast.Invert: operator.invert, ast.Not: operator.not_}
+    cmps: dict[type, Any] = {
+        ast.Gt: operator.gt, ast.GtE: operator.ge, ast.Lt: operator.lt,
+        ast.LtE: operator.le, ast.Eq: operator.eq, ast.NotEq: operator.ne,
+    }
+
+    def value(node):
+        if isinstance(node, ast.Constant):
+            if isinstance(node.value, (int, float)):
+                return node.value
+        elif isinstance(node, ast.Name):
+            if node.id in names:
+                return names[node.id]
+        elif isinstance(node, ast.UnaryOp) and type(node.op) in unops:
+            return unops[type(node.op)](value(node.operand))
+        elif isinstance(node, ast.BinOp) and type(node.op) in binops:
+            left = value(node.left)
+            right = value(node.right)
+            if type(node.op) is ast.Pow and (not isinstance(right, (int, float)) or abs(right) > 4096):
+                raise ValueError("指数过大")
+            return binops[type(node.op)](left, right)
+        elif isinstance(node, ast.Compare):
+            left = value(node.left)
+            for op, comparator in zip(node.ops, node.comparators):
+                right = value(comparator)
+                if type(op) not in cmps or not cmps[type(op)](left, right):
+                    return False
+                left = right
+            return True
+        elif isinstance(node, ast.BoolOp):
+            result = value(node.values[0])
+            if isinstance(node.op, ast.And):
+                for item in node.values[1:]:
+                    if not result:
+                        return result
+                    result = value(item)
+            else:
+                for item in node.values[1:]:
+                    if result:
+                        return result
+                    result = value(item)
+            return result
+        elif isinstance(node, ast.Call):
+            if isinstance(node.func, ast.Name) and node.func.id in funcs and not node.keywords:
+                return funcs[node.func.id](*[value(arg) for arg in node.args])
+        raise ValueError("表达式包含不支持的语法: {}".format(type(node).__name__))
+
+    try:
+        tree = ast.parse(expression, mode='eval')
+    except (SyntaxError, ValueError, TypeError, MemoryError, RecursionError) as e:
+        raise ValueError("表达式语法错误: {}".format(e)) from e
+    if sum(1 for _ in ast.walk(tree)) > 300:
+        raise ValueError("表达式过于复杂")
+    return value(tree.body)
+
+
 class math_calculate:
     def __init__(self):
         pass
+
 
     @classmethod
     def INPUT_TYPES(s):
@@ -290,47 +378,9 @@ class math_calculate:
                 if not current_expression:
                     raise ValueError("自定义表达式不能为空")
             
-            namespace = {
-                'a': a,
-                'b': b,
-                'c': c,
-                'math': math,
-                'sin': math.sin,
-                'cos': math.cos,
-                'tan': math.tan,
-                'asin': math.asin,
-                'acos': math.acos,
-                'atan': math.atan,
-                'atan2': math.atan2,
-                'pow': math.pow,
-                'sqrt': math.sqrt,
-                'hypot': math.hypot,
-                'log': math.log,
-                'log10': math.log10,
-                'exp': math.exp,
-                'sinh': math.sinh,
-                'cosh': math.cosh,
-                'tanh': math.tanh,
-                'asinh': math.asinh,
-                'acosh': math.acosh,
-                'atanh': math.atanh,
-                'radians': math.radians,
-                'degrees': math.degrees,
-                'fabs': math.fabs,
-                'abs': abs,
-                'ceil': math.ceil,
-                'floor': math.floor,
-                'round': round,
-                'max': max,
-                'min': min,
-                'copysign': math.copysign,
-                'fmod': math.fmod,
-                'clamp': lambda x, min_val, max_val: max(min(x, max_val), min_val),
-                'lerp': lambda a, b, c: a + (b - a) * c,
-            }
-            
-            # 执行表达式计算
-            result = eval(current_expression, {"__builtins__": None}, namespace)
+            # 执行表达式计算：只求值白名单语法，避免工作流中的恶意表达式执行任意代码
+            result = safe_eval_math(current_expression, a, b, c)
+
             
             # 处理不同类型的返回值
             float_result = float(result) if result is not None else 0.0
