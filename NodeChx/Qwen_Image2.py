@@ -9,6 +9,7 @@ import node_helpers
 import comfy.model_management
 from comfy_api.latest import io
 from comfy_extras.nodes_qwen import TextEncodeQwenImage21
+from comfy_extras.nodes_edit_model import ReferenceMultiLatent
 
 from nodes import ConditioningZeroOut
 
@@ -168,6 +169,68 @@ class sum_qwenImage21(io.ComfyNode):
             clip, prompt, "", vae=vae, resolution=image_resolution, images=qwen_images,
         ).result
         negative = ConditioningZeroOut().zero_out(positive)[0]
+        context = new_context(context, model=model, positive=positive, negative=negative, latent=latent,
+                              pos=prompt, neg="")
+        return io.NodeOutput(context, positive, negative, latent, prompt)
+
+
+class sum_Ref_Mul_Latent(io.ComfyNode):
+    @classmethod
+    def define_schema(cls):
+        return io.Schema(
+            node_id="sum_Ref_Mul_Latent",
+            display_name="sum_Ref_Mul_Latent",
+            category="Apt_Preset/chx_tool",
+            description="文本只走文本编码，参考图改用 reference_latents 注入；latent 取首张参考图的零 latent。",
+            inputs=[
+                io.Custom("RUN_CONTEXT").Input("context"),
+                io.Model.Input("model", optional=True),
+                io.String.Input("system_prompt", default="", multiline=False),
+                io.String.Input("prompt", default="", multiline=True, dynamic_prompts=True),
+                io.DynamicCombo.Input("resolution", tooltip="keep resolution：保持原尺寸；resize：统一分辨率。", options=[
+                    io.DynamicCombo.Option("keep resolution", []),
+                    io.DynamicCombo.Option("resize", [
+                        io.Float.Input("megapixels", default=1.0, min=0.01, max=16.0, step=0.01),
+                    ]),
+                ]),
+                io.Autogrow.Input("images", template=io.Autogrow.TemplatePrefix(
+                    io.Image.Input("image", optional=True), prefix="image", min=1, max=100,
+                ), optional=True),
+            ],
+            outputs=[
+                io.Custom("RUN_CONTEXT").Output(display_name="context"),
+                io.Conditioning.Output(display_name="positive"),
+                io.Conditioning.Output(display_name="negative"),
+                io.Latent.Output(display_name="latent"),
+                io.String.Output(display_name="enhance_text"),
+            ],
+        )
+
+    @classmethod
+    def execute(cls, context, system_prompt, prompt, resolution: io.DynamicCombo.Type,
+                model=None, images: io.Autogrow.Type = None) -> io.NodeOutput:
+        clip = context.get("clip")
+        vae = context.get("vae")
+        if model is None:
+            model = context.get("model")
+        prompt = prompt or context.get("pos") or ""
+        images = images or {}
+
+        source_images = [images[name] for name in sorted(images, key=lambda name: int(name.removeprefix("image")))
+                         if images[name] is not None]
+        if system_prompt.strip():
+            prompt = text_clip_Generate().generate(
+                clip=clip, prompt=prompt, system_prompt=system_prompt,
+                max_length=2048,
+                images={f"image{i}": image for i, image in enumerate(source_images)},
+            )[0]
+
+        # 文本编码只吃文本：参考图不进入视觉塔，改由 reference_latents 注入
+        positive = TextEncodeQwenImage21.execute(clip, prompt, "", images={}).result[0]
+        negative = ConditioningZeroOut().zero_out(positive)[0]
+        positive, negative, latent = ReferenceMultiLatent.execute(
+            positive, resolution, negative=negative, vae=vae, images=images,
+        ).result
         context = new_context(context, model=model, positive=positive, negative=negative, latent=latent,
                               pos=prompt, neg="")
         return io.NodeOutput(context, positive, negative, latent, prompt)

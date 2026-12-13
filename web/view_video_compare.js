@@ -5,6 +5,71 @@ import { queueOutputNodes } from "./viewMaskAndImgQueueButton.js";
 const VIDEO_NODE_NAME = "View_video_compare";
 const IMAGE_NODE_NAME = "View_image_compare";
 
+let _aptPointerHooksInited = false;
+let _aptPointerDown = false;
+let _aptResizeNode = null;
+const _aptEnsurePointerHooks = () => {
+    if (_aptPointerHooksInited) return;
+    _aptPointerHooksInited = true;
+    const pickResizeNodeFromMouse = () => {
+        try {
+            const canvas = app?.canvas;
+            const mouse = canvas?.graph_mouse || canvas?.mouse;
+            if (!Array.isArray(mouse) || mouse.length < 2) return;
+            const selected = canvas?.selected_nodes;
+            const nodes = Array.isArray(selected)
+                ? selected
+                : (selected && typeof selected === "object" ? Object.values(selected) : []);
+            for (const node of nodes) {
+                if (!node || !Array.isArray(node.pos) || !Array.isArray(node.size)) continue;
+                const x1 = node.pos[0] + node.size[0];
+                const y1 = node.pos[1] + node.size[1];
+                if (mouse[0] < node.pos[0] || mouse[0] > x1 || mouse[1] < node.pos[1] || mouse[1] > y1) continue;
+                if (mouse[0] >= x1 - 30 && mouse[1] >= y1 - 30) {
+                    _aptResizeNode = node;
+                    return;
+                }
+            }
+            const hovered = canvas?.node_over;
+            if (hovered && Array.isArray(hovered.pos) && Array.isArray(hovered.size)) {
+                const x1 = hovered.pos[0] + hovered.size[0];
+                const y1 = hovered.pos[1] + hovered.size[1];
+                if (mouse[0] >= x1 - 30 && mouse[1] >= y1 - 30) _aptResizeNode = hovered;
+            }
+        } catch (error) {}
+    };
+    const onDown = () => {
+        _aptPointerDown = true;
+        _aptResizeNode = null;
+        pickResizeNodeFromMouse();
+    };
+    const onMove = () => {
+        if (!_aptPointerDown) return;
+        pickResizeNodeFromMouse();
+    };
+    const onUp = () => {
+        _aptPointerDown = false;
+        _aptResizeNode = null;
+    };
+    window.addEventListener("pointerdown", onDown, true);
+    window.addEventListener("pointermove", onMove, true);
+    window.addEventListener("pointerup", onUp, true);
+    window.addEventListener("pointercancel", onUp, true);
+    window.addEventListener("mousedown", onDown, true);
+    window.addEventListener("mousemove", onMove, true);
+    window.addEventListener("mouseup", onUp, true);
+    window.addEventListener("blur", onUp, true);
+};
+
+const _aptTargetNodeHeight = (node, minHeight) => {
+    const canvas = app?.canvas;
+    const mouse = canvas?.graph_mouse || canvas?.mouse;
+    if (_aptPointerDown && _aptResizeNode === node && Array.isArray(mouse) && mouse.length > 1 && Array.isArray(node.pos)) {
+        return Math.max(minHeight, mouse[1] - node.pos[1]);
+    }
+    return Math.max(minHeight, node.size[1]);
+};
+
 function getWidget(node, name) {
     return node.widgets?.find((widget) => widget.name === name);
 }
@@ -51,7 +116,7 @@ function formatTime(value) {
 
 function createCompareUI(node) {
     const root = document.createElement("div");
-    root.style.cssText = "width:100%;height:360px;display:flex;flex-direction:column;gap:6px;color:#ddd;font:12px sans-serif;overflow:hidden;";
+    root.style.cssText = "width:100%;height:100%;display:flex;flex-direction:column;gap:6px;color:#ddd;font:12px sans-serif;overflow:hidden;";
 
     const stage = document.createElement("div");
     stage.style.cssText = "position:relative;flex:1;min-height:260px;background:#080808;overflow:hidden;border:1px solid #444;border-radius:6px;touch-action:none;user-select:none;";
@@ -369,7 +434,7 @@ function createCompareUI(node) {
 
 function createImageCompareUI(node) {
     const root = document.createElement("div");
-    root.style.cssText = "width:100%;height:360px;display:flex;flex-direction:column;gap:6px;color:#ddd;font:12px sans-serif;overflow:hidden;";
+    root.style.cssText = "width:100%;height:100%;display:flex;flex-direction:column;gap:6px;color:#ddd;font:12px sans-serif;overflow:hidden;";
 
     const stage = document.createElement("div");
     stage.style.cssText = "position:relative;flex:1;min-height:280px;background:#080808;overflow:hidden;border:1px solid #444;border-radius:6px;touch-action:none;user-select:none;";
@@ -615,6 +680,13 @@ app.registerExtension({
             nodeType.prototype.onNodeCreated = function () {
                 onNodeCreated?.apply(this, arguments);
                 hideImageCompareWidgets(this);
+
+                const MIN_NODE_WIDTH = 540;
+                const MIN_NODE_HEIGHT = 500;
+                _aptEnsurePointerHooks();
+                this.resizable = true;
+                this.min_size = [MIN_NODE_WIDTH, MIN_NODE_HEIGHT];
+
                 const updateButton = this.addWidget("button", "update", "queue", () => queueOutputNodes([this]));
                 updateButton.options = { ...updateButton.options, class: "queue-button" };
                 const ui = createImageCompareUI(this);
@@ -623,14 +695,37 @@ app.registerExtension({
                     serialize: false,
                     hideOnZoom: false,
                 });
-                widget.computeSize = (width) => [width, 370];
-                this.setSize([Math.max(this.size[0], 540), Math.max(this.size[1], 500)]);
+
+                const nodeInstance = this;
+                const IMAGEUI_DEFAULT_HEIGHT = 370;
+                let imageUIHeight = IMAGEUI_DEFAULT_HEIGHT;
+                widget.computeSize = function (width) {
+                    return [width, imageUIHeight];
+                };
+                const IMAGEUI_CHROME_HEIGHT = Math.max(0, (typeof nodeInstance.computeSize === "function"
+                    ? nodeInstance.computeSize()[1]
+                    : nodeInstance.size[1]) - IMAGEUI_DEFAULT_HEIGHT);
+                const syncImageUIHeight = () => {
+                    imageUIHeight = Math.max(120, _aptTargetNodeHeight(nodeInstance, MIN_NODE_HEIGHT) - IMAGEUI_CHROME_HEIGHT - 8);
+                };
+                nodeInstance._aptSyncUIHeight = syncImageUIHeight;
+                const onResize = nodeInstance.onResize;
+                nodeInstance.onResize = function (size) {
+                    const result = onResize?.apply(this, arguments);
+                    syncImageUIHeight();
+                    return result;
+                };
+
+                this.setSize([Math.max(this.size[0], MIN_NODE_WIDTH), Math.max(this.size[1], MIN_NODE_HEIGHT)]);
+                syncImageUIHeight();
+                requestAnimationFrame(() => app.canvas?.setDirty(true, true));
             };
 
             const onConfigure = nodeType.prototype.onConfigure;
             nodeType.prototype.onConfigure = function () {
                 const result = onConfigure?.apply(this, arguments);
                 hideImageCompareWidgets(this);
+                this._aptSyncUIHeight?.();
                 return result;
             };
 
@@ -649,6 +744,13 @@ app.registerExtension({
         nodeType.prototype.onNodeCreated = function () {
             onNodeCreated?.apply(this, arguments);
             removeVideoCompareWidgets(this);
+
+            const MIN_NODE_WIDTH = 540;
+            const MIN_NODE_HEIGHT = 500;
+            _aptEnsurePointerHooks();
+            this.resizable = true;
+            this.min_size = [MIN_NODE_WIDTH, MIN_NODE_HEIGHT];
+
             const updateButton = this.addWidget("button", "update", "queue", () => queueOutputNodes([this]));
             updateButton.options = { ...updateButton.options, class: "queue-button" };
             const ui = createCompareUI(this);
@@ -657,18 +759,41 @@ app.registerExtension({
                 serialize: false,
                 hideOnZoom: false,
             });
-            widget.computeSize = (width) => [width, 370];
-            this.setSize([Math.max(this.size[0], 540), Math.max(this.size[1], 500)]);
+
+            const nodeInstance = this;
+            const VIDEOUI_DEFAULT_HEIGHT = 370;
+            let videoUIHeight = VIDEOUI_DEFAULT_HEIGHT;
+            widget.computeSize = function (width) {
+                return [width, videoUIHeight];
+            };
+            const VIDEOUI_CHROME_HEIGHT = Math.max(0, (typeof nodeInstance.computeSize === "function"
+                ? nodeInstance.computeSize()[1]
+                : nodeInstance.size[1]) - VIDEOUI_DEFAULT_HEIGHT);
+            const syncVideoUIHeight = () => {
+                videoUIHeight = Math.max(120, _aptTargetNodeHeight(nodeInstance, MIN_NODE_HEIGHT) - VIDEOUI_CHROME_HEIGHT - 8);
+            };
+            nodeInstance._aptSyncUIHeight = syncVideoUIHeight;
+            const onResize = nodeInstance.onResize;
+            nodeInstance.onResize = function (size) {
+                const result = onResize?.apply(this, arguments);
+                syncVideoUIHeight();
+                return result;
+            };
+
+            this.setSize([Math.max(this.size[0], MIN_NODE_WIDTH), Math.max(this.size[1], MIN_NODE_HEIGHT)]);
+            syncVideoUIHeight();
+            requestAnimationFrame(() => app.canvas?.setDirty(true, true));
             removeVideoCompareWidgets(this);
             setTimeout(() => removeVideoCompareWidgets(this), 0);
         };
 
         const onConfigure = nodeType.prototype.onConfigure;
         nodeType.prototype.onConfigure = function () {
-            const result = onConfigure?.apply(this, arguments);
-            removeVideoCompareWidgets(this);
-            setTimeout(() => removeVideoCompareWidgets(this), 0);
-            return result;
+                const result = onConfigure?.apply(this, arguments);
+                removeVideoCompareWidgets(this);
+                setTimeout(() => removeVideoCompareWidgets(this), 0);
+                this._aptSyncUIHeight?.();
+                return result;
         };
 
         const onExecuted = nodeType.prototype.onExecuted;

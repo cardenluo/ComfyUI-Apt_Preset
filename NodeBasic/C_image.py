@@ -5687,6 +5687,7 @@ except Exception:
 # 常量（按算法语义重建，可按需调整）
 # ------------------------------------------------------------------
 _MIN_ANCHOR_PCT     = 0.02   # 遮罩外可靠区最小占比，低于则直接返回编辑图
+_MIN_DIFF_EPS       = 1e-6   # threshold=0 时的比较下限，仅滤掉浮点残差
 _RANGE_DOWNSCALE    = 8      # 对比度测范围时的降采样倍数
 _RANGE_CLIP_PCT     = 0.05   # 测范围时的上下截断百分位
 _RANGE_CLAMP        = (0.7, 1.5)  # 对比度拉伸倍数 clamp
@@ -5796,10 +5797,17 @@ def _feather_mask_fast(M, feather):
 # 自动像素差异遮罩检测
 # ------------------------------------------------------------------
 def _auto_detect_mask(I0, I1, threshold, expand):
-    """逐像素差异 -> 阈值 -> 开运算去噪 -> 闭运算补洞 -> 膨胀留边。"""
+    """逐像素差异 -> 阈值 -> 开运算去噪 -> 闭运算补洞 -> 膨胀留边。
+
+    threshold 为 0 表示"只要能测到差异就算"，此时按逐像素精确比对，
+    并跳过 13px 开运算：开运算会腐蚀掉小于 13px 的真实细微差异。
+    """
     diff = (I0 - I1).abs().mean(dim=-1, keepdim=True)   # BHW1
-    M = (diff > threshold).float()
-    M = _morph(M, "open", 13)
+    if threshold > 0:
+        M = (diff > threshold).float()
+        M = _morph(M, "open", 13)
+    else:
+        M = (diff > _MIN_DIFF_EPS).float()
     M = _morph(M, "close", 15)
     if expand > 0:
         M = _morph(M, "dilate", expand)
@@ -5849,16 +5857,17 @@ class Image_detail_recover:
     def INPUT_TYPES(cls):
         return {
             "required": {
-                "image_original": ("IMAGE",),
+
                 "image_edited": ("IMAGE",),
+                "image_original": ("IMAGE",),
                 "threshold": ("FLOAT", {
-                    "default": 0.08, "min": 0.0, "max": 1.0, "step": 0.01,
+                    "default": 0.02, "min": 0.0, "max": 1.0, "step": 0.01,
                 }),
                 "expand": ("INT", {
-                    "default": 48, "min": 0, "max": 128, "step": 1,
+                    "default": 128, "min": 0, "max": 600, "step": 1,
                 }),
                 "feather": ("INT", {
-                    "default": 24, "min": 0, "max": 128, "step": 1,
+                    "default": 4, "min": 0, "max": 100, "step": 1,
                 }),
             },
             "optional": {
@@ -5870,6 +5879,7 @@ class Image_detail_recover:
     RETURN_NAMES = ("image", "mask")
     FUNCTION = "run"
     CATEGORY = "Apt_Preset/image"
+    DESCRIPTION = "输出图 = 编辑区（遮罩部分）+ 原图（非遮罩部分）"
 
     def run(self, image_original, image_edited,
             threshold, expand, feather, mask=None):
@@ -5930,7 +5940,7 @@ class Image_detail_recover:
             original_alpha = I0_alpha if I0_alpha is not None else torch.ones_like(M)
             edited_alpha = I1_alpha if I1_alpha is not None else torch.ones_like(M)
             out_alpha = M_feather * edited_alpha + (1.0 - M_feather) * original_alpha
-        return self._finish(out_rgb, out_alpha, M, preview_rgb=I0)
+        return self._finish(out_rgb, out_alpha, M)
 
     # --------------------------------------------------------
     # 遮罩外前后对比测范围拉伸倍数 a，围绕编辑图自身黑场反转，作用于全图
@@ -6000,12 +6010,11 @@ class Image_detail_recover:
 
         return out
 
-    def _finish(self, out_rgb, out_alpha, M, preview_rgb=None):
+    def _finish(self, out_rgb, out_alpha, M):
         # 输出与预览统一回 CPU（ComfyUI 期望 CPU IMAGE/MASK）
         out = _merge_rgb_alpha(out_rgb, out_alpha).cpu()
         M_cpu = M.cpu()
-        preview_src = preview_rgb.cpu() if preview_rgb is not None else out
-        preview = self._save_preview(preview_src, M_cpu)
+        preview = self._save_preview(out, M_cpu)
         return {
             "ui": {"images": preview},
             "result": (out, M_cpu.squeeze(-1)),
@@ -6058,6 +6067,8 @@ class Image_detail_recover:
         except Exception as e:
             print(f"[mask_diff_pixel] 预览保存失败: {e}")
             return []
+
+
 
 #endregion--------------------------------
 

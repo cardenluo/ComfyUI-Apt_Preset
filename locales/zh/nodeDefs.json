@@ -12347,6 +12347,38 @@
 },
 
 
+"Image_detail_recover": {
+    "display_name": "Image_细节恢复",
+    "inputs": {
+      "image_original": {
+        "name": "原始图像"
+      },
+      "image_edited": {
+        "name": "编辑图像"
+      },
+      "threshold": {
+        "name": "阈值"
+      },
+      "expand": {
+        "name": "扩张"
+      },
+      "feather": {
+        "name": "羽化"
+      },
+      "mask": {
+        "name": "遮罩"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "图像"
+      },
+      "1": {
+        "name": "遮罩"
+      }
+    }
+  },
+
 "AD_MinMax_Ref2_sample": {
     "display_name": "AD_MinMax_Ref2采样",
     "inputs": {

@@ -10,7 +10,7 @@ import torch
 from PIL import Image
 from comfy.patcher_extension import WrappersMP
 from comfy_extras.nodes_audio import vae_decode_audio
-from comfy_extras.nodes_custom_sampler import BasicScheduler, CFGGuider, KSamplerSelect, RandomNoise, SamplerCustomAdvanced
+from comfy_extras.nodes_custom_sampler import BasicGuider, BasicScheduler, KSamplerSelect, RandomNoise, SamplerCustomAdvanced
 from comfy_extras.nodes_lt import LTXVConcatAVLatent, LTXVSeparateAVLatent
 from nodes import (
     CheckpointLoaderSimple, CLIPLoader, CLIPTextEncode, DualCLIPLoader,
@@ -604,7 +604,7 @@ class UC_ksampler_custom:
         if noise is None:
             noise = RandomNoise().get_noise(seed)[0]
         if guider is None:
-            guider = CFGGuider().get_guider(sample_model, positive, negative, cfg)[0]
+            guider = BasicGuider().get_guider(sample_model, positive)[0]
         if sigmas is None:
             sigmas = BasicScheduler().get_sigmas(sample_model, scheduler, steps, denoise)[0]
 
