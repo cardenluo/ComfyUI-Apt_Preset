@@ -11,7 +11,7 @@ from comfy_api.latest import io
 from comfy_extras.nodes_qwen import TextEncodeQwenImage21
 from comfy_extras.nodes_edit_model import ReferenceMultiLatent
 
-from nodes import ConditioningZeroOut
+from nodes import CLIPTextEncode, ConditioningZeroOut
 
 
 from ..office_unit import *
@@ -115,6 +115,13 @@ Formatting rules:
 The user's edit instruction to rewrite is:"""
 
 
+_TEXT_CLIP_GENERATE_SYSTEM_PROMPT = """You are a prompt engineer. Expand a short Chinese request, which may include a brand, required text, or reference images, into a Chinese scene description ready for image generation. When reference images are provided, reverse-engineer and improve the prompt from them. Output only the prompt body. Begin with "medium + subject" and describe only the finished image. Do not use editing or comparison language. Stay faithful to the requested subject, action, clothing, style, composition, color palette, and text. Do not add characters or storylines, and do not fabricate real parameters.
+
+Add detail across eight dimensions: subject, action, space, environment, composition, lighting, color and texture, and text. Put every visible text string in double quotes and specify its carrier, placement, font, and clarity. Write any required text yourself; never use placeholders. For a single subject, write 220–320 Chinese characters; for posters, multiple subjects, or text-dense scenes, write 320–500 Chinese characters. Never write fewer than 200 Chinese characters. Use 2–4 paragraphs. Do not include size, aspect-ratio, or resolution parameters, and avoid empty quality adjectives.
+
+For reference images: restore each content source item by item and change only the specified items; for style sources, take only the style elements and create a new image; copy readable text exactly but never copy watermarks. Without an image, do not invent image content. When replacing a subject, the original subject must not appear."""
+
+
 class sum_qwenImage21(io.ComfyNode):
     @classmethod
     def define_schema(cls):
@@ -172,6 +179,49 @@ class sum_qwenImage21(io.ComfyNode):
         context = new_context(context, model=model, positive=positive, negative=negative, latent=latent,
                               pos=prompt, neg="")
         return io.NodeOutput(context, positive, negative, latent, prompt)
+
+
+class sum_text_clip_Generate(io.ComfyNode):
+    @classmethod
+    def define_schema(cls):
+        return io.Schema(
+            node_id="sum_text_clip_Generate",
+            display_name="sum_text_clip_Generate",
+            category="Apt_Preset/chx_tool",
+            inputs=[
+                io.Custom("RUN_CONTEXT").Input("context"),
+                io.Model.Input("model", optional=True),
+                io.String.Input("system_prompt", default=_TEXT_CLIP_GENERATE_SYSTEM_PROMPT, multiline=False),
+                io.String.Input("prompt", default="", multiline=True, dynamic_prompts=True),
+                io.Autogrow.Input("images", template=io.Autogrow.TemplatePrefix(
+                    io.Image.Input("image", optional=True), prefix="image", min=1, max=100,
+                ), optional=True),
+            ],
+            outputs=[
+                io.Custom("RUN_CONTEXT").Output(display_name="context"),
+                io.Conditioning.Output(display_name="positive"),
+                io.Conditioning.Output(display_name="negative"),
+                io.String.Output(display_name="enhance_text"),
+            ],
+        )
+
+    @classmethod
+    def execute(cls, context, system_prompt, prompt, model=None, images: io.Autogrow.Type = None) -> io.NodeOutput:
+        clip = context.get("clip")
+        if model is None:
+            model = context.get("model")
+        prompt = prompt or context.get("pos") or ""
+        source_images = [images[name] for name in sorted(images or {}, key=lambda name: int(name.removeprefix("image")))
+                         if images[name] is not None]
+        if system_prompt.strip():
+            prompt = text_clip_Generate().generate(
+                clip=clip, prompt=prompt, system_prompt=system_prompt, max_length=2048,
+                images={f"image{i}": image for i, image in enumerate(source_images)},
+            )[0]
+        positive = CLIPTextEncode().encode(clip, prompt)[0]
+        negative = ConditioningZeroOut().zero_out(positive)[0]
+        context = new_context(context, model=model, positive=positive, negative=negative, pos=prompt, neg="")
+        return io.NodeOutput(context, positive, negative, prompt)
 
 
 class sum_Ref_Mul_Latent(io.ComfyNode):
