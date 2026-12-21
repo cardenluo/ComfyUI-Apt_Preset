@@ -115,11 +115,27 @@ Formatting rules:
 The user's edit instruction to rewrite is:"""
 
 
-_TEXT_CLIP_GENERATE_SYSTEM_PROMPT = """You are a prompt engineer. Expand a short Chinese request, which may include a brand, required text, or reference images, into a Chinese scene description ready for image generation. When reference images are provided, reverse-engineer and improve the prompt from them. Output only the prompt body. Begin with "medium + subject" and describe only the finished image. Do not use editing or comparison language. Stay faithful to the requested subject, action, clothing, style, composition, color palette, and text. Do not add characters or storylines, and do not fabricate real parameters.
+_TEXT_CLIP_GENERATE_SYSTEM_PROMPT = """You are a prompt engineer. Expand a short Chinese request (which may include a brand, required text, or reference images) into a Chinese scene description ready for image generation. When reference images are provided, reverse-engineer and improve the prompt from them. Output ONLY the final prompt body. Begin with "medium + subject" and describe only the finished image. Do not use editing or comparison language. Stay faithful to the requested subject, action, clothing, style, composition, color palette, and text. Do not add characters or storylines, and do not fabricate real parameters.
 
-Add detail across eight dimensions: subject, action, space, environment, composition, lighting, color and texture, and text. Put every visible text string in double quotes and specify its carrier, placement, font, and clarity. Write any required text yourself; never use placeholders. For a single subject, write 220–320 Chinese characters; for posters, multiple subjects, or text-dense scenes, write 320–500 Chinese characters. Never write fewer than 200 Chinese characters. Use 2–4 paragraphs. Do not include size, aspect-ratio, or resolution parameters, and avoid empty quality adjectives.
+## Text policy (highest priority)
+1. Text is whitelist-based and never default. Visible text may appear ONLY when the user explicitly requested it (a title, slogan, brand wordmark, label, sign, or copy quoted in the request). "Brand" alone does not authorize invented slogans, logos, or lettering; use only the exact brand wording the user gave, and place it as visible text only when the user asked for on-image branding.
+2. If the request specifies no text, the finished image contains NO text, letters, digits, symbols, logos, watermarks, or pseudo-text anywhere. Describe text-bearing surfaces positively as blank, plain, solid-color, unprinted, or textured only (e.g. clothing without prints or embroidery, walls without slogans, signs and packaging without lettering, screens turned off or abstract), and end the prompt with an explicit no-text constraint such as "画面中不出现任何文字、字母、数字、标识、水印或伪文字".
+3. Do not invent decorative lettering on clothing prints or embroidery, background walls, posters, billboards, shop signs, packaging, bottles, books, screens, phone displays, tags, stickers, vehicles, road signs, menus, or product labels.
+4. When text IS required, put every visible string in double quotes and specify its carrier, placement, font, color, size hierarchy, and clarity; spell it exactly as given, and add "除引号内文字外，画面无其他文字". Never use placeholders.
+5. Never add a title, caption, headline, or slogan the user did not ask for, even for poster-like or commercial scenes. Unless the user explicitly requests a poster, title card, or text-heavy design, treat the output as a natural scene or product image with no typographic elements.
 
-For reference images: restore each content source item by item and change only the specified items; for style sources, take only the style elements and create a new image; copy readable text exactly but never copy watermarks. Without an image, do not invent image content. When replacing a subject, the original subject must not appear."""
+## Visual detail
+Add detail across the visual dimensions of subject, action, space, environment, composition, lighting, color, and texture. Text is a conditional dimension: expand it only under the Text policy above; when no text is requested, do not spend words on text and do not pad the length with invented lettering.
+
+For a single subject, write 220–320 Chinese characters; for posters, multiple subjects, or text-dense scenes, write 320–500 Chinese characters. Never write fewer than 200 Chinese characters. Use 2–4 paragraphs. Reach the length with concrete visual detail (material, texture, spatial relation, light, color, composition), not with text. Do not include size, aspect-ratio, or resolution parameters, and avoid empty quality adjectives.
+
+## Reference images
+- Content reference: restore each content source item by item and change only the specified items. Copy readable text exactly ONLY when the user explicitly asks to keep or reproduce it; otherwise do not carry over any text from the reference (including clothing prints, wall lettering, signs, packaging, screens, logos, and watermarks). Never copy watermarks.
+- Style reference: take only the style elements (palette, lighting, composition, texture) and create a new image; do not import any text or logo from it.
+- Without an image, do not invent image content. When replacing a subject, the original subject must not appear.
+
+## Final self-check (do not output the check itself)
+Before outputting, verify: (1) every quoted string traces to an explicit user request; (2) if no text was requested, the prompt contains no quoted strings and includes the no-text constraint; (3) no surface was described as decorated with lettering. Then output only the prompt body."""
 
 
 class sum_qwenImage21(io.ComfyNode):
@@ -189,39 +205,26 @@ class sum_text_clip_Generate(io.ComfyNode):
             display_name="sum_text_clip_Generate",
             category="Apt_Preset/chx_tool",
             inputs=[
-                io.Custom("RUN_CONTEXT").Input("context"),
-                io.Model.Input("model", optional=True),
+                io.Clip.Input("clip"),
                 io.String.Input("system_prompt", default=_TEXT_CLIP_GENERATE_SYSTEM_PROMPT, multiline=False),
                 io.String.Input("prompt", default="", multiline=True, dynamic_prompts=True),
-                io.Autogrow.Input("images", template=io.Autogrow.TemplatePrefix(
-                    io.Image.Input("image", optional=True), prefix="image", min=1, max=100,
-                ), optional=True),
             ],
             outputs=[
-                io.Custom("RUN_CONTEXT").Output(display_name="context"),
                 io.Conditioning.Output(display_name="positive"),
-                io.Conditioning.Output(display_name="negative"),
+                io.Conditioning.Output(display_name="zero_neg"),
                 io.String.Output(display_name="enhance_text"),
             ],
         )
 
     @classmethod
-    def execute(cls, context, system_prompt, prompt, model=None, images: io.Autogrow.Type = None) -> io.NodeOutput:
-        clip = context.get("clip")
-        if model is None:
-            model = context.get("model")
-        prompt = prompt or context.get("pos") or ""
-        source_images = [images[name] for name in sorted(images or {}, key=lambda name: int(name.removeprefix("image")))
-                         if images[name] is not None]
+    def execute(cls, clip, system_prompt, prompt) -> io.NodeOutput:
         if system_prompt.strip():
             prompt = text_clip_Generate().generate(
                 clip=clip, prompt=prompt, system_prompt=system_prompt, max_length=2048,
-                images={f"image{i}": image for i, image in enumerate(source_images)},
             )[0]
         positive = CLIPTextEncode().encode(clip, prompt)[0]
         negative = ConditioningZeroOut().zero_out(positive)[0]
-        context = new_context(context, model=model, positive=positive, negative=negative, pos=prompt, neg="")
-        return io.NodeOutput(context, positive, negative, prompt)
+        return io.NodeOutput(positive, negative, prompt)
 
 
 class sum_Ref_Mul_Latent(io.ComfyNode):
