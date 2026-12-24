@@ -60,7 +60,7 @@ function applyVariables(node, typeInfo) {
         setOptions(input, ["None", ...choices]);
         if (!category) setValue(input, "None", node);
     }
-    node.setSize(node.computeSize());
+    node.setSize([node.size[0], node.computeSize()[1]]);
     node.setDirtyCanvas(true, true);
 }
 
@@ -82,6 +82,19 @@ app.registerExtension({
             const typeInput = widget(this, "text_type");
             const templateInput = widget(this, "template");
             const previewInput = widget(this, "template_preview");
+            if (previewInput?.computeLayoutSize) {
+                const computeLayoutSize = previewInput.computeLayoutSize.bind(previewInput);
+                previewInput.computeLayoutSize = () => {
+                    const size = computeLayoutSize();
+                    return { ...size, minHeight: size.minHeight * 2 };
+                };
+            } else if (previewInput) {
+                const computeSize = previewInput.computeSize?.bind(previewInput);
+                previewInput.computeSize = (width) => {
+                    const size = computeSize?.(width) || [width, 100];
+                    return [size[0], size[1] * 2];
+                };
+            }
             const typeCallback = typeInput?.callback;
             if (typeInput) typeInput.callback = (value, ...args) => {
                 typeCallback?.(value, ...args);

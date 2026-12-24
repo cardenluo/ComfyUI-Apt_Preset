@@ -8,6 +8,7 @@ import folder_paths
 import node_helpers
 import torch
 from PIL import Image
+from comfy.ldm.ace.music_flash_decoder import AceMusicFlashDecoder
 from comfy.patcher_extension import WrappersMP
 from comfy_extras.nodes_audio import vae_decode_audio
 from comfy_extras.nodes_custom_sampler import BasicGuider, BasicScheduler, KSamplerSelect, RandomNoise, SamplerCustomAdvanced
@@ -441,8 +442,11 @@ class UC_ksampler:
         if VAE_Decode:
             if vae is None:
                 raise ValueError("UC_ksampler needs VAE in context when VAE_Decode is enabled")
-            output_image = VAEDecode().decode(vae, latent)[0]
-            if audio_vae is not None:
+            if isinstance(vae.first_stage_model, AceMusicFlashDecoder):
+                output_audio = vae_decode_audio(audio_vae if audio_vae is not None else vae, latent)
+            else:
+                output_image = VAEDecode().decode(vae, latent)[0]
+            if audio_vae is not None and not isinstance(vae.first_stage_model, AceMusicFlashDecoder):
                 output_audio = vae_decode_audio(audio_vae, latent)
 
         output_context = new_context(
@@ -615,8 +619,11 @@ class UC_ksampler_custom:
         if VAE_Decode:
             if vae is None:
                 raise ValueError("UC_ksampler_custom needs VAE in context when VAE_Decode is enabled")
-            output_image = VAEDecode().decode(vae, latent)[0]
-            if audio_vae is not None:
+            if isinstance(vae.first_stage_model, AceMusicFlashDecoder):
+                output_audio = vae_decode_audio(audio_vae if audio_vae is not None else vae, latent)
+            else:
+                output_image = VAEDecode().decode(vae, latent)[0]
+            if audio_vae is not None and not isinstance(vae.first_stage_model, AceMusicFlashDecoder):
                 output_audio = vae_decode_audio(audio_vae, latent)
 
         output_context = new_context(
