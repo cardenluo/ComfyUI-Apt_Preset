@@ -167,19 +167,16 @@ class basicIn_float:
     def INPUT_TYPES(cls):
         return {
             "required": {
-                "input": ("STRING", {"default": "", "multiline": False})
+                "input": ("FLOAT", {"default": 0.0, "min": -9999.0, "max": 9999.0, "step": 0.001})
             }
         }
     RETURN_TYPES = ("FLOAT",)
     RETURN_NAMES = ("float",)
-    FUNCTION = "convert_to_float"
+    FUNCTION = "pass_float"
     CATEGORY = "Apt_Preset/IO_Port/basicIn"
 
-    def convert_to_float(self, input):
-        try:
-            return (float(input),)
-        except (ValueError, TypeError):
-            raise ValueError("请输入有效的数字")
+    def pass_float(self, input):
+        return (float(input),)
 
 
 class basicIn_Sampler:

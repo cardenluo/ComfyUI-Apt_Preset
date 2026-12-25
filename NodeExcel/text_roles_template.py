@@ -2,6 +2,7 @@
 
 CSV 使用组词页面的列：标题、类型、分类、内容、变量。模板分类名称可为“模板”或“模版”，
 模板里的 ``{分类}`` 会由同类型、同分类的条目内容替换。
+类型分为通用类型（无模板，选中的分类内容直接追加到文本框）和专用类型（有模板，按模板替换）。
 """
 
 import csv
@@ -61,6 +62,19 @@ class text_Prompt_library:
         return name in cls.TEMPLATE_CATEGORIES or "模板" in name or "模版" in name
 
     @classmethod
+    def has_template(cls, categories):
+        return any(cls.is_template_category(name) for name in (categories or {}))
+
+    @classmethod
+    def split_types(cls, data=None):
+        """按是否自带模板分类拆分为通用类型与专用类型。"""
+        data = cls.load_data() if data is None else (data or {})
+        general, special = [], []
+        for type_name, categories in data.items():
+            (special if cls.has_template(categories) else general).append(type_name)
+        return general, special
+
+    @classmethod
     def templates_for(cls, categories):
         """合并模板分类；没有模板时自动生成一个由所有分类组成的默认模板。"""
         templates = {}
@@ -80,6 +94,7 @@ class text_Prompt_library:
     def ui_data(cls):
         """前端所需的轻量数据；每次请求都重读 CSV，编辑数据后刷新浏览器即可。"""
         data = cls.load_data()
+        general_types, special_types = cls.split_types(data)
         types = {}
         for type_name, categories in data.items():
             templates = cls.templates_for(categories)
@@ -87,44 +102,66 @@ class text_Prompt_library:
                 "templates": templates,
                 "categories": categories,
             }
-        return {"types": types, "max_variables": cls.MAX_VARIABLES}
+        return {
+            "types": types,
+            "general_types": general_types,
+            "special_types": special_types,
+            "max_variables": cls.MAX_VARIABLES,
+        }
 
     @classmethod
     def INPUT_TYPES(cls):
         data = cls.load_data()
-        type_names = list(data) or ["None"]
+        general_types, special_types = cls.split_types(data)
         # JS 会在选择类型后缩小菜单范围。这里仍保留全量候选，确保 ComfyUI
         # 后端校验来自动态菜单的值时不会判定为非法枚举值。
         template_names = []
         value_names = []
-        for categories in data.values():
-            for title in cls.templates_for(categories):
+        for type_name in special_types:
+            for title in cls.templates_for(data[type_name]):
                 if title not in template_names:
                     template_names.append(title)
+        for categories in data.values():
             for items in categories.values():
                 for title in items:
                     if title not in value_names:
                         value_names.append(title)
+        # 按界面分组顺序排列：通用类型 -> 通用文本框 -> 通用分类下拉 -> 专用类型 -> 模板 -> 模板变量下拉。
         required = {
-            "text_type": (type_names, {"label": "类型"}),
+            "general_type": (["None", *general_types], {"label": "通用类型"}),
+            "general_text": ("STRING", {
+                "default": "", "multiline": True,
+                "label": "通用提示词",
+                "placeholder": "选择下方分类直接追加，每行一条；也可手动编辑",
+            }),
+            **{
+                f"general_value_{index}": (["None", *value_names], {"label": f"通用分类{index}"})
+                for index in range(1, cls.MAX_VARIABLES + 1)
+            },
+            "special_type": (["None", *special_types], {"label": "专用类型"}),
             "template": (["None", *template_names], {"label": "模板"}),
             "template_preview": ("STRING", {
                 "default": "", "multiline": True,
                 "label": "模板预览（可编辑）",
                 "placeholder": "选择模板后自动填入；手动删除 {变量} 即成为固定文本",
             }),
+            **{
+                f"value_{index}": (["None", *value_names], {"label": f"专属变量{index}"})
+                for index in range(1, cls.MAX_VARIABLES + 1)
+            },
         }
-        optional = {
-            f"value_{index}": (["None", *value_names], {"label": f"名称{index}"})
-            for index in range(1, cls.MAX_VARIABLES + 1)
-        }
-        return {"required": required, "optional": optional}
+        return {"required": required}
 
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("提示词",)
     FUNCTION = "generate"
     CATEGORY = "Apt_Preset/prompt"
-    DESCRIPTION = "从 text_roles.csv 选择类型和模板；{分类名} 会替换为同类型分类内容，None 随机填充。"
+    DESCRIPTION = "通用类型选中分类后按行追加到文本框；专用类型按模板替换 {分类名}，None 随机填充；两者按行合并输出。"
+
+    @classmethod
+    def VALIDATE_INPUTS(cls, **_kwargs):
+        """类型下拉仅用于前端填充，回选 None 时仍应允许执行。"""
+        return True
 
     @classmethod
     def IS_CHANGED(cls, **_kwargs):
@@ -140,9 +177,9 @@ class text_Prompt_library:
                 names.append(name)
         return names
 
-    def generate(self, text_type, template, template_preview="", **kwargs):
+    def generate(self, general_type, general_text, special_type, template, template_preview="", **kwargs):
         data = self.load_data()
-        categories = data.get(str(text_type), {})
+        categories = data.get(str(special_type), {})
         templates = self.templates_for(categories)
         # 有预览时它就是用户当前模板；用户删除某个 {变量} 后，该处自然保留为固定文本。
         source = str(template_preview or "")
@@ -163,7 +200,11 @@ class text_Prompt_library:
             else:
                 value = str(choices.get(selected, ""))
             result = result.replace("{" + category_name + "}", value)
-        return (result,)
+
+        # 通用输出只取文本框内容；general_type 仅用于前端选择填充，回选 None 不影响已填内容。
+        general_part = str(general_text or "").strip()
+        special_part = result.strip()
+        return ("\n".join(part for part in (general_part, special_part) if part),)
 
 
 if PromptServer is not None and web is not None:

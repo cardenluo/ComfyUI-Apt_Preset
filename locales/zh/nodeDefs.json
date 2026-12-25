@@ -12545,7 +12545,9 @@
 "text_Prompt_library": {
     "display_name": "text_提示词库",
    "inputs": {
-      "text_type": {"name": "类型" },
+      "general_type": {"name": "通用类型" },
+      "general_text": {"name": "通用提示词" },
+      "special_type": {"name": "专用类型" },
       "template": {"name": "模板" }},    
     "outputs": { "0": { "name": "提示词"} } 
    },

@@ -3456,3 +3456,730 @@ ZC-CJ-03454,1796465194,HDR 高动态,详情页,画质,HDR 高动态,HDR high dyn
 ZC-CJ-03455,1796465195,细节无损,详情页,画质,细节无损,lossless detail,,,0
 ZC-CJ-03456,1796465196,超采样锐化,详情页,画质,超采样锐化,supersampled sharpening,,,0
 ZC-CJ-03457,1796465197,电影级质感,详情页,画质,电影级质感,cinematic texture,,,0
+ZC-CJ-03588,1798127668,摇滚_豆包,音乐说明_豆包,模板,做一首摇滚，用{主奏乐器}带头，鼓要有力，贝斯贴着鼓走；{人声}来唱，{节奏}，情绪{情绪}，声音{空间感}。主歌先收着，副歌把吉他加厚、鼓打满，中间留一段吉他独奏，最后再冲一次副歌收住。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Rock,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03589,1798127668,独立摇滚_豆包,音乐说明_豆包,模板,做一首独立摇滚，别做得太精致，保留排练室里那种粗糙感；{主奏乐器}在前面走，鼓声真实不修，贝斯简单；{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。副歌只加一层和声，不堆乐器，结尾慢慢淡出。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Indie Rock,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03590,1798127668,重金属_豆包,音乐说明_豆包,模板,做一首重金属，{主奏乐器}开大失真，双踩鼓密集往下砸，贝斯跟着吉他一起走；{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。开头先给一段重复的吉他，副歌加高八度和声，中间来一段双吉他互飙。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Heavy Metal,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03591,1798127668,朋克_豆包,音乐说明_豆包,模板,做一首朋克，三大件直接开录，{主奏乐器}快速扫弦，鼓只打军鼓和踩镲，贝斯冲在最前面；{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。整首短一点，两分钟以内，副歌大家一起喊，不要过门。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Punk,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03592,1798127668,流行_豆包,音乐说明_豆包,模板,做一首流行歌，{主奏乐器}铺底，主歌留空间给人声，副歌把鼓、贝斯和亮色的合成器一起加进来；{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。副歌旋律要抓耳、能跟着哼，桥段先降下来再抬回最后一遍副歌。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Pop,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03593,1798127668,抒情情歌_豆包,音乐说明_豆包,模板,做一首抒情情歌，前奏只留{主奏乐器}，主歌用分解和弦慢慢铺，副歌才进鼓和弦乐；{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。桥段只剩人声和钢琴，最后一遍副歌升高半音，把情绪推到最高再收。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Power Ballad,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03594,1798127668,R&B_豆包,音乐说明_豆包,模板,做一首R&B，鼓点之间留很多空隙，贝斯走旋律线，{主奏乐器}用柔和的和弦铺出暖色；{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。副歌叠三层人声做和音，中间留一段即兴转音，咬字要松弛。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,R&B,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03595,1798127668,灵魂乐_豆包,音乐说明_豆包,模板,做一首灵魂乐，人声要有感染力，副歌后面跟一群伴唱呼应，铜管在副歌进来接话；{主奏乐器}打底，{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。最后一遍副歌把人声和伴唱一层层推上去。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Soul,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03596,1798127668,古典室内乐_豆包,音乐说明_豆包,模板,做一段古典室内乐，{主奏乐器}领奏，弦乐四重奏为主，声部之间一问一答，力度从很轻慢慢推到很满；{人声}，{节奏}，情绪{情绪}，声音{空间感}。先出现主题，中间展开变化，最后回到主题再收尾，不要电子乐器。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Chamber Classical,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03597,1798127668,交响史诗_豆包,音乐说明_豆包,模板,做一段交响史诗配乐，低音由大提琴和低音提琴垫住，{主奏乐器}吹主题，定音鼓和镲在转折处砸下来；{人声}，{节奏}，情绪{情绪}，声音{空间感}。开头安静，一层层加乐器，到高潮全体齐奏，最后只留弦乐长音收。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Epic Orchestral,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03598,1798127668,电影配乐_豆包,音乐说明_豆包,模板,做一段电影配乐，跟着画面走，不要明显的副歌；{主奏乐器}先把主题吹出来，再让主题在不同乐器之间传递，中段留一片没有旋律的铺底做紧张感；{人声}，{节奏}，情绪{情绪}，声音{空间感}。结尾不要唱完就收，留一个悬着的余音。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Cinematic Score,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03599,1798127668,电子舞曲_豆包,音乐说明_豆包,模板,做一首电子舞曲，四拍鼓从头到尾，主歌只用合成器和低音，副歌前用一个往上冲的音效把人吊起来，到爆发点所有声音一起砸下；{主奏乐器}带头，{人声}，{节奏}，情绪{情绪}，声音{空间感}。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,EDM,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03600,1798127668,合成器浪潮_豆包,音乐说明_豆包,模板,做一首复古合成器浪潮，鼓机打底加很长的军鼓混响，贝斯一路八分音符往前走，副歌用宽厚的锯齿波主音；{主奏乐器}带头，{人声}，{节奏}，情绪{情绪}，声音{空间感}。听起来像八十年代夜晚的公路。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Synthwave,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03601,1798127668,氛围音乐_豆包,音乐说明_豆包,模板,做一段氛围音乐，几乎没有鼓点，声音慢慢在空间里移动，偶尔有细微的噪声浮出来；{主奏乐器}铺底，{人声}，{节奏}，情绪{情绪}，声音{空间感}。不要副歌，分三段慢慢展开，音量起伏很小。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Ambient,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03602,1798127668,嘻哈说唱_豆包,音乐说明_豆包,模板,做一首说唱，鼓机打底，{主奏乐器}垫一条简单的和弦，采样循环四到八小节不换，低音低沉贴地；{人声}念说唱，{节奏}，情绪{情绪}，声音{空间感}。副歌用一句短话反复，主歌每十六小节换一次押韵的落点，咬字要清楚。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Hip-Hop,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03603,1798127668,Lo-fi_豆包,音乐说明_豆包,模板,做一首Lo-fi，鼓点松散偏慢，钢琴用柔和的和弦循环，加一点黑胶噪声和轻微走音，整体听着有点旧；{主奏乐器}带头，{人声}，{节奏}，情绪{情绪}，声音{空间感}。不需要明显副歌，靠音色慢慢变化。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Lo-fi,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03604,1798127668,国风_豆包,音乐说明_豆包,模板,做一首国风，五声音阶写旋律，{主奏乐器}在前面领，弦乐和电子铺底托住厚度，鼓点用板鼓定节奏；{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。中间留一段器乐独奏，尾音用滑音收。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Chinese Style,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03605,1798127668,民谣乡村_豆包,音乐说明_豆包,模板,做一首民谣，木吉他边弹边唱，加一点口琴或班卓琴，鼓只用刷子轻轻推；{主奏乐器}带头，{人声}，{节奏}，情绪{情绪}，声音{空间感}。副歌加一层和声和拍手，中间给乐器一段独奏，结尾自然收。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Folk & Country,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03606,1798127668,爵士布鲁斯_豆包,音乐说明_豆包,模板,做一首爵士布鲁斯，钢琴、低音提琴和刷鼓三件套，和弦用带延伸音的色彩，乐手之间留空间即兴；{主奏乐器}带头，{人声}，{节奏}，情绪{情绪}，声音{空间感}。先走主题，再让萨克斯和钢琴轮流独奏，最后回到主题收。整首不要突然变速，人声要清楚站在前面，副歌明显比主歌更满，结尾自然收住别硬切，不要有爆音和杂音。,,Jazz & Blues,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03607,1798127668,雷鬼拉丁_豆包,音乐说明_豆包,模板,做一首雷鬼，吉他切在反拍上，贝斯低沉圆润地走，鼓强调第三拍；{主奏乐器}打底，{人声}唱，{节奏}，情绪{情绪}，声音{空间感}。副歌加一层呼应式的合唱，中间让打击乐单独说一段话。全程别忽快忽慢，人声靠前听得清，段落之间留一点呼吸，结尾干净收住，不要糊、不要爆音。,,Reggae & Latin,主奏乐器|人声|情绪|节奏|空间感,0
+ZC-CJ-03608,1798127668,失真电吉他,音乐说明_豆包,主奏乐器,失真电吉他,,,,0
+ZC-CJ-03609,1798127668,木吉他指弹,音乐说明_豆包,主奏乐器,木吉他指弹,,,,0
+ZC-CJ-03610,1798127668,钢琴,音乐说明_豆包,主奏乐器,钢琴,,,,0
+ZC-CJ-03611,1798127668,古筝,音乐说明_豆包,主奏乐器,古筝,,,,0
+ZC-CJ-03612,1798127668,笛子,音乐说明_豆包,主奏乐器,笛子,,,,0
+ZC-CJ-03613,1798127668,二胡,音乐说明_豆包,主奏乐器,二胡,,,,0
+ZC-CJ-03614,1798127668,合成器,音乐说明_豆包,主奏乐器,合成器,,,,0
+ZC-CJ-03615,1798127668,萨克斯,音乐说明_豆包,主奏乐器,萨克斯,,,,0
+ZC-CJ-03616,1798127668,小提琴,音乐说明_豆包,主奏乐器,小提琴,,,,0
+ZC-CJ-03617,1798127668,口琴,音乐说明_豆包,主奏乐器,口琴,,,,0
+ZC-CJ-03618,1798127668,手鼓,音乐说明_豆包,主奏乐器,手鼓,,,,0
+ZC-CJ-03619,1798127668,电钢琴,音乐说明_豆包,主奏乐器,电钢琴,,,,0
+ZC-CJ-03620,1798127668,沙哑男声,音乐说明_豆包,人声,沙哑男声,,,,0
+ZC-CJ-03621,1798127668,低沉男声,音乐说明_豆包,人声,低沉男声,,,,0
+ZC-CJ-03622,1798127668,清亮女声,音乐说明_豆包,人声,清亮女声,,,,0
+ZC-CJ-03623,1798127668,空灵女声,音乐说明_豆包,人声,空灵女声,,,,0
+ZC-CJ-03624,1798127668,少年音,音乐说明_豆包,人声,少年音,,,,0
+ZC-CJ-03625,1798127668,童声,音乐说明_豆包,人声,童声,,,,0
+ZC-CJ-03626,1798127668,甜美少女声,音乐说明_豆包,人声,甜美少女声,,,,0
+ZC-CJ-03627,1798127668,说唱男声,音乐说明_豆包,人声,说唱男声,,,,0
+ZC-CJ-03628,1798127668,多人和声,音乐说明_豆包,人声,多人和声,,,,0
+ZC-CJ-03629,1798127668,纯音乐没人唱,音乐说明_豆包,人声,纯音乐没人唱,,,,0
+ZC-CJ-03630,1798127668,热血,音乐说明_豆包,情绪,热血,,,,0
+ZC-CJ-03631,1798127668,温柔,音乐说明_豆包,情绪,温柔,,,,0
+ZC-CJ-03632,1798127668,忧伤,音乐说明_豆包,情绪,忧伤,,,,0
+ZC-CJ-03633,1798127668,空灵,音乐说明_豆包,情绪,空灵,,,,0
+ZC-CJ-03634,1798127668,庄严,音乐说明_豆包,情绪,庄严,,,,0
+ZC-CJ-03635,1798127668,欢快,音乐说明_豆包,情绪,欢快,,,,0
+ZC-CJ-03636,1798127668,紧张,音乐说明_豆包,情绪,紧张,,,,0
+ZC-CJ-03637,1798127668,怀旧,音乐说明_豆包,情绪,怀旧,,,,0
+ZC-CJ-03638,1798127668,浪漫,音乐说明_豆包,情绪,浪漫,,,,0
+ZC-CJ-03639,1798127668,治愈,音乐说明_豆包,情绪,治愈,,,,0
+ZC-CJ-03640,1798127668,慢一点,音乐说明_豆包,节奏,慢一点,,,,0
+ZC-CJ-03641,1798127668,中速稳,音乐说明_豆包,节奏,中速稳,,,,0
+ZC-CJ-03642,1798127668,快一点,音乐说明_豆包,节奏,快一点,,,,0
+ZC-CJ-03643,1798127668,很带劲,音乐说明_豆包,节奏,很带劲,,,,0
+ZC-CJ-03644,1798127668,摇摆,音乐说明_豆包,节奏,摇摆,,,,0
+ZC-CJ-03645,1798127668,切分跳跃,音乐说明_豆包,节奏,切分跳跃,,,,0
+ZC-CJ-03646,1798127668,进行曲式,音乐说明_豆包,节奏,进行曲式,,,,0
+ZC-CJ-03647,1798127668,自由散板,音乐说明_豆包,节奏,自由散板,,,,0
+ZC-CJ-03648,1798127668,空旷大厅,音乐说明_豆包,空间感,空旷大厅,,,,0
+ZC-CJ-03649,1798127668,贴耳很近,音乐说明_豆包,空间感,贴耳很近,,,,0
+ZC-CJ-03650,1798127668,老磁带感,音乐说明_豆包,空间感,老磁带感,,,,0
+ZC-CJ-03651,1798127668,干净录音棚,音乐说明_豆包,空间感,干净录音棚,,,,0
+ZC-CJ-03652,1798127668,教堂余音,音乐说明_豆包,空间感,教堂余音,,,,0
+ZC-CJ-03653,1798127668,夜店低频,音乐说明_豆包,空间感,夜店低频,,,,0
+ZC-CJ-03654,1798127668,极简安静,音乐说明_豆包,空间感,极简安静,,,,0
+ZC-CJ-03656,1798202861,体育场燃向摇滚,音乐说明_ace,模板,音乐说明：摇滚（Rock）体育场燃向版本。主奏{主奏乐器·乐队}承担 riff 与尾奏 solo，{节奏组·乐队}是真鼓与失真贝斯的硬底盘，{人声配置}在副歌全力开口、胸声顶到高音区；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。主歌把吉他收干净留出人声，副歌开到全频并把军鼓和踩镲顶到前面，间奏留八到十六小节给主音吉他，最后一遍副歌叠一层高八度和声，终段用齐唱加厚而不是再加乐器。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Stadium rock. Lead {主奏乐器·乐队} carries the riff and closing solo; {节奏组·乐队} a hard floor of live drums and distorted bass; {人声配置} opens up in chest voice in the chorus. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Verses roll the guitar clean for the voice, choruses open the full spectrum with snare and hats forward; leave eight to sixteen bars for the lead guitar and double the last chorus an octave up; thicken the final chant with gang vocals rather than more instruments. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Rock|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03657,1798202861,布鲁斯摇滚,音乐说明_ace,模板,音乐说明：布鲁斯摇滚（Blues Rock）。主奏{主奏乐器·乐队}走十二小节布鲁斯乐句，{节奏组·乐队}保持摇摆三连音律动，{人声配置}沙哑贴地演唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。编曲留出问答空间：人声唱一句，主奏乐器在空档里回一句，句尾用推弦或滑音收；吉他保留指弹杂音和过载的毛边，贝斯跟行走低音，鼓组刷出拖曳感，不要把空隙填满。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Blues rock. Lead {主奏乐器·乐队} on twelve-bar licks; {节奏组·乐队} holding a swinging triplet groove; {人声配置} gritty and close to the ground. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Leave call-and-response room: the voice states a line and the lead answers in the gap, ending phrases on a bend or slide; keep finger noise and overdrive grit on the guitar, walking bass, brushed drag feel on drums, never filling the space. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Rock|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03658,1798202861,织体独立摇滚,音乐说明_ace,模板,音乐说明：独立摇滚（Indie Rock）吉他织体版本。主奏{主奏乐器·乐队}用多层干净吉他叠出音墙，{节奏组·乐队}走中速推进，{人声配置}在声部中间偏后、不做强力演唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。两把吉他一高一低错开声像，预副歌加延迟和混响把空间撑开，副歌不靠失真堆叠而靠吉他层叠和鼓的推进；段落切换保持同一把吉他的动机反复出现，形成记忆点。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Indie rock, layered-guitar version. Lead {主奏乐器·乐队} stacks clean guitars into a wall; {节奏组·乐队} mid-tempo drive; {人声配置} sits slightly back in the mix, no belting. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Pan the two guitars high and low apart; widen the pre-chorus with delay and reverb; build the chorus with guitar layering and drum drive rather than distortion; keep the same guitar motif recurring as the hook. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Indie Rock|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03659,1798202861,低保真卧室独立,音乐说明_ace,模板,音乐说明：卧室独立（Bedroom Indie）低保真版本。主奏{主奏乐器·叙事}是一件录得很随意的琴，{节奏组·叙事}只有轻拍和踏脚，{人声配置}压着嗓子轻声唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。保留房间的底噪和弹错的小瑕疵，混音不追求干净：人声留一点混响，乐器只在副歌多进一件；整体像一晚上在卧室里录完的小样，留白和偶然感比精致度重要。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Bedroom indie, lo-fi version. Lead {主奏乐器·叙事}, an informally recorded guitar or piano; {节奏组·叙事} only light taps and a foot stomp; {人声配置} close-mic, half-spoken. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Keep room noise and small performance slips; do not chase a clean mix: leave reverb on the voice, add only one instrument in the chorus. The whole piece should feel like a demo recorded overnight in a bedroom; space and accident matter more than polish. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Indie Rock|叙事,主奏乐器·叙事|节奏组·叙事|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03660,1798202861,双吉他金属,音乐说明_ace,模板,音乐说明：重金属（Heavy Metal）双吉他版本。主奏{主奏乐器·乐队}用低音弦失真 riff 推进，{节奏组·乐队}是双踩鼓与切分重音，{人声配置}在清嗓与嘶吼之间切换；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。每个段落由一个 riff 定义，副歌把 riff 简化成和弦块让歌词站住；桥段做一次降速 breakdown，只留鼓与低音弦，再全速回归。吉他双轨左右分布，低频交给贝斯，中频不被吉他堆满。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Heavy metal, dual-guitar version. Lead {主奏乐器·乐队} drives low-string distorted riffs; {节奏组·乐队} double-kick drums with syncopated hits; {人声配置} switching clean and harsh. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Each section is defined by one riff; the chorus simplifies it into chord blocks so the words land; the bridge drops to a half-time breakdown with drums and low strings only before returning at full speed. Double-track guitars left and right, bass owns the low end, leave the midrange clear. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Heavy Metal|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03661,1798202861,交响力量金属,音乐说明_ace,模板,音乐说明：交响力量金属（Symphonic Power Metal）。主奏{主奏乐器·管弦}走铜管与弦乐齐奏旋律，{节奏组·管弦}用定音鼓和军鼓滚奏做正步底盘，{人声配置}以高音区主唱加合唱垫底；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。金属 riff 与管弦和声并行，副歌合唱团铺满高音区，桥段抽掉打击乐只留弦乐长音，终副歌全编制齐奏，混响拉到教堂级，动态从极弱到轰鸣拉开。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Symphonic power metal. Lead {主奏乐器·管弦} carries brass and unison string melody; {节奏组·管弦} timpani and snare rolls as a marching floor; {人声配置} a high-range lead with choir underneath. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Run metal riffs against orchestral harmony, let the choir fill the high register in the chorus; drop percussion for sustained strings in the bridge, then full tutti in the final chorus with cathedral reverb and a very wide dynamic arc. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Heavy Metal|管弦,主奏乐器·管弦|节奏组·管弦|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03662,1798202861,三和弦冲刺朋克,音乐说明_ace,模板,音乐说明：朋克（Punk）三和弦冲刺版本。主奏{主奏乐器·乐队}用三个和弦直给，{节奏组·乐队}是全力冲刺的鼓与八分音符贝斯，{人声配置}半喊半唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。整首歌压在两分钟上下，不录第二遍吉他叠轨，保留起音杂音和换气声；副歌只靠齐唱加厚，结束用一个干净的下切而不是淡出，段落之间不加过渡。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Punk, three-chord sprint. Lead {主奏乐器·乐队} plays three chords straight; {节奏组·乐队} an all-out sprint of drums and eighth-note bass; {人声配置} half shouted. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Keep the whole song near two minutes, skip the second guitar overdub, keep pick noise and breaths; thicken the chorus with gang vocals only, end on a clean cut instead of a fade, no transitions between sections. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Punk|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03663,1798202861,旋律流行朋克,音乐说明_ace,模板,音乐说明：流行朋克（Pop-Punk）。主奏{主奏乐器·流行}用明亮的扫弦吉他，{节奏组·流行}保持快但稳的四拍，{人声配置}年轻明亮、句句跟得上节奏；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。副歌写一条容易跟唱的旋律线，和弦循环简单，吉他保持轻度过载而不是重金属墙；预副歌鼓点加花推一下，副歌叠两层和声，尾奏重复核心句直到切断。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Pop-punk. Lead {主奏乐器·流行} on bright strummed guitars; {节奏组·流行} fast but steady four-on-the-floor; {人声配置} young and bright, locked to the groove. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Write a sing-along chorus line over a simple chord loop, keep guitars at light overdrive rather than a metal wall; add a drum fill in the pre-chorus, double the chorus with two harmony layers, repeat the hook in the outro until a hard cut. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Punk|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03664,1798202861,明亮副歌流行,音乐说明_ace,模板,音乐说明：流行（Pop）明亮副歌版本。主奏{主奏乐器·流行}给副歌一条四到八小节的 hook，{节奏组·流行}稳定推进，{人声配置}在最前；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。前奏不超过八秒，主歌两句把画面说清，预副歌只做抬升张力一件事；副歌旋律落在容易跟唱的位置，二三段之间用一次抽空再落回，配器每段只多进一件，保证人声始终居中。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Pop, bright-chorus version. Lead {主奏乐器·流行} gives the chorus a four-to-eight-bar hook; {节奏组·流行} steady drive; {人声配置} front and center. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Intro under eight seconds, two verse lines to set the picture, the pre-chorus only lifts tension; the chorus melody lands where a listener can sing along; empty one bar between sections, add only one instrument per section, keep the voice centered. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Pop|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03665,1798202861,复古城市流行,音乐说明_ace,模板,音乐说明：城市流行（City Pop）复古版本。主奏{主奏乐器·流行}带电钢琴和略带 chorus 的吉他，{节奏组·流行}走松弛的中速放克节拍，{人声配置}慵懒贴耳；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。贝斯走旋律线不跟节拍，铜管在间奏做短促填充；整体带磁带饱和与黑胶噪底，混响短而近，副歌和声薄一点，保留八十年代夜晚开车的松弛感。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"City Pop, retro version. Lead {主奏乐器·流行} with electric piano and chorus-tinged guitar; {节奏组·流行} a loose mid-tempo funk beat; {人声配置} lazy and close. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. The bass carries a melodic line instead of locking the beat; brass fills the instrumental break; use tape saturation and vinyl crackle, short near-field reverb, thin chorus harmonies, and keep the laid-back eightyies night-drive feel. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Pop|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03666,1798202861,钢琴女声情歌,音乐说明_ace,模板,音乐说明：抒情情歌（Piano Ballad）女声版本。主奏{主奏乐器·流行}是毡音钢琴，{节奏组·流行}只有稀疏鼓点和低音衬底，{人声配置}脆弱、贴麦、句尾带气声；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。第一段只有钢琴与人声，第二段加一把大提琴或低音，副歌才进轻鼓；混响用房间感而不是大厅，人声不做修音拉直，每句之间留呼吸，终副歌升一个小度把情绪推上去。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Piano ballad, female version. Lead {主奏乐器·流行} a felt piano; {节奏组·流行} sparse drum hits and low support; {人声配置} fragile, close-mic, breathy tails. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. First section piano and voice only, add a cello or low line in the second, light drums only in the chorus; use room reverb rather than a hall, keep the vocal uncorrected, leave breaths between lines, lift the final chorus by a semitone. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Ballad|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03667,1798202861,木吉他男声情歌,音乐说明_ace,模板,音乐说明：抒情情歌（Acoustic Ballad）男声版本。主奏{主奏乐器·叙事}是一把指弹木吉他，{节奏组·叙事}几乎不存在，只有轻踏拍，{人声配置}低中音区、叙事口吻；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。编曲一寸一寸加：主歌只有琴与人声，副歌加和声或第二把琴，桥段才允许出现弦乐；保留手指在弦上的杂音和房间反射，混音不挤，人声像坐在对面说话。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Acoustic ballad, male version. Lead {主奏乐器·叙事} a fingerpicked acoustic guitar; {节奏组·叙事} nearly absent, just a soft stomp; {人声配置} low mid, storytelling. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Add one inch at a time: verse guitar and voice only, add a harmony or second guitar in the chorus, strings only at the bridge; keep finger noise and room reflections, leave the mix open, the voice as if speaking across a table. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Ballad|叙事,主奏乐器·叙事|节奏组·叙事|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03668,1798202861,当代 R&B,音乐说明_ace,模板,音乐说明：当代 R&B。主奏{主奏乐器·流行}在和弦上留白式演奏，{节奏组·流行}是松散鼓与弹性贝斯，{人声配置}大量转音和叠录；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。主歌留出大片空白给气声和即兴，副歌把同一句叠三到五层形成厚度；鼓组故意偏后让贝斯和人声咬合，段落之间用一次和声转位过渡，人声中频留出位置不被键盘压住。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Contemporary R&B. Lead {主奏乐器·流行} plays sparsely around the chords; {节奏组·流行} loose drums and elastic bass; {人声配置} heavy melisma and stacking. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Leave wide gaps in the verse for breath and ad-libs, stack the same chorus line three to five deep; keep the kit slightly behind the beat so bass and voice lock, cross sections with a chord inversion, keep the vocal midrange clear of the keys. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",R&B|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03669,1798202861,新灵魂 Neo-Soul,音乐说明_ace,模板,音乐说明：新灵魂（Neo-Soul）。主奏{主奏乐器·流行}用电钢琴和偶尔的号角填充，{节奏组·流行}是弹性贝斯加刷鼓，{人声配置}假声与实声交替；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。和声多用九和弦和七和弦，乐句不按小节塞满；贝斯走反拍线条，鼓刷出细碎摇摆，间奏留一段号角或键盘独奏，整体带黑胶温度和房间混响。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Neo-Soul. Lead {主奏乐器·流行} electric piano with occasional horn fills; {节奏组·流行} elastic bass and brushed drums; {人声配置} falsetto alternating with chest voice. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Use ninth and seventh chords, leave phrases out of the bars; the bass plays off-beat lines, brushes keep a loose swing; leave a horn or keyboard solo in the break, with vinyl warmth and room reverb throughout. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",R&B|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03670,1798202861,老式教堂灵魂,音乐说明_ace,模板,音乐说明：老式灵魂乐（Classic Soul）。主奏{主奏乐器·流行}用电风琴和钢琴，{节奏组·流行}带手拍与军鼓重音，{人声配置}领唱加合唱团应答；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。副歌反复把情绪推上去，每遍加一层合唱和一件乐器；领唱在段尾做即兴转音，合唱团用短句应答；终段完全放开不收束，保留现场录音的串音和呼吸。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Classic soul. Lead {主奏乐器·流行} electric organ and piano; {节奏组·流行} handclaps and snare hits; {人声配置} lead with choir response. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Push the chorus up each pass, adding a choir layer and one instrument at a time; the lead improvises runs at phrase ends, the choir answers in short phrases; the final pass opens up with no pullback, keep live bleed and breaths. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Soul|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03671,1798202861,现代灵魂女声,音乐说明_ace,模板,音乐说明：现代灵魂乐（Modern Soul）女声版本。主奏{主奏乐器·流行}是柔和电钢琴，{节奏组·流行}半拍轻鼓和温暖贝斯，{人声配置}温暖厚实、靠后不扎；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。编曲克制：和声慢走，主歌只留琴与贝斯，副歌加一层贝斯人声和轻打击；混响短，人声贴耳，即兴句放在尾段重复两到三遍，整体像深夜小酒馆的现场演唱。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Modern soul, female version. Lead {主奏乐器·流行} soft electric piano; {节奏组·流行} half-time light drums and warm bass; {人声配置} warm and thick, sitting back. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Keep the arrangement restrained: slow harmony, verse keys and bass only, add a bass vocal and light percussion in the chorus; short reverb, close voice, repeat the ad-lib two or three times in the outro, like a late-night lounge set. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Soul|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03672,1798202861,弦乐四重奏,音乐说明_ace,模板,音乐说明：古典室内乐（String Quartet）纯器乐。主奏{主奏乐器·管弦}承担主题与对句，{节奏组·管弦}由低声部节奏脉动代替鼓点；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}。主题先由一件乐器陈述，再由其他声部模仿、倒影或扩大；句法按四小节或八小节呼吸，力度写清从极弱到中强的走向，收尾用完全终止而不是淡出，录制保留弓弦摩擦的细节，不加打击乐。织体在厚与薄之间交替：主段只留主题与低声部，中段其他声部渐次进入；混响宽而长，每件乐器各自留出呼吸口，不留打击乐锚点。混音给主旋律让出中频，整体不做过度压限。输出四十八千赫兹立体声。,"Chamber music, string quartet, instrumental. Lead {主奏乐器·管弦} carries the theme and answers; {节奏组·管弦} replaced by rhythmic motion in the lower voices. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}. State the theme on one instrument, then other voices imitate, invert or augment it; phrase in four- or eight-bar breaths, mark the arc from very soft to mezzo-forte, close on a full cadence rather than a fade; keep bow friction detail, no percussion. Texture alternates thick and thin: the main section keeps the theme and bass only, other voices enter gradually in the middle; wide long reverb, each instrument keeps its own breath, no percussion anchor. Carve midrange for the lead, avoid heavy limiting. Deliver 48 kHz stereo.",Chamber|管弦,主奏乐器·管弦|节奏组·管弦|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03673,1798202861,钢琴三重奏,音乐说明_ace,模板,音乐说明：古典室内乐（Piano Trio）纯器乐。主奏{主奏乐器·管弦}由钢琴承担线条，另两件乐器做伴奏与对话，{节奏组·管弦}靠低音线条和拨弦脉动；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}。三个声部平等对话：钢琴不强压弦乐，主题在三件乐器之间轮流传递；织体在厚与薄之间交替，录音用自然房间混响，不做现代鼓点和电子音色，结尾回到主题轮廓收束。质感上保留自然演奏的细微起伏，不追求修平；主题在不同声部之间轮流传递，留白比堆叠重要。录音用现场房间感，动态缓慢涨落，结尾回到主题轮廓收束。输出四十八千赫兹立体声，长度以主题陈述完整为准。,"Chamber music, piano trio, instrumental. Lead {主奏乐器·管弦} carried by the piano line, the other two instruments accompany and dialogue; {节奏组·管弦} from bass line and pizzicato pulse. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}. The three voices speak equally: piano does not overpower the strings, the theme passes between them; texture alternates thick and thin, use natural room reverb, no modern drums or electronic colors, and close on the theme's outline. Texture: keep natural performance ebb and flow instead of leveling it; pass the theme between voices, space over stacking. Use a live-room recording, slow dynamic swells, and close on the theme's outline. Deliver 48 kHz stereo, as long as the theme needs to finish.",Chamber|管弦,主奏乐器·管弦|节奏组·管弦|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03674,1798202861,史诗战歌,音乐说明_ace,模板,音乐说明：交响史诗（Epic War Anthem）。主奏{主奏乐器·管弦}是铜管齐奏与弦乐跑动，{节奏组·管弦}用定音鼓滚奏和太鼓做半速轰鸣，{人声配置}主唱加男声合唱垫底；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。开头低弦铺底加军鼓滚奏慢慢涨起，副歌铜管齐奏和合唱同时进入；中段抽掉铜管只留人声与弦乐，终段全编制齐奏，混响拉到大厅，低频轰鸣压住但不糊，动态从隐忍到爆发。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Epic war anthem. Lead {主奏乐器·管弦} brass unison and string runs; {节奏组·管弦} timpani rolls and taiko for half-time rumble; {人声配置} lead with male choir underneath. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Open with low strings and snare rolls swelling slowly, bring brass and choir in together at the chorus; drop brass for voice and strings in the middle, tutti in the finale with hall reverb, heavy but not muddy low end, restrained to explosive. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Epic Orchestral|管弦,主奏乐器·管弦|节奏组·管弦|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03675,1798202861,预告英雄配乐,音乐说明_ace,模板,音乐说明：史诗预告（Trailer Music）纯器乐。主奏{主奏乐器·管弦}是铜管断奏和低音弦拉奏，{节奏组·管弦}用大鼓鼓点和打击乐撞击；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}。段落按预告节奏切：呼吸短句后接全频撞击，留白里留一声吊镲尾音；中段加入合成器长音垫底，终段骤停一下再齐奏收尾，低频每一下都有明确落点，不做连续长鼓。织体在厚与薄之间交替：主段只留主题与低声部，中段其他声部渐次进入；混响宽而长，每件乐器各自留出呼吸口，不留打击乐锚点。混音给主旋律让出中频，整体不做过度压限。输出四十八千赫兹立体声。,"Trailer music, instrumental. Lead {主奏乐器·管弦} brass stabs and low-string ostinato; {节奏组·管弦} big drum hits and percussion strikes. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}. Cut sections in trailer rhythm: short breathing phrases then full-spectrum impacts, leave a cymbal tail in the gaps; add a synth pad in the middle, drop out then tutti to close; every low hit has a clear landing point, no continuous drumming. Texture alternates thick and thin: the main section keeps the theme and bass only, other voices enter gradually in the middle; wide long reverb, each instrument keeps its own breath, no percussion anchor. Carve midrange for the lead, avoid heavy limiting. Deliver 48 kHz stereo.",Epic Orchestral|管弦,主奏乐器·管弦|节奏组·管弦|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03676,1798202861,抒情弦乐主题,音乐说明_ace,模板,音乐说明：电影配乐（Emotional Theme）纯器乐抒情主题。主奏{主奏乐器·管弦}以弦乐独奏或竖琴呈示主题，{节奏组·管弦}几乎只有低声部长音；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}。主题先由一件乐器陈述，第二段另一声部接走变奏；混响宽而长，动态缓慢涨落，配器薄到厚逐步堆叠，保留演奏的呼吸和弓弦摩擦，结尾主题淡出留余音。质感上保留自然演奏的细微起伏，不追求修平；主题在不同声部之间轮流传递，留白比堆叠重要。录音用现场房间感，动态缓慢涨落，结尾回到主题轮廓收束。输出四十八千赫兹立体声，长度以主题陈述完整为准。,"Film score, emotional theme, instrumental. Lead {主奏乐器·管弦} a solo string or harp states the theme; {节奏组·管弦} only low sustained notes. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}. One instrument states the theme first, a second voice carries the variation; wide long reverb, slow dynamic swells, thin-to-thick layering, keep breath and bow friction, close on a fading theme with resonance. Texture: keep natural performance ebb and flow instead of leveling it; pass the theme between voices, space over stacking. Use a live-room recording, slow dynamic swells, and close on the theme's outline. Deliver 48 kHz stereo, as long as the theme needs to finish.",Film Score|管弦,主奏乐器·管弦|节奏组·管弦|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03677,1798202861,紧张悬疑氛围,音乐说明_ace,模板,音乐说明：电影配乐（Suspense Cue）纯器乐悬疑段落。主奏{主奏乐器·叙事}是低音弦碎弓和环境合成器，{节奏组·叙事}是稀疏心跳鼓点；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}。和声悬在不解决的和弦上，音高慢慢收紧或慢慢散开；用长音噪声和低频脉动制造不安，不出现明确旋律；段落靠一次静默或一次不协和撞击切换，动态压在低声部，结尾不留解决感。编排上让主题先由一件乐器陈述，其余声部以模仿、对句和长音托住，段落之间靠织体厚薄切换；录音保留演奏触键与音色细节，空间用自然房间混响，动态从极弱缓慢涨到中强，收尾用完全终止而不是淡出。输出四十八千赫兹立体声，无爆音、无削波。,"Film score, suspense cue, instrumental. Lead {主奏乐器·叙事} low-string tremolo and ambient synth; {节奏组·叙事} sparse heartbeat pulse. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}. Keep harmony on unresolved chords, tightening or opening slowly; long noise and sub pulse create unease, no clear melody; switch sections with silence or a dissonant impact, keep dynamics low, end without resolution. Arrangement: one instrument states the theme first, the rest support with imitation, answering phrases and sustained notes; sections shift by textural thickness. Keep touch and timbre detail in the recording, natural room reverb, a slow arc from very soft to mezzo-forte, and close on a full cadence rather than a fade. Deliver 48 kHz stereo with no clipping.",Film Score|叙事,主奏乐器·叙事|节奏组·叙事|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03678,1798202861,四拍 EDM,音乐说明_ace,模板,音乐说明：电子舞曲（EDM）四拍版本。主奏{主奏乐器·电子}是 supersaw 主音和合成器切片，{节奏组·电子}是侧链四拍底鼓，{人声配置}切片式出现；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。前段只给鼓与贝斯建立律动，白噪扫频进过渡，drop 处全频段同时落下；人声在 drop 里做短句重复，第二段 drop 加一层高八度叠音；低频只留一件，侧链呼吸明显。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"EDM, four-on-the-floor. Lead {主奏乐器·电子} supersaw lead and synth chops; {节奏组·电子} sidechained four-on-the-floor kick; {人声配置} chopped phrases. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Open with drums and bass only, sweep noise into the transition, drop the full spectrum at once; keep the voice to short repeated phrases in the drop, add an octave layer to the second drop; one element owns the low end, pumping sidechain. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",EDM|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03679,1798202861,House 律动,音乐说明_ace,模板,音乐说明：House 舞曲。主奏{主奏乐器·电子}是合成器 stab 和电钢琴音色，{节奏组·电子}是四拍底鼓加反拍拍手，{人声配置}处理成短句回声；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。律动松弛不赶，贝斯走连续十六分线条；和声在两小节循环里重复，人声切片做钩子而不是长句；混响留跳舞空间，中段抽掉主音只留鼓和贝斯，尾奏逐步减层而不是硬切。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"House. Lead {主奏乐器·电子} synth stab and electric piano timbre; {节奏组·电子} four-on-the-floor kick with off-beat claps; {人声配置} processed into short echoed phrases. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Keep the groove loose, bass on a continuous sixteenth line; the harmony loops over two bars, vocal chops are the hook not long sentences; leave reverb room for dancing, midway drop the lead for drums and bass, peel layers off in the outro instead of a hard cut. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",House|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03680,1798202861,80s 复古浪潮,音乐说明_ace,模板,音乐说明：合成器浪潮（Synthwave）80 年代复古版本。主奏{主奏乐器·电子}是模拟合成器和琶音，{节奏组·电子}是门限混响鼓机，{人声配置}带处理和少量声码器；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。合成器垫音侧链呼吸，鼓机带门限混响尾音；贝斯走下行线条，副歌主音拉开宽立体声；保留磁带年代毛边，段落用琶音和鼓花衔接，整体是夜晚公路与霓虹的怀旧感。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Synthwave, eighties retro. Lead {主奏乐器·电子} analog synth and arpeggio; {节奏组·电子} gated-reverb drum machine; {人声配置} processed with light vocoder. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Pads pump under sidechain, the machine keeps gated tails; bass runs a descending line, chorus lead opens a wide stereo image; keep tape-era grit, link sections with arpeggios and drum fills, the whole piece feeling like a night road under neon. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Synthwave|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03681,1798202861,暗潮合成器,音乐说明_ace,模板,音乐说明：暗潮浪潮（Dark Synthwave）。主奏{主奏乐器·电子}是冷色长音和方波贝斯，{节奏组·电子}是干脆电子鼓，{人声配置}压低靠后、短延迟；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。合成器只做和声墙和高频点状装饰，副歌靠加宽混响和提升亮度推进而不是加鼓；贝斯当旋律线写，和声悬在小调上，保留一点空洞房间感，节奏僵硬不摇摆。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Dark synthwave. Lead {主奏乐器·电子} cold sustained tones and square-wave bass; {节奏组·电子} dry electronic drums; {人声配置} low and recessed, short delay. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Synths provide a harmonic wall and sparse high points; push the chorus with wider reverb and brighter top rather than more drums; write the bass as a melody, keep minor harmony, a hollow room feel, rigid rhythm with no swing. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Synthwave|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03682,1798202861,长音环境,音乐说明_ace,模板,音乐说明：氛围音乐（Ambient）长音版本，纯器乐。主奏{主奏乐器·叙事}以长音铺底叠和声层，{节奏组·叙事}以极低密度存在或只有极轻脉动；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}。单件乐器进入后停留很久才变化，段落之间靠混响尾巴缝合而不是鼓点切换；动态只做缓慢涨落，全曲不出现明显强拍锚点，混响时间拉长到四秒以上，每个音都不突然起止。质感上保留自然演奏的细微起伏，不追求修平；主题在不同声部之间轮流传递，留白比堆叠重要。录音用现场房间感，动态缓慢涨落，结尾回到主题轮廓收束。输出四十八千赫兹立体声，长度以主题陈述完整为准。,"Ambient, long-tone version, instrumental. Lead {主奏乐器·叙事} sustained tones stacked into harmony; {节奏组·叙事} at very low density or the faintest pulse. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}. Each element stays a long time before changing, sections sewn by reverb tails rather than drum cues; dynamics swell and recede slowly with no strong downbeat, reverb past four seconds, no note starts or stops abruptly. Texture: keep natural performance ebb and flow instead of leveling it; pass the theme between voices, space over stacking. Use a live-room recording, slow dynamic swells, and close on the theme's outline. Deliver 48 kHz stereo, as long as the theme needs to finish.",Ambient|叙事,主奏乐器·叙事|节奏组·叙事|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03683,1798202861,氛围节拍,音乐说明_ace,模板,音乐说明：氛围节拍（Ambient Chill）。主奏{主奏乐器·电子}是环境铺底和点状旋律，{节奏组·电子}是半拍轻鼓，{人声配置}无词吟唱漂浮在远处；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。鼓点被压在声场后方，垫音长而宽；人声只哼短句不承担歌词，段落在背景氛围里自然过渡，不做明显的副歌爆发，留白比满铺重要。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Ambient chill. Lead {主奏乐器·电子} ambient pads and point-like melody; {节奏组·电子} half-time light drums; {人声配置} wordless vocalizing drifting in the distance. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Push the drums behind the stereo field, pads long and wide; the voice hums short phrases, no lyrics, sections transition inside the background atmosphere, no big chorus lift, space over fill. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Ambient|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03684,1798202861,Trap 说唱,音乐说明_ace,模板,音乐说明：嘻哈说唱（Trap）。主奏{主奏乐器·电子}是采样化循环和合成器音色，{节奏组·电子}是 808 低音与滚奏踩镲，{人声配置}按 flow 走；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。循环乐句留出中频缺口给人声，副歌叠一层人声或一句 hook 重复；段落之间用一次鼓的抽离做对比，低频控制在一件乐器上不抢位，踩镲做双倍速滚奏。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Hip hop, trap. Lead {主奏乐器·电子} sampled loop and synth timbre; {节奏组·电子} 808 bass and rolling hats; {人声配置} riding the flow. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Leave a midrange gap in the loop for the voice, double the vocal or repeat a hook in the chorus; contrast sections by pulling the drums out once, one element owns the low end, hats run double-time. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Trap|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03685,1798202861,Boom-Bap 老派,音乐说明_ace,模板,音乐说明：Boom-Bap 老派嘻哈。主奏{主奏乐器·叙事}是黑胶采样循环，{节奏组·叙事}是带颗粒感的碎拍鼓，{人声配置}平稳说唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。鼓点带放克切分和黑胶噪底，采样在两小节里反复；贝斯线条简单，不抢人声；间奏留一段采样独奏或 DJ 搓碟，整体保持九十年代粗犷质感，混音偏干。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Boom-bap old-school hip hop. Lead {主奏乐器·叙事} a vinyl sample loop; {节奏组·叙事} grainy breakbeat; {人声配置} steady rap. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. The beat carries funk cuts and vinyl hiss, the sample loops over two bars; a simple bass line stays out of the voice; leave a sample solo or DJ scratch in the break, keep the nineties rough texture, dry mix. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Boom-Bap|叙事,主奏乐器·叙事|节奏组·叙事|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03686,1798202861,书房学习 Lo-fi,音乐说明_ace,模板,音乐说明：Lo-fi Chill 书房版本，纯器乐。主奏{主奏乐器·叙事}是 Rhodes 电钢琴和弦，{节奏组·叙事}是刷鼓和温暖贝斯；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}。循环和弦进行放松，鼓点松散摇摆；黑胶噪底和轻微磁带 wow 留在混音里，乐器少而清楚，不做突动态变化，背景留一点房间环境声，适合长时间循环播放。编排上让主题先由一件乐器陈述，其余声部以模仿、对句和长音托住，段落之间靠织体厚薄切换；录音保留演奏触键与音色细节，空间用自然房间混响，动态从极弱缓慢涨到中强，收尾用完全终止而不是淡出。输出四十八千赫兹立体声，无爆音、无削波。,"Lo-fi chill, study-room version, instrumental. Lead {主奏乐器·叙事} Rhodes chords; {节奏组·叙事} brushed drums and warm bass. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}. A relaxed looped chord progression, loose swinging drums; keep vinyl crackle and slight tape wow in the mix, few clear instruments, no sudden dynamics, a little room tone in the background, built for long loops. Arrangement: one instrument states the theme first, the rest support with imitation, answering phrases and sustained notes; sections shift by textural thickness. Keep touch and timbre detail in the recording, natural room reverb, a slow arc from very soft to mezzo-forte, and close on a full cadence rather than a fade. Deliver 48 kHz stereo with no clipping.",Lo-fi|叙事,主奏乐器·叙事|节奏组·叙事|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03687,1798202861,雨夜爵士 Lo-fi,音乐说明_ace,模板,音乐说明：雨夜爵士 Lo-fi。主奏{主奏乐器·叙事}是柔和电钢琴加一点爵士七和弦，{节奏组·叙事}半拍轻鼓和低音衬底，{人声配置}只做无词哼唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。节奏拖在拍点后面，和弦留爵士色彩；混响像隔着一层雨，人声短句在背景出现，不做明亮的收尾，段落自然循环，整体温暖而安静。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Rainy-night jazz lo-fi. Lead {主奏乐器·叙事} soft electric piano with jazz seventh chords; {节奏组·叙事} half-time light drums and low support; {人声配置} wordless humming only. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. The rhythm drags behind the beat, chords keep jazz color; reverb sounds through a layer of rain, the voice appears in short background phrases, no bright finish, sections loop naturally, warm and quiet overall. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Lo-fi|叙事,主奏乐器·叙事|节奏组·叙事|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03688,1798202861,古风五声抒情,音乐说明_ace,模板,音乐说明：国风（Guofeng）古风抒情版本。主奏{主奏乐器·地域}走五声音阶旋律，{节奏组·地域}用传统打击乐衬底，{人声配置}叙事口吻略带沙哑；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。旋律按五声或羽调式展开，装饰音加在句尾与换气处；配器以传统乐器为主，避免与现代音色冲突，节奏不按西方四四拍硬压，弦乐铺底做长音托住人声。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Guofeng, ancient-style ballad. Lead {主奏乐器·地域} on a pentatonic melody; {节奏组·地域} traditional percussion support; {人声配置} storytelling, slightly hoarse. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Build the melody on a gong or yu mode, ornaments at phrase ends and breaths; traditional instruments lead, avoid clashing modern timbres, do not force accents into a Western 4/4 grid, strings hold the voice underneath. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Guofeng|地域,主奏乐器·地域|节奏组·地域|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03689,1798202861,国风摇滚,音乐说明_ace,模板,音乐说明：国风摇滚（Guofeng Rock）。主奏{主奏乐器·地域}用古筝或琵琶线条配失真吉他 riff，{节奏组·乐队}是真鼓硬底盘，{人声配置}在副歌全力开口；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。传统乐器在主奏与间奏担旋律，摇滚编制做推进；副歌加厚和声，中段留一段传统乐器独奏，混响保持摇滚乐队的房间感，低频交给贝斯，不叠过多电子音色。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Guofeng rock. Lead {主奏乐器·地域} guzheng or pipa lines paired with a distorted guitar riff; {节奏组·乐队} a hard live-drum floor; {人声配置} fully open at the chorus. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Traditional instruments carry the melody in verses and breaks, the rock lineup drives the groove; thicken chorus harmonies, leave a traditional solo in the middle, keep room reverb of a rock band, bass owns the low end, avoid piling electronic colors. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Guofeng|乐队,主奏乐器·地域|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03690,1798202861,原声叙事民谣,音乐说明_ace,模板,音乐说明：民谣（Folk）原声叙事版本。主奏{主奏乐器·叙事}是指弹木吉他，{节奏组·叙事}极简甚至只用脚打点，{人声配置}贴麦近唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。编曲做减法：全曲最多四件乐器，副歌只加一件（和声或第二把琴或提琴）；人声与琴之间留出听见房间的空隙，换气声不修掉，叙事比旋律更重要。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Folk, acoustic storytelling. Lead {主奏乐器·叙事} a fingerpicked acoustic guitar; {节奏组·叙事} minimal or just a foot tap; {人声配置} close to the mic. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Arrange by subtraction: at most four instruments, add one thing at the chorus (harmony, second guitar or fiddle); leave audible room between voice and guitar, keep breaths, storytelling matters more than melody. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Folk|叙事,主奏乐器·叙事|节奏组·叙事|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03691,1798202861,乡村公路,音乐说明_ace,模板,音乐说明：乡村（Country）公路版本。主奏{主奏乐器·乐队}走叙事线条，{节奏组·乐队}给出二四拍重音，{人声配置}像在讲故事；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。主歌只留三件乐器，副歌才进踏板钢吉他和和声；间奏留八小节器乐段讲情绪而不是炫技，尾奏把副歌旋律用主奏乐器再说一遍，整体轻快向前，布鲁斯染色点到为止。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Country, road-trip version. Lead {主奏乐器·乐队} carries the narrative; {节奏组·乐队} accenting two and four; {人声配置} telling the story straight. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Verse three instruments, pedal steel and harmony at the chorus; leave an eight-bar break for feeling not virtuosity, restate the chorus melody on the lead in the outro, light and forward-moving with only a touch of blues color. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Country|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03692,1798202861,芝加哥布鲁斯,音乐说明_ace,模板,音乐说明：芝加哥布鲁斯（Chicago Blues）。主奏{主奏乐器·乐队}用口琴或滑棒吉他走十二小节，{节奏组·乐队}保持 shuffle 摇摆，{人声配置}沙哑呼应式演唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。人声与主奏乐器做问答，每轮循环第三四小节加一点变化；电吉他带过载毛刺，贝斯跟行走低音，鼓组刷出拖曳感，间奏留一段短独奏，不把十二小节塞满。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Chicago blues. Lead {主奏乐器·乐队} harmonica or slide guitar on twelve bars; {节奏组·乐队} shuffle groove; {人声配置} gritty call-and-response. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Voice and lead trade questions, vary bars three and four of each cycle; the guitar carries overdrive grit, walking bass, brushed drag feel, leave a short solo in the break, do not overfill the cycle. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Blues|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03693,1798202861,摇摆爵士,音乐说明_ace,模板,音乐说明：摇摆爵士（Swing Jazz）。主奏{主奏乐器·乐队}陈述主题后进入即兴，{节奏组·乐队}是三连音摇摆和行走低音，{人声配置}按标准曲方式演唱；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。主题八到十六小节，然后每件乐器各走一轮即兴；和声用七和弦与二五一替代，鼓用刷子或轻镲控制音色，结尾用固定终止句收，整体轻盈不重。律动以十六分切分为骨架，鼓组留出呼吸口，每八小节加一次花；空间上用短混响压近、长混响拉远，主歌贴脸、副歌开阔。人声留一两处气口不要填满，该停的地方一定停。混音要求低频干净不糊、高频不刺耳，峰值不超过负一分贝。输出四十八千赫兹立体声。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Swing jazz. Lead {主奏乐器·乐队} states the head then improvises; {节奏组·乐队} triplet swing with walking bass; {人声配置} singing the standard. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Theme eight to sixteen bars, one improvised chorus per instrument; seventh chords with ii-V substitutions, brushes or light ride for color, a fixed tag ending, light and not heavy. Groove: sixteenth-note syncopation is the skeleton, the kit leaves breathing gaps and adds a fill every eight bars; space is made with short reverbs up close and long reverbs far away, verses intimate and choruses open. Leave one or two breaths in the vocal instead of filling every gap. Mixing: clean low end, no harsh top, peaks under -1 dBFS. Deliver 48 kHz stereo. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Jazz|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03694,1798202861,雷鬼一落,音乐说明_ace,模板,音乐说明：雷鬼（Reggae）一落版本。主奏{主奏乐器·流行}在反拍上做短促切音，{节奏组·流行}是一三拍落地的鼓与厚重贝斯线，{人声配置}松弛靠前；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。吉他只在二四拍刷，贝斯旋律比鼓更显眼；混响用弹簧式短尾，人声加一点延迟回声，整体松弛不赶拍，副歌重复核心句做呼应。质感上给模拟设备留一点染色，鼓机与真鼓叠一层做出年代毛边，主奏乐器带轻微失真的温度；留白比堆叠重要，每个段落只多进一件乐器。人声双轨微差做厚度，不靠修音拉直。混音给中频留出人声位，整体不做过度压限。输出四十八千赫兹立体声，长度以歌词唱完为准。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Reggae, one-drop version. Lead {主奏乐器·流行} chops short strokes on the off-beats; {节奏组·流行} one-drop drums with heavy bass line; {人声配置} relaxed and forward. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Guitar skanks only on two and four, the bass outweighs the drums; spring-style short reverb, a touch of delay echo on the voice, loose and unhurried, repeat the core line in the chorus as response. Texture: let analog gear color the sound slightly, layer a drum machine under the live kit for period grit, and keep a touch of distortion in the lead for warmth; space matters more than stacking, so each section adds only one instrument. Double-track the vocal with a slight drift instead of pitch-correcting it flat. Mixing: carve a pocket in the midrange for the voice, avoid heavy limiting. Deliver 48 kHz stereo, as long as the lyric needs to finish. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Reggae|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03695,1798202861,拉丁萨尔萨,音乐说明_ace,模板,音乐说明：拉丁萨尔萨（Salsa）。主奏{主奏乐器·流行}是钢琴蒙图诺切分和弦与铜管短句，{节奏组·地域}是康加、天巴雷和牛铃的多层打击，{人声配置}热情领唱加合唱呼应；情绪{情绪基调}，速度{速度律动}，结构{歌曲结构}，质感{制作质感}，演唱语言{演唱语言}。节奏层由多件打击乐叠加出切分，铜管在副歌做短促齐奏；人声与合唱交替应答，间奏留钢琴或打击乐独奏，整体热烈跳跃，低频干净不闷。编排上让开头八秒只留主奏动机建立识别度，主歌保持克制，副歌叠三层和声把响度顶上去，桥段抽掉鼓只留铺底与人声，最后一遍副歌再进全编制。混音上人声居中靠前、不糊、齿音不刺，低频避开两百赫兹的淤积，整体响度对齐负十四 LUFS。输出四十八千赫兹立体声，无爆音、无削波。歌词按段落标签书写，歌词主题为{歌词主题}；段落标签单独占一行，标签里不要写编曲提示。,"Latin salsa. Lead {主奏乐器·流行} piano montuno chords and brass stabs; {节奏组·地域} layered congas, timbales and cowbell; {人声配置} enthusiastic lead with chorus response. Mood {情绪基调}, tempo {速度律动}, structure {歌曲结构}, texture {制作质感}, language {演唱语言}. Multiple percussion layers build the syncopation, brass plays short unison hits in the chorus; voice and choir trade calls, leave a piano or percussion solo in the break, hot and danceable, clean low end. Arrangement: the first eight seconds carry only the lead motif so the song is recognizable, verses stay restrained, the chorus stacks three harmony layers to lift the level, the bridge drops the drums to pads and voice, and the final chorus returns at full arrangement. Mixing: vocal centered and forward, never muddy, no harsh sibilance; keep the low end out of the 200 Hz pile-up; aim for -14 LUFS integrated. Deliver 48 kHz stereo with no clipping. Write the lyrics as separate section tags on their own lines; lyric theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Latin|地域,主奏乐器·流行|节奏组·地域|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03696,1798202861,失真电吉他主音,音乐说明_ace,主奏乐器·乐队,失真电吉他主音,distorted electric lead guitar,,,0
+ZC-CJ-03697,1798202861,清音电吉他分解,音乐说明_ace,主奏乐器·乐队,清音电吉他分解,clean electric guitar arpeggios,,,0
+ZC-CJ-03698,1798202861,指弹原声吉他,音乐说明_ace,主奏乐器·乐队,指弹原声吉他,fingerpicked acoustic guitar,,,0
+ZC-CJ-03699,1798202861,滑棒吉他,音乐说明_ace,主奏乐器·乐队,滑棒吉他,slide guitar,,,0
+ZC-CJ-03700,1798202861,双吉他对话,音乐说明_ace,主奏乐器·乐队,双吉他对话,twin guitar harmony lead,,,0
+ZC-CJ-03701,1798202861,口琴,音乐说明_ace,主奏乐器·乐队,口琴,harmonica,,,0
+ZC-CJ-03702,1798202861,提琴（Fiddle）,音乐说明_ace,主奏乐器·乐队,提琴（Fiddle）,fiddle,,,0
+ZC-CJ-03703,1798202861,踏板钢吉他,音乐说明_ace,主奏乐器·乐队,踏板钢吉他,pedal steel guitar,,,0
+ZC-CJ-03704,1798202861,电风琴,音乐说明_ace,主奏乐器·乐队,电风琴,electric organ,,,0
+ZC-CJ-03705,1798202861,罗德电钢琴,音乐说明_ace,主奏乐器·乐队,罗德电钢琴,Rhodes electric piano,,,0
+ZC-CJ-03706,1798202861,三角钢琴,音乐说明_ace,主奏乐器·乐队,三角钢琴,grand piano,,,0
+ZC-CJ-03707,1798202861,萨克斯,音乐说明_ace,主奏乐器·乐队,萨克斯,saxophone,,,0
+ZC-CJ-03708,1798202861,铜管组,音乐说明_ace,主奏乐器·乐队,铜管组,brass section,,,0
+ZC-CJ-03709,1798202861,班卓琴,音乐说明_ace,主奏乐器·乐队,班卓琴,banjo,,,0
+ZC-CJ-03710,1798202861,小提琴独奏,音乐说明_ace,主奏乐器·乐队,小提琴独奏,solo violin,,,0
+ZC-CJ-03711,1798202861,真实鼓组,音乐说明_ace,节奏组·乐队,真实鼓组,live drum kit,,,0
+ZC-CJ-03712,1798202861,双踩金属鼓,音乐说明_ace,节奏组·乐队,双踩金属鼓,double-kick metal drums,,,0
+ZC-CJ-03713,1798202861,门限混响鼓机,音乐说明_ace,节奏组·乐队,门限混响鼓机,gated-reverb drum machine,,,0
+ZC-CJ-03714,1798202861,摇摆律动鼓与贝斯,音乐说明_ace,节奏组·乐队,摇摆律动鼓与贝斯,shuffle groove drums and bass,,,0
+ZC-CJ-03715,1798202861,刷鼓,音乐说明_ace,节奏组·乐队,刷鼓,brushed drums,,,0
+ZC-CJ-03716,1798202861,行走低音提琴,音乐说明_ace,节奏组·乐队,行走低音提琴,walking upright bass,,,0
+ZC-CJ-03717,1798202861,指弹电贝斯,音乐说明_ace,节奏组·乐队,指弹电贝斯,fingerstyle electric bass,,,0
+ZC-CJ-03718,1798202861,失真贝斯,音乐说明_ace,节奏组·乐队,失真贝斯,distorted bass,,,0
+ZC-CJ-03719,1798202861,拍手与踏脚,音乐说明_ace,节奏组·乐队,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-03720,1798202861,碎拍鼓组（Breakbeat）,音乐说明_ace,节奏组·乐队,碎拍鼓组（Breakbeat）,breakbeat drums,,,0
+ZC-CJ-03721,1798202861,无鼓，只有心跳般低频,音乐说明_ace,节奏组·乐队,无鼓，只有心跳般低频,"no drums, only a heartbeat sub",,,0
+ZC-CJ-03722,1798202861,模拟合成器主音,音乐说明_ace,主奏乐器·电子,模拟合成器主音,analog synth lead,,,0
+ZC-CJ-03723,1798202861,拨弦合成器琶音,音乐说明_ace,主奏乐器·电子,拨弦合成器琶音,plucked synth arpeggio,,,0
+ZC-CJ-03724,1798202861,复古磁带合成器,音乐说明_ace,主奏乐器·电子,复古磁带合成器,tape-saturated synth,,,0
+ZC-CJ-03725,1798202861,合成器铺底（Pad）,音乐说明_ace,主奏乐器·电子,合成器铺底（Pad）,lush synth pads,,,0
+ZC-CJ-03726,1798202861,Supersaw 主音,音乐说明_ace,主奏乐器·电子,Supersaw 主音,supersaw lead,,,0
+ZC-CJ-03727,1798202861,方波贝斯主音,音乐说明_ace,主奏乐器·电子,方波贝斯主音,square-wave bass lead,,,0
+ZC-CJ-03728,1798202861,FM 电钢琴,音乐说明_ace,主奏乐器·电子,FM 电钢琴,FM electric piano,,,0
+ZC-CJ-03729,1798202861,人声切片,音乐说明_ace,主奏乐器·电子,人声切片,chopped vocal sample,,,0
+ZC-CJ-03730,1798202861,采样拼贴,音乐说明_ace,主奏乐器·电子,采样拼贴,sample collage,,,0
+ZC-CJ-03731,1798202861,模块化噪声,音乐说明_ace,主奏乐器·电子,模块化噪声,modular noise,,,0
+ZC-CJ-03732,1798202861,环境合成器铺底,音乐说明_ace,主奏乐器·电子,环境合成器铺底,ambient synth bed,,,0
+ZC-CJ-03733,1798202861,808 鼓机与滚奏踩镲,音乐说明_ace,节奏组·电子,808 鼓机与滚奏踩镲,808 with rolling hi-hats,,,0
+ZC-CJ-03734,1798202861,侧链压缩四拍底鼓,音乐说明_ace,节奏组·电子,侧链压缩四拍底鼓,sidechained four-on-the-floor kick,,,0
+ZC-CJ-03735,1798202861,俱乐部鼓组,音乐说明_ace,节奏组·电子,俱乐部鼓组,club kit,,,0
+ZC-CJ-03736,1798202861,Trap 双倍踩镲,音乐说明_ace,节奏组·电子,Trap 双倍踩镲,trap double-time hats,,,0
+ZC-CJ-03737,1798202861,碎拍鼓组（Breakbeat）,音乐说明_ace,节奏组·电子,碎拍鼓组（Breakbeat）,breakbeat drums,,,0
+ZC-CJ-03738,1798202861,工业机械节拍,音乐说明_ace,节奏组·电子,工业机械节拍,industrial mechanical beat,,,0
+ZC-CJ-03739,1798202861,鼓机与真鼓叠录,音乐说明_ace,节奏组·电子,鼓机与真鼓叠录,drum machine layered with a live kit,,,0
+ZC-CJ-03740,1798202861,拍手与踏脚,音乐说明_ace,节奏组·电子,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-03741,1798202861,无鼓，只有心跳般低频,音乐说明_ace,节奏组·电子,无鼓，只有心跳般低频,"no drums, only a heartbeat sub",,,0
+ZC-CJ-03742,1798202861,完整管弦乐,音乐说明_ace,主奏乐器·管弦,完整管弦乐,full orchestra,,,0
+ZC-CJ-03743,1798202861,弦乐四重奏,音乐说明_ace,主奏乐器·管弦,弦乐四重奏,string quartet,,,0
+ZC-CJ-03744,1798202861,小提琴独奏,音乐说明_ace,主奏乐器·管弦,小提琴独奏,solo violin,,,0
+ZC-CJ-03745,1798202861,大提琴,音乐说明_ace,主奏乐器·管弦,大提琴,cello,,,0
+ZC-CJ-03746,1798202861,竖琴,音乐说明_ace,主奏乐器·管弦,竖琴,harp,,,0
+ZC-CJ-03747,1798202861,三角钢琴,音乐说明_ace,主奏乐器·管弦,三角钢琴,grand piano,,,0
+ZC-CJ-03748,1798202861,长笛,音乐说明_ace,主奏乐器·管弦,长笛,flute,,,0
+ZC-CJ-03749,1798202861,双簧管,音乐说明_ace,主奏乐器·管弦,双簧管,oboe,,,0
+ZC-CJ-03750,1798202861,钢片琴（Celesta）,音乐说明_ace,主奏乐器·管弦,钢片琴（Celesta）,celesta,,,0
+ZC-CJ-03751,1798202861,马林巴,音乐说明_ace,主奏乐器·管弦,马林巴,marimba,,,0
+ZC-CJ-03752,1798202861,铜管组,音乐说明_ace,主奏乐器·管弦,铜管组,brass section,,,0
+ZC-CJ-03753,1798202861,小号,音乐说明_ace,主奏乐器·管弦,小号,trumpet,,,0
+ZC-CJ-03754,1798202861,长号,音乐说明_ace,主奏乐器·管弦,长号,trombone,,,0
+ZC-CJ-03755,1798202861,管风琴,音乐说明_ace,主奏乐器·管弦,管风琴,pipe organ,,,0
+ZC-CJ-03756,1798202861,定音鼓与军鼓,音乐说明_ace,节奏组·管弦,定音鼓与军鼓,timpani and snare,,,0
+ZC-CJ-03757,1798202861,军鼓进行曲节奏,音乐说明_ace,节奏组·管弦,军鼓进行曲节奏,marching snare cadence,,,0
+ZC-CJ-03758,1798202861,大鼓与钹,音乐说明_ace,节奏组·管弦,大鼓与钹,bass drum and cymbals,,,0
+ZC-CJ-03759,1798202861,室内乐拨弦固定音型,音乐说明_ace,节奏组·管弦,室内乐拨弦固定音型,pizzicato ostinato,,,0
+ZC-CJ-03760,1798202861,低声部节奏脉动,音乐说明_ace,节奏组·管弦,低声部节奏脉动,rhythmic motion in the bass,,,0
+ZC-CJ-03761,1798202861,无节奏，纯长音,音乐说明_ace,节奏组·管弦,无节奏，纯长音,"no pulse, sustained tones only",,,0
+ZC-CJ-03762,1798202861,手鼓与康加,音乐说明_ace,节奏组·管弦,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-03763,1798202861,拍手与踏脚,音乐说明_ace,节奏组·管弦,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-03764,1798202861,清音电吉他分解,音乐说明_ace,主奏乐器·流行,清音电吉他分解,clean electric guitar arpeggios,,,0
+ZC-CJ-03765,1798202861,罗德电钢琴,音乐说明_ace,主奏乐器·流行,罗德电钢琴,Rhodes electric piano,,,0
+ZC-CJ-03766,1798202861,三角钢琴,音乐说明_ace,主奏乐器·流行,三角钢琴,grand piano,,,0
+ZC-CJ-03767,1798202861,模拟合成器主音,音乐说明_ace,主奏乐器·流行,模拟合成器主音,analog synth lead,,,0
+ZC-CJ-03768,1798202861,合成器铺底（Pad）,音乐说明_ace,主奏乐器·流行,合成器铺底（Pad）,lush synth pads,,,0
+ZC-CJ-03769,1798202861,拨弦合成器琶音,音乐说明_ace,主奏乐器·流行,拨弦合成器琶音,plucked synth arpeggio,,,0
+ZC-CJ-03770,1798202861,弦乐填补,音乐说明_ace,主奏乐器·流行,弦乐填补,string pads,,,0
+ZC-CJ-03771,1798202861,铜管组,音乐说明_ace,主奏乐器·流行,铜管组,brass section,,,0
+ZC-CJ-03772,1798202861,电风琴,音乐说明_ace,主奏乐器·流行,电风琴,electric organ,,,0
+ZC-CJ-03773,1798202861,萨克斯,音乐说明_ace,主奏乐器·流行,萨克斯,saxophone,,,0
+ZC-CJ-03774,1798202861,口琴,音乐说明_ace,主奏乐器·流行,口琴,harmonica,,,0
+ZC-CJ-03775,1798202861,马林巴,音乐说明_ace,主奏乐器·流行,马林巴,marimba,,,0
+ZC-CJ-03776,1798202861,尼龙弦吉他,音乐说明_ace,主奏乐器·流行,尼龙弦吉他,nylon-string guitar,,,0
+ZC-CJ-03777,1798202861,电钢琴,音乐说明_ace,主奏乐器·流行,电钢琴,electric piano,,,0
+ZC-CJ-03778,1798202861,四拍底鼓,音乐说明_ace,节奏组·流行,四拍底鼓,four-on-the-floor kick,,,0
+ZC-CJ-03779,1798202861,半拍鼓组,音乐说明_ace,节奏组·流行,半拍鼓组,half-time groove kit,,,0
+ZC-CJ-03780,1798202861,雷鬼一三拍落地鼓,音乐说明_ace,节奏组·流行,雷鬼一三拍落地鼓,reggae one-drop drums,,,0
+ZC-CJ-03781,1798202861,爵士鼓组,音乐说明_ace,节奏组·流行,爵士鼓组,live drum kit,,,0
+ZC-CJ-03782,1798202861,808 低音与踩镲,音乐说明_ace,节奏组·流行,808 低音与踩镲,808 and hats,,,0
+ZC-CJ-03783,1798202861,侧链压缩底鼓,音乐说明_ace,节奏组·流行,侧链压缩底鼓,sidechained kick,,,0
+ZC-CJ-03784,1798202861,鼓机与真鼓叠录,音乐说明_ace,节奏组·流行,鼓机与真鼓叠录,drum machine layered with a live kit,,,0
+ZC-CJ-03785,1798202861,刷鼓,音乐说明_ace,节奏组·流行,刷鼓,brushed drums,,,0
+ZC-CJ-03786,1798202861,手鼓与康加,音乐说明_ace,节奏组·流行,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-03787,1798202861,拍手与和声打击,音乐说明_ace,节奏组·流行,拍手与和声打击,claps and vocal percussion,,,0
+ZC-CJ-03788,1798202861,无鼓，只有贝斯与拍手,音乐说明_ace,节奏组·流行,无鼓，只有贝斯与拍手,"no drums, bass and claps only",,,0
+ZC-CJ-03789,1798202861,古筝,音乐说明_ace,主奏乐器·地域,古筝,guzheng,,,0
+ZC-CJ-03790,1798202861,二胡,音乐说明_ace,主奏乐器·地域,二胡,erhu,,,0
+ZC-CJ-03791,1798202861,琵琶,音乐说明_ace,主奏乐器·地域,琵琶,pipa,,,0
+ZC-CJ-03792,1798202861,笛子,音乐说明_ace,主奏乐器·地域,笛子,dizi bamboo flute,,,0
+ZC-CJ-03793,1798202861,笙,音乐说明_ace,主奏乐器·地域,笙,sheng,,,0
+ZC-CJ-03794,1798202861,三味线,音乐说明_ace,主奏乐器·地域,三味线,shamisen,,,0
+ZC-CJ-03795,1798202861,尺八,音乐说明_ace,主奏乐器·地域,尺八,shakuhachi,,,0
+ZC-CJ-03796,1798202861,西塔琴,音乐说明_ace,主奏乐器·地域,西塔琴,sitar,,,0
+ZC-CJ-03797,1798202861,乌德琴,音乐说明_ace,主奏乐器·地域,乌德琴,oud,,,0
+ZC-CJ-03798,1798202861,卡林巴,音乐说明_ace,主奏乐器·地域,卡林巴,kalimba,,,0
+ZC-CJ-03799,1798202861,马头琴,音乐说明_ace,主奏乐器·地域,马头琴,morin khuur,,,0
+ZC-CJ-03800,1798202861,手碟,音乐说明_ace,主奏乐器·地域,手碟,handpan,,,0
+ZC-CJ-03801,1798202861,太鼓,音乐说明_ace,节奏组·地域,太鼓,taiko drums,,,0
+ZC-CJ-03802,1798202861,框鼓（Frame Drum）,音乐说明_ace,节奏组·地域,框鼓（Frame Drum）,frame drum,,,0
+ZC-CJ-03803,1798202861,手鼓与康加,音乐说明_ace,节奏组·地域,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-03804,1798202861,铃鼓与沙锤,音乐说明_ace,节奏组·地域,铃鼓与沙锤,tambourine and shakers,,,0
+ZC-CJ-03805,1798202861,拍板与木鱼,音乐说明_ace,节奏组·地域,拍板与木鱼,woodblock and clappers,,,0
+ZC-CJ-03806,1798202861,拍手与踏脚,音乐说明_ace,节奏组·地域,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-03807,1798202861,手碟低频共振,音乐说明_ace,节奏组·地域,手碟低频共振,handpan resonance,,,0
+ZC-CJ-03808,1798202861,无固定拍，自由速度,音乐说明_ace,节奏组·地域,无固定拍，自由速度,no fixed pulse,,,0
+ZC-CJ-03809,1798202861,指弹原声吉他,音乐说明_ace,主奏乐器·叙事,指弹原声吉他,fingerpicked acoustic guitar,,,0
+ZC-CJ-03810,1798202861,尼龙弦吉他,音乐说明_ace,主奏乐器·叙事,尼龙弦吉他,nylon-string guitar,,,0
+ZC-CJ-03811,1798202861,钢琴独奏,音乐说明_ace,主奏乐器·叙事,钢琴独奏,solo piano,,,0
+ZC-CJ-03812,1798202861,立式钢琴琶音,音乐说明_ace,主奏乐器·叙事,立式钢琴琶音,upright piano arpeggios,,,0
+ZC-CJ-03813,1798202861,罗德电钢琴,音乐说明_ace,主奏乐器·叙事,罗德电钢琴,Rhodes electric piano,,,0
+ZC-CJ-03814,1798202861,手风琴,音乐说明_ace,主奏乐器·叙事,手风琴,accordion,,,0
+ZC-CJ-03815,1798202861,大提琴,音乐说明_ace,主奏乐器·叙事,大提琴,cello,,,0
+ZC-CJ-03816,1798202861,小提琴独奏,音乐说明_ace,主奏乐器·叙事,小提琴独奏,solo violin,,,0
+ZC-CJ-03817,1798202861,竖琴,音乐说明_ace,主奏乐器·叙事,竖琴,harp,,,0
+ZC-CJ-03818,1798202861,口琴,音乐说明_ace,主奏乐器·叙事,口琴,harmonica,,,0
+ZC-CJ-03819,1798202861,环境合成器铺底,音乐说明_ace,主奏乐器·叙事,环境合成器铺底,ambient synth bed,,,0
+ZC-CJ-03820,1798202861,Lo-fi 采样循环,音乐说明_ace,主奏乐器·叙事,Lo-fi 采样循环,lo-fi sampled loop,,,0
+ZC-CJ-03821,1798202861,轻合成器琶音,音乐说明_ace,主奏乐器·叙事,轻合成器琶音,soft synth arpeggio,,,0
+ZC-CJ-03822,1798202861,无鼓，只有踏拍,音乐说明_ace,节奏组·叙事,无鼓，只有踏拍,"no drums, only a foot stomp",,,0
+ZC-CJ-03823,1798202861,刷鼓,音乐说明_ace,节奏组·叙事,刷鼓,brushed drums,,,0
+ZC-CJ-03824,1798202861,轻鼓组,音乐说明_ace,节奏组·叙事,轻鼓组,light kit,,,0
+ZC-CJ-03825,1798202861,低音提琴拨弦,音乐说明_ace,节奏组·叙事,低音提琴拨弦,plucked upright bass,,,0
+ZC-CJ-03826,1798202861,心跳般低频,音乐说明_ace,节奏组·叙事,心跳般低频,heartbeat sub,,,0
+ZC-CJ-03827,1798202861,鼓机轻拍,音乐说明_ace,节奏组·叙事,鼓机轻拍,soft drum machine,,,0
+ZC-CJ-03828,1798202861,手鼓与康加,音乐说明_ace,节奏组·叙事,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-03829,1798202861,拍手与踏脚,音乐说明_ace,节奏组·叙事,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-03830,1798202861,无节奏，纯留白,音乐说明_ace,节奏组·叙事,无节奏，纯留白,"no pulse, space only",,,0
+ZC-CJ-03831,1798202861,男高音主唱,音乐说明_ace,人声配置,男高音主唱,male tenor lead,,,0
+ZC-CJ-03832,1798202861,男中音主唱,音乐说明_ace,人声配置,男中音主唱,male baritone lead,,,0
+ZC-CJ-03833,1798202861,女声主唱（明亮）,音乐说明_ace,人声配置,女声主唱（明亮）,bright female lead,,,0
+ZC-CJ-03834,1798202861,女声主唱（沙哑喉音）,音乐说明_ace,人声配置,女声主唱（沙哑喉音）,gritty throaty female lead,,,0
+ZC-CJ-03835,1798202861,男女对唱,音乐说明_ace,人声配置,男女对唱,male and female duet,,,0
+ZC-CJ-03836,1798202861,唱诗班和声,音乐说明_ace,人声配置,唱诗班和声,gospel choir backing,,,0
+ZC-CJ-03837,1798202861,多层叠录和声,音乐说明_ace,人声配置,多层叠录和声,layered stacked harmonies,,,0
+ZC-CJ-03838,1798202861,童声合唱,音乐说明_ace,人声配置,童声合唱,children's choir,,,0
+ZC-CJ-03839,1798202861,说唱 flow,音乐说明_ace,人声配置,说唱 flow,rap flow,,,0
+ZC-CJ-03840,1798202861,气声耳语式演唱,音乐说明_ace,人声配置,气声耳语式演唱,breathy whispered vocal,,,0
+ZC-CJ-03841,1798202861,念白朗诵,音乐说明_ace,人声配置,念白朗诵,spoken word narration,,,0
+ZC-CJ-03842,1798202861,无词吟唱（Oh／La）,音乐说明_ace,人声配置,无词吟唱（Oh／La）,wordless vocalizing,,,0
+ZC-CJ-03843,1798202861,嘶吼与清嗓交替,音乐说明_ace,人声配置,嘶吼与清嗓交替,screamed and clean vocals,,,0
+ZC-CJ-03844,1798202861,假声（Falsetto）,音乐说明_ace,人声配置,假声（Falsetto）,falsetto,,,0
+ZC-CJ-03845,1798202861,古典合唱团,音乐说明_ace,人声配置,古典合唱团,classical choir,,,0
+ZC-CJ-03846,1798202861,民族唱法,音乐说明_ace,人声配置,民族唱法,traditional ethnic vocal style,,,0
+ZC-CJ-03847,1798202861,双轨微差人声,音乐说明_ace,人声配置,双轨微差人声,double-tracked vocal with slight drift,,,0
+ZC-CJ-03848,1798202861,纯音乐，无主唱,音乐说明_ace,人声配置,纯音乐，无主唱,"instrumental, no lead vocal",,,0
+ZC-CJ-03849,1798202861,温暖怀旧,音乐说明_ace,情绪基调,温暖怀旧,warm and nostalgic,,,0
+ZC-CJ-03850,1798202861,倔强不服,音乐说明_ace,情绪基调,倔强不服,defiant,,,0
+ZC-CJ-03851,1798202861,脆弱而克制,音乐说明_ace,情绪基调,脆弱而克制,vulnerable and restrained,,,0
+ZC-CJ-03852,1798202861,明亮上扬,音乐说明_ace,情绪基调,明亮上扬,bright and uplifting,,,0
+ZC-CJ-03853,1798202861,冷峻疏离,音乐说明_ace,情绪基调,冷峻疏离,cold and detached,,,0
+ZC-CJ-03854,1798202861,狂喜,音乐说明_ace,情绪基调,狂喜,euphoric,,,0
+ZC-CJ-03855,1798202861,黑暗压迫,音乐说明_ace,情绪基调,黑暗压迫,dark and oppressive,,,0
+ZC-CJ-03856,1798202861,温柔私密,音乐说明_ace,情绪基调,温柔私密,tender and intimate,,,0
+ZC-CJ-03857,1798202861,庄严神圣,音乐说明_ace,情绪基调,庄严神圣,solemn and sacred,,,0
+ZC-CJ-03858,1798202861,戏谑荒诞,音乐说明_ace,情绪基调,戏谑荒诞,playful and absurd,,,0
+ZC-CJ-03859,1798202861,愤怒爆发,音乐说明_ace,情绪基调,愤怒爆发,furious,,,0
+ZC-CJ-03860,1798202861,忧郁自省,音乐说明_ace,情绪基调,忧郁自省,melancholic and introspective,,,0
+ZC-CJ-03861,1798202861,自由奔跑感,音乐说明_ace,情绪基调,自由奔跑感,freewheeling,,,0
+ZC-CJ-03862,1798202861,孤独空旷,音乐说明_ace,情绪基调,孤独空旷,lonely and vast,,,0
+ZC-CJ-03863,1798202861,紧张悬疑,音乐说明_ace,情绪基调,紧张悬疑,tense and suspenseful,,,0
+ZC-CJ-03864,1798202861,浪漫缠绵,音乐说明_ace,情绪基调,浪漫缠绵,romantic,,,0
+ZC-CJ-03865,1798202861,粗粝野蛮,音乐说明_ace,情绪基调,粗粝野蛮,raw and feral,,,0
+ZC-CJ-03866,1798202861,平静冥想,音乐说明_ace,情绪基调,平静冥想,calm and meditative,,,0
+ZC-CJ-03867,1798202861,自豪宣告,音乐说明_ace,情绪基调,自豪宣告,proud and declarative,,,0
+ZC-CJ-03868,1798202861,苦涩反讽,音乐说明_ace,情绪基调,苦涩反讽,bittersweet irony,,,0
+ZC-CJ-03869,1798202861,慢板 60 BPM，A 小调,音乐说明_ace,速度律动,慢板 60 BPM，A 小调,"60 BPM, A minor",,,0
+ZC-CJ-03870,1798202861,行板 74 BPM，D 小调,音乐说明_ace,速度律动,行板 74 BPM，D 小调,"74 BPM, D minor",,,0
+ZC-CJ-03871,1798202861,中板 88 BPM，C 大调,音乐说明_ace,速度律动,中板 88 BPM，C 大调,"88 BPM, C major",,,0
+ZC-CJ-03872,1798202861,中速 96 BPM，G 大调,音乐说明_ace,速度律动,中速 96 BPM，G 大调,"96 BPM, G major",,,0
+ZC-CJ-03873,1798202861,中快 108 BPM，F# 小调,音乐说明_ace,速度律动,中快 108 BPM，F# 小调,"108 BPM, F# minor",,,0
+ZC-CJ-03874,1798202861,快板 120 BPM，4/4,音乐说明_ace,速度律动,快板 120 BPM，4/4,"120 BPM, 4/4",,,0
+ZC-CJ-03875,1798202861,俱乐部 128 BPM，A 大调,音乐说明_ace,速度律动,俱乐部 128 BPM，A 大调,"128 BPM, A major",,,0
+ZC-CJ-03876,1798202861,高速 140 BPM，E 小调,音乐说明_ace,速度律动,高速 140 BPM，E 小调,"140 BPM, E minor",,,0
+ZC-CJ-03877,1798202861,朋克 168 BPM，E 大调,音乐说明_ace,速度律动,朋克 168 BPM，E 大调,"168 BPM, E major",,,0
+ZC-CJ-03878,1798202861,嘻哈 88 BPM，半拍律动,音乐说明_ace,速度律动,嘻哈 88 BPM，半拍律动,"88 BPM half-time, C minor",,,0
+ZC-CJ-03879,1798202861,摇摆 Swing，12/8,音乐说明_ace,速度律动,摇摆 Swing，12/8,"swing feel, 12/8",,,0
+ZC-CJ-03880,1798202861,Shuffle 12/8 布鲁斯,音乐说明_ace,速度律动,Shuffle 12/8 布鲁斯,12/8 shuffle blues,,,0
+ZC-CJ-03881,1798202861,无固定拍，自由速度,音乐说明_ace,速度律动,无固定拍，自由速度,"free tempo, no fixed pulse",,,0
+ZC-CJ-03882,1798202861,渐快（Accelerando）,音乐说明_ace,速度律动,渐快（Accelerando）,accelerando build,,,0
+ZC-CJ-03883,1798202861,切分 100 BPM，反拍重音,音乐说明_ace,速度律动,切分 100 BPM，反拍重音,"100 BPM, syncopated off-beats",,,0
+ZC-CJ-03884,1798202861,雷鬼 76 BPM，反拍,音乐说明_ace,速度律动,雷鬼 76 BPM，反拍,76 BPM reggae off-beat,,,0
+ZC-CJ-03885,1798202861,进行曲 120 BPM，正步,音乐说明_ace,速度律动,进行曲 120 BPM，正步,120 BPM march cadence,,,0
+ZC-CJ-03886,1798202861,华尔兹 3/4，90 BPM,音乐说明_ace,速度律动,华尔兹 3/4，90 BPM,"waltz in 3/4, 90 BPM",,,0
+ZC-CJ-03887,1798202861,半速副歌（Half-time）,音乐说明_ace,速度律动,半速副歌（Half-time）,half-time chorus,,,0
+ZC-CJ-03888,1798202861,Trap 140 BPM，双倍踩镲,音乐说明_ace,速度律动,Trap 140 BPM，双倍踩镲,"140 BPM trap, double-time hats",,,0
+ZC-CJ-03889,1798202861,Lo-fi 82 BPM，C 大调,音乐说明_ace,速度律动,Lo-fi 82 BPM，C 大调,"82 BPM lo-fi, C major",,,0
+ZC-CJ-03890,1798202861,Boom-Bap 92 BPM，F 小调,音乐说明_ace,速度律动,Boom-Bap 92 BPM，F 小调,"92 BPM boom-bap, F minor",,,0
+ZC-CJ-03891,1798202861,标准流行（主歌-副歌-桥段-终副歌-尾奏）,音乐说明_ace,歌曲结构,标准流行（主歌-副歌-桥段-终副歌-尾奏）,"standard pop form: verse, chorus, bridge, final chorus, outro",,,0
+ZC-CJ-03892,1798202861,短前奏快副歌，八秒进副歌,音乐说明_ace,歌曲结构,短前奏快副歌，八秒进副歌,short intro into a chorus within eight seconds,,,0
+ZC-CJ-03893,1798202861,圣歌式，副歌反复升调,音乐说明_ace,歌曲结构,圣歌式，副歌反复升调,anthem form with repeated key-lift choruses,,,0
+ZC-CJ-03894,1798202861,渐进堆叠，人声前留六十秒器乐,音乐说明_ace,歌曲结构,渐进堆叠，人声前留六十秒器乐,slow build with a sixty-second instrumental opening,,,0
+ZC-CJ-03895,1798202861,A/B 两段式循环,音乐说明_ace,歌曲结构,A/B 两段式循环,A/B loop form,,,0
+ZC-CJ-03896,1798202861,主歌主导叙事，副歌短,音乐说明_ace,歌曲结构,主歌主导叙事，副歌短,verse-driven storytelling with short choruses,,,0
+ZC-CJ-03897,1798202861,电子 build-drop，两段 drop,音乐说明_ace,歌曲结构,电子 build-drop，两段 drop,EDM build and two drops,,,0
+ZC-CJ-03898,1798202861,套曲式，八分钟长曲,音乐说明_ace,歌曲结构,套曲式，八分钟长曲,extended long-form suite for an eight-minute track,,,0
+ZC-CJ-03899,1798202861,十二小节布鲁斯循环,音乐说明_ace,歌曲结构,十二小节布鲁斯循环,twelve-bar blues cycle,,,0
+ZC-CJ-03900,1798202861,念白与歌唱交替,音乐说明_ace,歌曲结构,念白与歌唱交替,spoken and sung alternation,,,0
+ZC-CJ-03901,1798202861,器乐主导，含长独奏段,音乐说明_ace,歌曲结构,器乐主导，含长独奏段,instrument-led form with a long solo section,,,0
+ZC-CJ-03902,1798202861,突然结束，无淡出,音乐说明_ace,歌曲结构,突然结束，无淡出,abrupt ending with no fade,,,0
+ZC-CJ-03903,1798202861,模拟磁带暖染,音乐说明_ace,制作质感,模拟磁带暖染,warm analog tape saturation,,,0
+ZC-CJ-03904,1798202861,80 年代门限混响与鼓机,音乐说明_ace,制作质感,80 年代门限混响与鼓机,80s gated reverb and drum machines,,,0
+ZC-CJ-03905,1798202861,低保真颗粒（Lo-fi）,音乐说明_ace,制作质感,低保真颗粒（Lo-fi）,lo-fi grit and wow,,,0
+ZC-CJ-03906,1798202861,干净现代数字混音,音乐说明_ace,制作质感,干净现代数字混音,clean modern digital mix,,,0
+ZC-CJ-03907,1798202861,现场感，房间麦与串音,音乐说明_ace,制作质感,现场感，房间麦与串音,live-room bleed and mic feel,,,0
+ZC-CJ-03908,1798202861,厚重失真墙,音乐说明_ace,制作质感,厚重失真墙,thick wall of distortion,,,0
+ZC-CJ-03909,1798202861,极简留白,音乐说明_ace,制作质感,极简留白,minimal with lots of space,,,0
+ZC-CJ-03910,1798202861,宽阔立体声与长混响,音乐说明_ace,制作质感,宽阔立体声与长混响,wide stereo field with long reverbs,,,0
+ZC-CJ-03911,1798202861,俱乐部低频，Sub 强化,音乐说明_ace,制作质感,俱乐部低频，Sub 强化,club-ready sub-heavy low end,,,0
+ZC-CJ-03912,1798202861,复古黑胶噪底,音乐说明_ace,制作质感,复古黑胶噪底,vinyl crackle and hiss,,,0
+ZC-CJ-03913,1798202861,电影感管弦混音,音乐说明_ace,制作质感,电影感管弦混音,cinematic orchestral mix,,,0
+ZC-CJ-03914,1798202861,贴身近麦人声,音乐说明_ace,制作质感,贴身近麦人声,intimate close-mic vocal,,,0
+ZC-CJ-03915,1798202861,工业机械采样,音乐说明_ace,制作质感,工业机械采样,industrial mechanical samples,,,0
+ZC-CJ-03916,1798202861,单声道复古（Mono）,音乐说明_ace,制作质感,单声道复古（Mono）,mono vintage character,,,0
+ZC-CJ-03917,1798202861,中文（普通话）,音乐说明_ace,演唱语言,中文（普通话）,Mandarin Chinese,,,0
+ZC-CJ-03918,1798202861,英文,音乐说明_ace,演唱语言,英文,English,,,0
+ZC-CJ-03919,1798202861,粤语,音乐说明_ace,演唱语言,粤语,Cantonese,,,0
+ZC-CJ-03920,1798202861,日文,音乐说明_ace,演唱语言,日文,Japanese,,,0
+ZC-CJ-03921,1798202861,韩文,音乐说明_ace,演唱语言,韩文,Korean,,,0
+ZC-CJ-03922,1798202861,西班牙文,音乐说明_ace,演唱语言,西班牙文,Spanish,,,0
+ZC-CJ-03923,1798202861,多语言混唱,音乐说明_ace,演唱语言,多语言混唱,mixed languages,,,0
+ZC-CJ-03924,1798202861,无词吟唱（不涉及语言）,音乐说明_ace,演唱语言,无词吟唱（不涉及语言）,wordless vocalizing,,,0
+ZC-CJ-03925,1798202861,落日余晖里的倔强,音乐说明_ace,歌词主题,落日余晖里的倔强,stubbornness in the afterglow,,,0
+ZC-CJ-03926,1798202861,被规训城市里的一次越界,音乐说明_ace,歌词主题,被规训城市里的一次越界,breaking out of a systemized city,,,0
+ZC-CJ-03927,1798202861,凌晨四点的空街,音乐说明_ace,歌词主题,凌晨四点的空街,empty streets at four in the morning,,,0
+ZC-CJ-03928,1798202861,写给十年前自己的信,音乐说明_ace,歌词主题,写给十年前自己的信,a letter to yourself ten years ago,,,0
+ZC-CJ-03929,1798202861,一段没说出口的告别,音乐说明_ace,歌词主题,一段没说出口的告别,an unsaid goodbye,,,0
+ZC-CJ-03930,1798202861,小城车站的分别,音乐说明_ace,歌词主题,小城车站的分别,parting at a small-town station,,,0
+ZC-CJ-03931,1798202861,雨夜里的长跑,音乐说明_ace,歌词主题,雨夜里的长跑,a long run on a rainy night,,,0
+ZC-CJ-03932,1798202861,山野与归途,音乐说明_ace,歌词主题,山野与归途,mountains and the road home,,,0
+ZC-CJ-03933,1798202861,节庆与人群的狂欢,音乐说明_ace,歌词主题,节庆与人群的狂欢,festival crowds and celebration,,,0
+ZC-CJ-03934,1798202861,失去与重建,音乐说明_ace,歌词主题,失去与重建,loss and rebuilding,,,0
+ZC-CJ-03935,1798202861,对庸常生活的反讽,音乐说明_ace,歌词主题,对庸常生活的反讽,irony about ordinary life,,,0
+ZC-CJ-03936,1798202861,远方与出走,音乐说明_ace,歌词主题,远方与出走,distance and leaving,,,0
+ZC-CJ-03937,1798202861,江湖与侠义,音乐说明_ace,歌词主题,江湖与侠义,"rivers and lakes, chivalry",,,0
+ZC-CJ-03938,1798202861,雨夜独处,音乐说明_ace,歌词主题,雨夜独处,alone on a rainy night,,,0
+ZC-CJ-03939,1798205852,明亮副歌流行,音乐说明_Minmax,模板,"【全局元数据】流行（Pop），{速度律动}；{情绪基调}；主歌克制、副歌明亮上扬，桥段抽空再落回，尾奏渐弱；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·流行}为主奏，{节奏组·流行}为律动底盘；主歌只留键盘与贝斯，副歌进全鼓与双层和声，间奏留主奏短句；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Pop, {速度律动}; {情绪基调}; restrained verses, bright uplifting chorus, pulled-back bridge, fading outro; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·流行} lead, {节奏组·流行} groove; keys and bass only in verses, full drums and double harmonies in chorus, short lead phrase in the break; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Pop|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03940,1798205852,钢琴抒情情歌,音乐说明_Minmax,模板,"【全局元数据】抒情情歌（Piano Ballad），{速度律动}；{情绪基调}；低能量回落，主歌脆弱私密，终副歌小幅抬升，尾奏渐弱；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·流行}为主奏，{节奏组·流行}为律动底盘；首段钢琴与人声，第二段加入低音弦乐，副歌进轻鼓，混响用房间感；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Piano Ballad, {速度律动}; {情绪基调}; low-energy pullback, intimate fragile verses, a small lift in final chorus, fading outro; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·流行} lead, {节奏组·流行} groove; piano and voice first, low strings enter in the second verse, light drums in chorus, room reverb; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Piano Ballad|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03941,1798205852,励志体育场流行,音乐说明_Minmax,模板,"【全局元数据】励志流行（Anthemic Pop），{速度律动}；{情绪基调}；从沉思主歌走向体育场式副歌，情绪持续上扬，终副歌齐唱加厚；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·流行}为主奏，{节奏组·流行}为律动底盘；钢琴开场，拍手与贝斯进主歌，副歌全鼓与弦乐上扬，终副歌加和声层；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Anthemic Pop, {速度律动}; {情绪基调}; reflective verse to stadium chorus, sustained uplift, gang-vocal thickening in final chorus; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·流行} lead, {节奏组·流行} groove; piano opens, claps and bass in verse, full drums and rising strings in chorus, harmony layers in final chorus; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Anthemic Pop|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03942,1798205852,体育场摇滚,音乐说明_Minmax,模板,"【全局元数据】摇滚（Rock），{速度律动}；{情绪基调}；主歌收干净，副歌全频爆发，间奏留给主音吉他，终段齐唱加厚；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·乐队}为主奏，{节奏组·乐队}为律动底盘；失真吉他与硬底盘鼓组，副歌军鼓踩镲推前，桥段抽鼓留铺底；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Rock, {速度律动}; {情绪基调}; clean verses, full-spectrum chorus, lead-guitar break, gang vocal finale; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·乐队} lead, {节奏组·乐队} groove; distorted guitar and hard drum floor, snare and hats forward in chorus, bridge drops to pads; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Rock|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03943,1798205852,双吉他金属,音乐说明_Minmax,模板,"【全局元数据】重金属（Heavy Metal），{速度律动}；{情绪基调}；每个段落由一个 riff 定义，桥段降速 breakdown，再全速回归；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·乐队}为主奏，{节奏组·乐队}为律动底盘；低音弦失真 riff 推进，双踩鼓与切分重音，吉他双轨左右分布，中频留给人声；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Heavy Metal, {速度律动}; {情绪基调}; each section defined by one riff, half-time breakdown in bridge, full-speed return; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·乐队} lead, {节奏组·乐队} groove; low-string distorted riffs, double-kick drums with syncopated hits, double-tracked guitars L/R, midrange clear for voice; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Heavy Metal|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03944,1798205852,三和弦朋克,音乐说明_Minmax,模板,"【全局元数据】朋克（Punk），{速度律动}；{情绪基调}；全程冲刺两分钟，段落之间不加过渡，结束干净下切；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·乐队}为主奏，{节奏组·乐队}为律动底盘；三和弦直给，八分音符贝斯，半喊半唱，副歌靠齐唱加厚，不叠第二轨吉他；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Punk, {速度律动}; {情绪基调}; two-minute sprint, no transitions between sections, clean cut ending; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·乐队} lead, {节奏组·乐队} groove; three chords straight, eighth-note bass, half-shouted vocal, chorus thickened by gang vocals, no second guitar overdub; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Punk|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03945,1798205852,织体独立摇滚,音乐说明_Minmax,模板,"【全局元数据】独立摇滚（Indie Rock），{速度律动}；{情绪基调}；中速推进，织体在厚薄之间交替，预副歌撑开空间，副歌靠层叠而非失真；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·乐队}为主奏，{节奏组·乐队}为律动底盘；多层干净吉他错开声像，第二段加延迟混响，核心吉他动机反复出现做记忆点；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Indie Rock, {速度律动}; {情绪基调}; mid-tempo drive, alternating thin and thick texture, widened pre-chorus, chorus built on layering not distortion; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·乐队} lead, {节奏组·乐队} groove; layered clean guitars panned apart, delay and reverb in the second pass, recurring guitar motif as the hook; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Indie Rock|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03946,1798205852,当代 R&B,音乐说明_Minmax,模板,"【全局元数据】R&B，{速度律动}；{情绪基调}；松散贴耳，主歌留白给气声与即兴，副歌叠录形成厚度；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·流行}为主奏，{节奏组·流行}为律动底盘；键盘在和弦上留白演奏，弹性贝斯与松散鼓咬合，鼓组偏后，人声留中频位置；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: R&B, {速度律动}; {情绪基调}; loose and close, verse gaps for breath and ad-libs, chorus stacking for thickness; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·流行} lead, {节奏组·流行} groove; sparse keys around chords, elastic bass locking with loose drums, kit behind the beat, midrange pocket for voice; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",R&B|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03947,1798205852,老式灵魂乐,音乐说明_Minmax,模板,"【全局元数据】灵魂乐（Soul），{速度律动}；{情绪基调}；情绪逐遍推高，副歌反复加厚，终段放开不收束；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·流行}为主奏，{节奏组·流行}为律动底盘；电风琴与钢琴，手拍与军鼓重音，领唱段尾即兴转音，合唱团短句应答；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Soul, {速度律动}; {情绪基调}; emotion rises each pass, repeated choruses thicken, final pass open without pullback; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·流行} lead, {节奏组·流行} groove; organ and piano, handclaps and snare hits, lead improvised runs at phrase ends, short choir answers; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Soul|流行,主奏乐器·流行|节奏组·流行|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03948,1798205852,四拍 EDM,音乐说明_Minmax,模板,"【全局元数据】电子舞曲（EDM），{速度律动}；{情绪基调}；前段建立律动，过渡段白噪扫频，drop 全频段同时落下，第二段 drop 加层；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·电子}为主奏，{节奏组·电子}为律动底盘；Supersaw 主音与合成器切片，侧链四拍底鼓，人声在 drop 里做短句重复，低频只留一件；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: EDM, {速度律动}; {情绪基调}; groove established first, noise-sweep transition, full-spectrum drop, second drop layered; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·电子} lead, {节奏组·电子} groove; supersaw lead and synth chops, sidechained four-on-floor kick, short vocal phrases in the drop, one low-end element; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",EDM|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03949,1798205852,合成器浪潮,音乐说明_Minmax,模板,"【全局元数据】合成器浪潮（Synthwave），{速度律动}；{情绪基调}；怀旧推进，段落靠琶音和鼓花衔接，副歌加宽立体声，整体夜晚公路感；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·电子}为主奏，{节奏组·电子}为律动底盘；模拟合成器与琶音，门限混响鼓机，贝斯下行线条，垫音侧链呼吸，保留磁带毛边；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Synthwave, {速度律动}; {情绪基调}; retro drive, sections linked by arpeggios and fills, wide stereo chorus, night-road feel; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·电子} lead, {节奏组·电子} groove; analog synth and arpeggio, gated-reverb drum machine, descending bass line, pumping pads, tape grit; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Synthwave|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03950,1798205852,长音氛围音乐,音乐说明_Minmax,模板,"【全局元数据】氛围音乐（Ambient），{速度律动}；{情绪基调}；长音缓慢涨落，全曲无明显强拍锚点，段落靠混响尾巴缝合；{制作质感}。
+【人声】纯器乐，无人声（Instrumental, no vocals）。
+【编曲演进】{主奏乐器·叙事}为主奏，{节奏组·叙事}为律动底盘；长音铺底叠和声层，极低密度脉动，混响四秒以上，每个音不突然起止；{歌曲结构}。","Global metadata: Ambient, {速度律动}; {情绪基调}; slow sustained swells, no strong downbeat, sections sewn by reverb tails; {制作质感}.
+Vocals: Instrumental, no vocals.
+Arrangement: {主奏乐器·叙事} lead, {节奏组·叙事} groove; sustained tones stacked into harmony, very low-density pulse, reverb over four seconds, no abrupt note starts or stops; {歌曲结构}.",Ambient|叙事,主奏乐器·叙事|节奏组·叙事|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03951,1798205852,Trap 说唱,音乐说明_Minmax,模板,"【全局元数据】嘻哈说唱（Hip-hop Trap），{速度律动}；{情绪基调}；循环乐句留出中频缺口，副歌叠人声与 hook 重复，段落间用一次抽鼓做对比；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·电子}为主奏，{节奏组·电子}为律动底盘；采样循环与合成器音色，808 低音与滚奏踩镲，按 flow 说唱，双倍速踩镲；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Hip-hop Trap, {速度律动}; {情绪基调}; loop leaves a midrange gap, stacked vocals and repeated hook in chorus, drum pullback for contrast; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·电子} lead, {节奏组·电子} groove; sampled loop and synth timbre, 808 bass and rolling hats, flow rap, double-time hats; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Hip-hop Trap|电子,主奏乐器·电子|节奏组·电子|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03952,1798205852,书房 Lo-fi,音乐说明_Minmax,模板,"【全局元数据】Lo-fi 嘻哈（Lo-fi），{速度律动}；{情绪基调}；平稳松弛，无大幅动态起伏，背景留房间环境声，适合长时间循环；{制作质感}。
+【人声】纯器乐，无人声（Instrumental, no vocals）。
+【编曲演进】{主奏乐器·叙事}为主奏，{节奏组·叙事}为律动底盘；Rhodes 电钢琴和弦，刷鼓与温暖贝斯，黑胶噪底与轻微磁带 wow，乐器少而清楚；{歌曲结构}。","Global metadata: Lo-fi Hip-hop, {速度律动}; {情绪基调}; calm and even, no big dynamic swings, room tone in background, built for long loops; {制作质感}.
+Vocals: Instrumental, no vocals.
+Arrangement: {主奏乐器·叙事} lead, {节奏组·叙事} groove; Rhodes chords, brushed drums and warm bass, vinyl crackle and slight tape wow, few clear instruments; {歌曲结构}.",Lo-fi Hip-hop|叙事,主奏乐器·叙事|节奏组·叙事|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03953,1798205852,古风抒情,音乐说明_Minmax,模板,"【全局元数据】国风（Guofeng），{速度律动}；{情绪基调}；苍凉叙事，主歌克制，副歌托住人声，尾奏回到主题轮廓；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·地域}为主奏，{节奏组·地域}为律动底盘；五声音阶主奏乐器，传统打击乐衬底，装饰音加在句尾换气处，弦乐长音托底；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Guofeng, {速度律动}; {情绪基调}; desolate storytelling, restrained verses, voice supported in chorus, closing on the theme outline; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·地域} lead, {节奏组·地域} groove; pentatonic lead instrument, traditional percussion support, ornaments at phrase ends and breaths, sustained strings underneath; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Guofeng|地域,主奏乐器·地域|节奏组·地域|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03954,1798205852,国风摇滚,音乐说明_Minmax,模板,"【全局元数据】国风摇滚（Guofeng Rock），{速度律动}；{情绪基调}；主奏担旋律，摇滚编制推进，副歌加厚和声，中段传统乐器独奏；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·地域}为主奏，{节奏组·乐队}为律动底盘；地域主奏线条配失真吉他 riff，真鼓硬底盘，混响保持乐队房间感，低频交给贝斯；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Guofeng Rock, {速度律动}; {情绪基调}; lead carries melody, rock lineup drives, chorus thickens with harmonies, traditional solo in middle; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·地域} lead, {节奏组·乐队} groove; regional lead lines with distorted guitar riff, hard live-drum floor, room reverb of a rock band, bass owns low end; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Guofeng Rock|乐队,主奏乐器·地域|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03955,1798205852,原声叙事民谣,音乐说明_Minmax,模板,"【全局元数据】民谣（Folk），{速度律动}；{情绪基调}；做减法，全曲最多四件乐器，副歌只加一件，叙事优先于旋律；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·叙事}为主奏，{节奏组·叙事}为律动底盘；指弹木吉他，极简踏拍，贴麦近唱，保留手指杂音与房间空隙，换气声不修掉；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Folk, {速度律动}; {情绪基调}; subtract, at most four instruments, one thing added in chorus, storytelling over melody; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·叙事} lead, {节奏组·叙事} groove; fingerpicked acoustic, minimal foot stomp, close-mic vocal, keep finger noise and room gaps, breaths unedited; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Folk|叙事,主奏乐器·叙事|节奏组·叙事|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03956,1798205852,布鲁斯爵士,音乐说明_Minmax,模板,"【全局元数据】布鲁斯爵士（Blues Jazz），{速度律动}；{情绪基调}；十二小节循环，人声与主奏问答，句尾用推弦滑音收，不把空隙填满；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·乐队}为主奏，{节奏组·乐队}为律动底盘；口琴或滑棒吉他，shuffle 摇摆律动，过载毛刺，行走低音，刷鼓拖曳感；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Blues Jazz, {速度律动}; {情绪基调}; twelve-bar cycle, voice and lead trade questions, phrases end on bends and slides, gaps left open; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·乐队} lead, {节奏组·乐队} groove; harmonica or slide guitar, shuffle groove, overdrive grit, walking bass, brushed drag feel; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Blues Jazz|乐队,主奏乐器·乐队|节奏组·乐队|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03957,1798205852,交响史诗,音乐说明_Minmax,模板,"【全局元数据】交响史诗（Epic Orchestral），{速度律动}；{情绪基调}；低弦铺底缓慢涨起，副歌全编制轰鸣，中段抽铜管留人声弦乐，终段齐奏；{制作质感}。
+【人声】{人声配置}；演唱语言：{演唱语言}。
+【编曲演进】{主奏乐器·管弦}为主奏，{节奏组·管弦}为律动底盘；铜管齐奏与弦乐跑动，定音鼓滚奏，主唱加合唱垫底，大厅混响，动态从隐忍到爆发；{歌曲结构}。
+歌词使用标准段落标签书写，主题为{歌词主题}；编曲提示不写进歌词行。","Global metadata: Epic Orchestral, {速度律动}; {情绪基调}; low strings swelling slowly, full tutti chorus, brass dropped for voice and strings in middle, tutti finale; {制作质感}.
+Vocals: {人声配置}; Language: {演唱语言}.
+Arrangement: {主奏乐器·管弦} lead, {节奏组·管弦} groove; brass unison and string runs, timpani rolls, lead with choir underneath, hall reverb, restrained to explosive arc; {歌曲结构}.
+Lyrics use standard section tags; theme: {歌词主题}; keep arrangement notes out of the lyric lines.",Epic Orchestral|管弦,主奏乐器·管弦|节奏组·管弦|人声配置|情绪基调|速度律动|歌曲结构|制作质感|演唱语言|歌词主题,0
+ZC-CJ-03958,1798205852,抒情电影配乐,音乐说明_Minmax,模板,"【全局元数据】电影配乐（Film Score），{速度律动}；{情绪基调}；主题先由一件乐器陈述，第二段接走变奏，动态缓慢涨落，结尾淡出留余音；{制作质感}。
+【人声】纯器乐，无人声（Instrumental, no vocals）。
+【编曲演进】{主奏乐器·管弦}为主奏，{节奏组·管弦}为律动底盘；弦乐独奏或竖琴呈示主题，低声部长音托底，织体薄到厚逐步堆叠，保留演奏呼吸；{歌曲结构}。","Global metadata: Film Score, {速度律动}; {情绪基调}; theme stated on one instrument, variation in second pass, slow dynamic swells, fading outro with resonance; {制作质感}.
+Vocals: Instrumental, no vocals.
+Arrangement: {主奏乐器·管弦} lead, {节奏组·管弦} groove; solo string or harp states the theme, low sustained notes underneath, thin-to-thick layering, performance breath kept; {歌曲结构}.",Film Score|管弦,主奏乐器·管弦|节奏组·管弦|情绪基调|速度律动|歌曲结构|制作质感,0
+ZC-CJ-03959,1798205852,失真电吉他主音,音乐说明_Minmax,主奏乐器·乐队,失真电吉他主音,distorted electric lead guitar,,,0
+ZC-CJ-03960,1798205852,清音电吉他分解,音乐说明_Minmax,主奏乐器·乐队,清音电吉他分解,clean electric guitar arpeggios,,,0
+ZC-CJ-03961,1798205852,指弹原声吉他,音乐说明_Minmax,主奏乐器·乐队,指弹原声吉他,fingerpicked acoustic guitar,,,0
+ZC-CJ-03962,1798205852,滑棒吉他,音乐说明_Minmax,主奏乐器·乐队,滑棒吉他,slide guitar,,,0
+ZC-CJ-03963,1798205852,双吉他对话,音乐说明_Minmax,主奏乐器·乐队,双吉他对话,twin guitar harmony lead,,,0
+ZC-CJ-03964,1798205852,口琴,音乐说明_Minmax,主奏乐器·乐队,口琴,harmonica,,,0
+ZC-CJ-03965,1798205852,提琴（Fiddle）,音乐说明_Minmax,主奏乐器·乐队,提琴（Fiddle）,fiddle,,,0
+ZC-CJ-03966,1798205852,踏板钢吉他,音乐说明_Minmax,主奏乐器·乐队,踏板钢吉他,pedal steel guitar,,,0
+ZC-CJ-03967,1798205852,电风琴,音乐说明_Minmax,主奏乐器·乐队,电风琴,electric organ,,,0
+ZC-CJ-03968,1798205852,罗德电钢琴,音乐说明_Minmax,主奏乐器·乐队,罗德电钢琴,Rhodes electric piano,,,0
+ZC-CJ-03969,1798205852,三角钢琴,音乐说明_Minmax,主奏乐器·乐队,三角钢琴,grand piano,,,0
+ZC-CJ-03970,1798205852,萨克斯,音乐说明_Minmax,主奏乐器·乐队,萨克斯,saxophone,,,0
+ZC-CJ-03971,1798205852,铜管组,音乐说明_Minmax,主奏乐器·乐队,铜管组,brass section,,,0
+ZC-CJ-03972,1798205852,班卓琴,音乐说明_Minmax,主奏乐器·乐队,班卓琴,banjo,,,0
+ZC-CJ-03973,1798205852,小提琴独奏,音乐说明_Minmax,主奏乐器·乐队,小提琴独奏,solo violin,,,0
+ZC-CJ-03974,1798205852,真实鼓组,音乐说明_Minmax,节奏组·乐队,真实鼓组,live drum kit,,,0
+ZC-CJ-03975,1798205852,双踩金属鼓,音乐说明_Minmax,节奏组·乐队,双踩金属鼓,double-kick metal drums,,,0
+ZC-CJ-03976,1798205852,门限混响鼓机,音乐说明_Minmax,节奏组·乐队,门限混响鼓机,gated-reverb drum machine,,,0
+ZC-CJ-03977,1798205852,摇摆律动鼓与贝斯,音乐说明_Minmax,节奏组·乐队,摇摆律动鼓与贝斯,shuffle groove drums and bass,,,0
+ZC-CJ-03978,1798205852,刷鼓,音乐说明_Minmax,节奏组·乐队,刷鼓,brushed drums,,,0
+ZC-CJ-03979,1798205852,行走低音提琴,音乐说明_Minmax,节奏组·乐队,行走低音提琴,walking upright bass,,,0
+ZC-CJ-03980,1798205852,指弹电贝斯,音乐说明_Minmax,节奏组·乐队,指弹电贝斯,fingerstyle electric bass,,,0
+ZC-CJ-03981,1798205852,失真贝斯,音乐说明_Minmax,节奏组·乐队,失真贝斯,distorted bass,,,0
+ZC-CJ-03982,1798205852,拍手与踏脚,音乐说明_Minmax,节奏组·乐队,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-03983,1798205852,碎拍鼓组（Breakbeat）,音乐说明_Minmax,节奏组·乐队,碎拍鼓组（Breakbeat）,breakbeat drums,,,0
+ZC-CJ-03984,1798205852,无鼓，只有心跳般低频,音乐说明_Minmax,节奏组·乐队,无鼓，只有心跳般低频,"no drums, only a heartbeat sub",,,0
+ZC-CJ-03985,1798205852,模拟合成器主音,音乐说明_Minmax,主奏乐器·电子,模拟合成器主音,analog synth lead,,,0
+ZC-CJ-03986,1798205852,拨弦合成器琶音,音乐说明_Minmax,主奏乐器·电子,拨弦合成器琶音,plucked synth arpeggio,,,0
+ZC-CJ-03987,1798205852,复古磁带合成器,音乐说明_Minmax,主奏乐器·电子,复古磁带合成器,tape-saturated synth,,,0
+ZC-CJ-03988,1798205852,合成器铺底（Pad）,音乐说明_Minmax,主奏乐器·电子,合成器铺底（Pad）,lush synth pads,,,0
+ZC-CJ-03989,1798205852,Supersaw 主音,音乐说明_Minmax,主奏乐器·电子,Supersaw 主音,supersaw lead,,,0
+ZC-CJ-03990,1798205852,方波贝斯主音,音乐说明_Minmax,主奏乐器·电子,方波贝斯主音,square-wave bass lead,,,0
+ZC-CJ-03991,1798205852,FM 电钢琴,音乐说明_Minmax,主奏乐器·电子,FM 电钢琴,FM electric piano,,,0
+ZC-CJ-03992,1798205852,人声切片,音乐说明_Minmax,主奏乐器·电子,人声切片,chopped vocal sample,,,0
+ZC-CJ-03993,1798205852,采样拼贴,音乐说明_Minmax,主奏乐器·电子,采样拼贴,sample collage,,,0
+ZC-CJ-03994,1798205852,模块化噪声,音乐说明_Minmax,主奏乐器·电子,模块化噪声,modular noise,,,0
+ZC-CJ-03995,1798205852,环境合成器铺底,音乐说明_Minmax,主奏乐器·电子,环境合成器铺底,ambient synth bed,,,0
+ZC-CJ-03996,1798205852,808 鼓机与滚奏踩镲,音乐说明_Minmax,节奏组·电子,808 鼓机与滚奏踩镲,808 with rolling hi-hats,,,0
+ZC-CJ-03997,1798205852,侧链压缩四拍底鼓,音乐说明_Minmax,节奏组·电子,侧链压缩四拍底鼓,sidechained four-on-the-floor kick,,,0
+ZC-CJ-03998,1798205852,俱乐部鼓组,音乐说明_Minmax,节奏组·电子,俱乐部鼓组,club kit,,,0
+ZC-CJ-03999,1798205852,Trap 双倍踩镲,音乐说明_Minmax,节奏组·电子,Trap 双倍踩镲,trap double-time hats,,,0
+ZC-CJ-04000,1798205852,碎拍鼓组（Breakbeat）,音乐说明_Minmax,节奏组·电子,碎拍鼓组（Breakbeat）,breakbeat drums,,,0
+ZC-CJ-04001,1798205852,工业机械节拍,音乐说明_Minmax,节奏组·电子,工业机械节拍,industrial mechanical beat,,,0
+ZC-CJ-04002,1798205852,鼓机与真鼓叠录,音乐说明_Minmax,节奏组·电子,鼓机与真鼓叠录,drum machine layered with a live kit,,,0
+ZC-CJ-04003,1798205852,拍手与踏脚,音乐说明_Minmax,节奏组·电子,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-04004,1798205852,无鼓，只有心跳般低频,音乐说明_Minmax,节奏组·电子,无鼓，只有心跳般低频,"no drums, only a heartbeat sub",,,0
+ZC-CJ-04005,1798205852,完整管弦乐,音乐说明_Minmax,主奏乐器·管弦,完整管弦乐,full orchestra,,,0
+ZC-CJ-04006,1798205852,弦乐四重奏,音乐说明_Minmax,主奏乐器·管弦,弦乐四重奏,string quartet,,,0
+ZC-CJ-04007,1798205852,小提琴独奏,音乐说明_Minmax,主奏乐器·管弦,小提琴独奏,solo violin,,,0
+ZC-CJ-04008,1798205852,大提琴,音乐说明_Minmax,主奏乐器·管弦,大提琴,cello,,,0
+ZC-CJ-04009,1798205852,竖琴,音乐说明_Minmax,主奏乐器·管弦,竖琴,harp,,,0
+ZC-CJ-04010,1798205852,三角钢琴,音乐说明_Minmax,主奏乐器·管弦,三角钢琴,grand piano,,,0
+ZC-CJ-04011,1798205852,长笛,音乐说明_Minmax,主奏乐器·管弦,长笛,flute,,,0
+ZC-CJ-04012,1798205852,双簧管,音乐说明_Minmax,主奏乐器·管弦,双簧管,oboe,,,0
+ZC-CJ-04013,1798205852,钢片琴（Celesta）,音乐说明_Minmax,主奏乐器·管弦,钢片琴（Celesta）,celesta,,,0
+ZC-CJ-04014,1798205852,马林巴,音乐说明_Minmax,主奏乐器·管弦,马林巴,marimba,,,0
+ZC-CJ-04015,1798205852,铜管组,音乐说明_Minmax,主奏乐器·管弦,铜管组,brass section,,,0
+ZC-CJ-04016,1798205852,小号,音乐说明_Minmax,主奏乐器·管弦,小号,trumpet,,,0
+ZC-CJ-04017,1798205852,长号,音乐说明_Minmax,主奏乐器·管弦,长号,trombone,,,0
+ZC-CJ-04018,1798205852,管风琴,音乐说明_Minmax,主奏乐器·管弦,管风琴,pipe organ,,,0
+ZC-CJ-04019,1798205852,定音鼓与军鼓,音乐说明_Minmax,节奏组·管弦,定音鼓与军鼓,timpani and snare,,,0
+ZC-CJ-04020,1798205852,军鼓进行曲节奏,音乐说明_Minmax,节奏组·管弦,军鼓进行曲节奏,marching snare cadence,,,0
+ZC-CJ-04021,1798205852,大鼓与钹,音乐说明_Minmax,节奏组·管弦,大鼓与钹,bass drum and cymbals,,,0
+ZC-CJ-04022,1798205852,室内乐拨弦固定音型,音乐说明_Minmax,节奏组·管弦,室内乐拨弦固定音型,pizzicato ostinato,,,0
+ZC-CJ-04023,1798205852,低声部节奏脉动,音乐说明_Minmax,节奏组·管弦,低声部节奏脉动,rhythmic motion in the bass,,,0
+ZC-CJ-04024,1798205852,无节奏，纯长音,音乐说明_Minmax,节奏组·管弦,无节奏，纯长音,"no pulse, sustained tones only",,,0
+ZC-CJ-04025,1798205852,手鼓与康加,音乐说明_Minmax,节奏组·管弦,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-04026,1798205852,拍手与踏脚,音乐说明_Minmax,节奏组·管弦,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-04027,1798205852,清音电吉他分解,音乐说明_Minmax,主奏乐器·流行,清音电吉他分解,clean electric guitar arpeggios,,,0
+ZC-CJ-04028,1798205852,罗德电钢琴,音乐说明_Minmax,主奏乐器·流行,罗德电钢琴,Rhodes electric piano,,,0
+ZC-CJ-04029,1798205852,三角钢琴,音乐说明_Minmax,主奏乐器·流行,三角钢琴,grand piano,,,0
+ZC-CJ-04030,1798205852,模拟合成器主音,音乐说明_Minmax,主奏乐器·流行,模拟合成器主音,analog synth lead,,,0
+ZC-CJ-04031,1798205852,合成器铺底（Pad）,音乐说明_Minmax,主奏乐器·流行,合成器铺底（Pad）,lush synth pads,,,0
+ZC-CJ-04032,1798205852,拨弦合成器琶音,音乐说明_Minmax,主奏乐器·流行,拨弦合成器琶音,plucked synth arpeggio,,,0
+ZC-CJ-04033,1798205852,弦乐填补,音乐说明_Minmax,主奏乐器·流行,弦乐填补,string pads,,,0
+ZC-CJ-04034,1798205852,铜管组,音乐说明_Minmax,主奏乐器·流行,铜管组,brass section,,,0
+ZC-CJ-04035,1798205852,电风琴,音乐说明_Minmax,主奏乐器·流行,电风琴,electric organ,,,0
+ZC-CJ-04036,1798205852,萨克斯,音乐说明_Minmax,主奏乐器·流行,萨克斯,saxophone,,,0
+ZC-CJ-04037,1798205852,口琴,音乐说明_Minmax,主奏乐器·流行,口琴,harmonica,,,0
+ZC-CJ-04038,1798205852,马林巴,音乐说明_Minmax,主奏乐器·流行,马林巴,marimba,,,0
+ZC-CJ-04039,1798205852,尼龙弦吉他,音乐说明_Minmax,主奏乐器·流行,尼龙弦吉他,nylon-string guitar,,,0
+ZC-CJ-04040,1798205852,电钢琴,音乐说明_Minmax,主奏乐器·流行,电钢琴,electric piano,,,0
+ZC-CJ-04041,1798205852,四拍底鼓,音乐说明_Minmax,节奏组·流行,四拍底鼓,four-on-the-floor kick,,,0
+ZC-CJ-04042,1798205852,半拍鼓组,音乐说明_Minmax,节奏组·流行,半拍鼓组,half-time groove kit,,,0
+ZC-CJ-04043,1798205852,雷鬼一三拍落地鼓,音乐说明_Minmax,节奏组·流行,雷鬼一三拍落地鼓,reggae one-drop drums,,,0
+ZC-CJ-04044,1798205852,爵士鼓组,音乐说明_Minmax,节奏组·流行,爵士鼓组,live drum kit,,,0
+ZC-CJ-04045,1798205852,808 低音与踩镲,音乐说明_Minmax,节奏组·流行,808 低音与踩镲,808 and hats,,,0
+ZC-CJ-04046,1798205852,侧链压缩底鼓,音乐说明_Minmax,节奏组·流行,侧链压缩底鼓,sidechained kick,,,0
+ZC-CJ-04047,1798205852,鼓机与真鼓叠录,音乐说明_Minmax,节奏组·流行,鼓机与真鼓叠录,drum machine layered with a live kit,,,0
+ZC-CJ-04048,1798205852,刷鼓,音乐说明_Minmax,节奏组·流行,刷鼓,brushed drums,,,0
+ZC-CJ-04049,1798205852,手鼓与康加,音乐说明_Minmax,节奏组·流行,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-04050,1798205852,拍手与和声打击,音乐说明_Minmax,节奏组·流行,拍手与和声打击,claps and vocal percussion,,,0
+ZC-CJ-04051,1798205852,无鼓，只有贝斯与拍手,音乐说明_Minmax,节奏组·流行,无鼓，只有贝斯与拍手,"no drums, bass and claps only",,,0
+ZC-CJ-04052,1798205852,古筝,音乐说明_Minmax,主奏乐器·地域,古筝,guzheng,,,0
+ZC-CJ-04053,1798205852,二胡,音乐说明_Minmax,主奏乐器·地域,二胡,erhu,,,0
+ZC-CJ-04054,1798205852,琵琶,音乐说明_Minmax,主奏乐器·地域,琵琶,pipa,,,0
+ZC-CJ-04055,1798205852,笛子,音乐说明_Minmax,主奏乐器·地域,笛子,dizi bamboo flute,,,0
+ZC-CJ-04056,1798205852,笙,音乐说明_Minmax,主奏乐器·地域,笙,sheng,,,0
+ZC-CJ-04057,1798205852,三味线,音乐说明_Minmax,主奏乐器·地域,三味线,shamisen,,,0
+ZC-CJ-04058,1798205852,尺八,音乐说明_Minmax,主奏乐器·地域,尺八,shakuhachi,,,0
+ZC-CJ-04059,1798205852,西塔琴,音乐说明_Minmax,主奏乐器·地域,西塔琴,sitar,,,0
+ZC-CJ-04060,1798205852,乌德琴,音乐说明_Minmax,主奏乐器·地域,乌德琴,oud,,,0
+ZC-CJ-04061,1798205852,卡林巴,音乐说明_Minmax,主奏乐器·地域,卡林巴,kalimba,,,0
+ZC-CJ-04062,1798205852,马头琴,音乐说明_Minmax,主奏乐器·地域,马头琴,morin khuur,,,0
+ZC-CJ-04063,1798205852,手碟,音乐说明_Minmax,主奏乐器·地域,手碟,handpan,,,0
+ZC-CJ-04064,1798205852,太鼓,音乐说明_Minmax,节奏组·地域,太鼓,taiko drums,,,0
+ZC-CJ-04065,1798205852,框鼓（Frame Drum）,音乐说明_Minmax,节奏组·地域,框鼓（Frame Drum）,frame drum,,,0
+ZC-CJ-04066,1798205852,手鼓与康加,音乐说明_Minmax,节奏组·地域,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-04067,1798205852,铃鼓与沙锤,音乐说明_Minmax,节奏组·地域,铃鼓与沙锤,tambourine and shakers,,,0
+ZC-CJ-04068,1798205852,拍板与木鱼,音乐说明_Minmax,节奏组·地域,拍板与木鱼,woodblock and clappers,,,0
+ZC-CJ-04069,1798205852,拍手与踏脚,音乐说明_Minmax,节奏组·地域,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-04070,1798205852,手碟低频共振,音乐说明_Minmax,节奏组·地域,手碟低频共振,handpan resonance,,,0
+ZC-CJ-04071,1798205852,无固定拍，自由速度,音乐说明_Minmax,节奏组·地域,无固定拍，自由速度,no fixed pulse,,,0
+ZC-CJ-04072,1798205852,指弹原声吉他,音乐说明_Minmax,主奏乐器·叙事,指弹原声吉他,fingerpicked acoustic guitar,,,0
+ZC-CJ-04073,1798205852,尼龙弦吉他,音乐说明_Minmax,主奏乐器·叙事,尼龙弦吉他,nylon-string guitar,,,0
+ZC-CJ-04074,1798205852,钢琴独奏,音乐说明_Minmax,主奏乐器·叙事,钢琴独奏,solo piano,,,0
+ZC-CJ-04075,1798205852,立式钢琴琶音,音乐说明_Minmax,主奏乐器·叙事,立式钢琴琶音,upright piano arpeggios,,,0
+ZC-CJ-04076,1798205852,罗德电钢琴,音乐说明_Minmax,主奏乐器·叙事,罗德电钢琴,Rhodes electric piano,,,0
+ZC-CJ-04077,1798205852,手风琴,音乐说明_Minmax,主奏乐器·叙事,手风琴,accordion,,,0
+ZC-CJ-04078,1798205852,大提琴,音乐说明_Minmax,主奏乐器·叙事,大提琴,cello,,,0
+ZC-CJ-04079,1798205852,小提琴独奏,音乐说明_Minmax,主奏乐器·叙事,小提琴独奏,solo violin,,,0
+ZC-CJ-04080,1798205852,竖琴,音乐说明_Minmax,主奏乐器·叙事,竖琴,harp,,,0
+ZC-CJ-04081,1798205852,口琴,音乐说明_Minmax,主奏乐器·叙事,口琴,harmonica,,,0
+ZC-CJ-04082,1798205852,环境合成器铺底,音乐说明_Minmax,主奏乐器·叙事,环境合成器铺底,ambient synth bed,,,0
+ZC-CJ-04083,1798205852,Lo-fi 采样循环,音乐说明_Minmax,主奏乐器·叙事,Lo-fi 采样循环,lo-fi sampled loop,,,0
+ZC-CJ-04084,1798205852,轻合成器琶音,音乐说明_Minmax,主奏乐器·叙事,轻合成器琶音,soft synth arpeggio,,,0
+ZC-CJ-04085,1798205852,无鼓，只有踏拍,音乐说明_Minmax,节奏组·叙事,无鼓，只有踏拍,"no drums, only a foot stomp",,,0
+ZC-CJ-04086,1798205852,刷鼓,音乐说明_Minmax,节奏组·叙事,刷鼓,brushed drums,,,0
+ZC-CJ-04087,1798205852,轻鼓组,音乐说明_Minmax,节奏组·叙事,轻鼓组,light kit,,,0
+ZC-CJ-04088,1798205852,低音提琴拨弦,音乐说明_Minmax,节奏组·叙事,低音提琴拨弦,plucked upright bass,,,0
+ZC-CJ-04089,1798205852,心跳般低频,音乐说明_Minmax,节奏组·叙事,心跳般低频,heartbeat sub,,,0
+ZC-CJ-04090,1798205852,鼓机轻拍,音乐说明_Minmax,节奏组·叙事,鼓机轻拍,soft drum machine,,,0
+ZC-CJ-04091,1798205852,手鼓与康加,音乐说明_Minmax,节奏组·叙事,手鼓与康加,hand percussion and congas,,,0
+ZC-CJ-04092,1798205852,拍手与踏脚,音乐说明_Minmax,节奏组·叙事,拍手与踏脚,claps and stomps,,,0
+ZC-CJ-04093,1798205852,无节奏，纯留白,音乐说明_Minmax,节奏组·叙事,无节奏，纯留白,"no pulse, space only",,,0
+ZC-CJ-04094,1798205852,男高音主唱,音乐说明_Minmax,人声配置,男高音主唱,male tenor lead,,,0
+ZC-CJ-04095,1798205852,男中音主唱,音乐说明_Minmax,人声配置,男中音主唱,male baritone lead,,,0
+ZC-CJ-04096,1798205852,女声主唱（明亮）,音乐说明_Minmax,人声配置,女声主唱（明亮）,bright female lead,,,0
+ZC-CJ-04097,1798205852,女声主唱（沙哑喉音）,音乐说明_Minmax,人声配置,女声主唱（沙哑喉音）,gritty throaty female lead,,,0
+ZC-CJ-04098,1798205852,男女对唱,音乐说明_Minmax,人声配置,男女对唱,male and female duet,,,0
+ZC-CJ-04099,1798205852,唱诗班和声,音乐说明_Minmax,人声配置,唱诗班和声,gospel choir backing,,,0
+ZC-CJ-04100,1798205852,多层叠录和声,音乐说明_Minmax,人声配置,多层叠录和声,layered stacked harmonies,,,0
+ZC-CJ-04101,1798205852,童声合唱,音乐说明_Minmax,人声配置,童声合唱,children's choir,,,0
+ZC-CJ-04102,1798205852,说唱 flow,音乐说明_Minmax,人声配置,说唱 flow,rap flow,,,0
+ZC-CJ-04103,1798205852,气声耳语式演唱,音乐说明_Minmax,人声配置,气声耳语式演唱,breathy whispered vocal,,,0
+ZC-CJ-04104,1798205852,念白朗诵,音乐说明_Minmax,人声配置,念白朗诵,spoken word narration,,,0
+ZC-CJ-04105,1798205852,无词吟唱（Oh／La）,音乐说明_Minmax,人声配置,无词吟唱（Oh／La）,wordless vocalizing,,,0
+ZC-CJ-04106,1798205852,嘶吼与清嗓交替,音乐说明_Minmax,人声配置,嘶吼与清嗓交替,screamed and clean vocals,,,0
+ZC-CJ-04107,1798205852,假声（Falsetto）,音乐说明_Minmax,人声配置,假声（Falsetto）,falsetto,,,0
+ZC-CJ-04108,1798205852,古典合唱团,音乐说明_Minmax,人声配置,古典合唱团,classical choir,,,0
+ZC-CJ-04109,1798205852,民族唱法,音乐说明_Minmax,人声配置,民族唱法,traditional ethnic vocal style,,,0
+ZC-CJ-04110,1798205852,双轨微差人声,音乐说明_Minmax,人声配置,双轨微差人声,double-tracked vocal with slight drift,,,0
+ZC-CJ-04111,1798205852,纯音乐，无主唱,音乐说明_Minmax,人声配置,纯音乐，无主唱,"instrumental, no lead vocal",,,0
+ZC-CJ-04112,1798205852,温暖怀旧,音乐说明_Minmax,情绪基调,温暖怀旧,warm and nostalgic,,,0
+ZC-CJ-04113,1798205852,倔强不服,音乐说明_Minmax,情绪基调,倔强不服,defiant,,,0
+ZC-CJ-04114,1798205852,脆弱而克制,音乐说明_Minmax,情绪基调,脆弱而克制,vulnerable and restrained,,,0
+ZC-CJ-04115,1798205852,明亮上扬,音乐说明_Minmax,情绪基调,明亮上扬,bright and uplifting,,,0
+ZC-CJ-04116,1798205852,冷峻疏离,音乐说明_Minmax,情绪基调,冷峻疏离,cold and detached,,,0
+ZC-CJ-04117,1798205852,狂喜,音乐说明_Minmax,情绪基调,狂喜,euphoric,,,0
+ZC-CJ-04118,1798205852,黑暗压迫,音乐说明_Minmax,情绪基调,黑暗压迫,dark and oppressive,,,0
+ZC-CJ-04119,1798205852,温柔私密,音乐说明_Minmax,情绪基调,温柔私密,tender and intimate,,,0
+ZC-CJ-04120,1798205852,庄严神圣,音乐说明_Minmax,情绪基调,庄严神圣,solemn and sacred,,,0
+ZC-CJ-04121,1798205852,戏谑荒诞,音乐说明_Minmax,情绪基调,戏谑荒诞,playful and absurd,,,0
+ZC-CJ-04122,1798205852,愤怒爆发,音乐说明_Minmax,情绪基调,愤怒爆发,furious,,,0
+ZC-CJ-04123,1798205852,忧郁自省,音乐说明_Minmax,情绪基调,忧郁自省,melancholic and introspective,,,0
+ZC-CJ-04124,1798205852,自由奔跑感,音乐说明_Minmax,情绪基调,自由奔跑感,freewheeling,,,0
+ZC-CJ-04125,1798205852,孤独空旷,音乐说明_Minmax,情绪基调,孤独空旷,lonely and vast,,,0
+ZC-CJ-04126,1798205852,紧张悬疑,音乐说明_Minmax,情绪基调,紧张悬疑,tense and suspenseful,,,0
+ZC-CJ-04127,1798205852,浪漫缠绵,音乐说明_Minmax,情绪基调,浪漫缠绵,romantic,,,0
+ZC-CJ-04128,1798205852,粗粝野蛮,音乐说明_Minmax,情绪基调,粗粝野蛮,raw and feral,,,0
+ZC-CJ-04129,1798205852,平静冥想,音乐说明_Minmax,情绪基调,平静冥想,calm and meditative,,,0
+ZC-CJ-04130,1798205852,自豪宣告,音乐说明_Minmax,情绪基调,自豪宣告,proud and declarative,,,0
+ZC-CJ-04131,1798205852,苦涩反讽,音乐说明_Minmax,情绪基调,苦涩反讽,bittersweet irony,,,0
+ZC-CJ-04132,1798205852,慢板 60 BPM，A 小调,音乐说明_Minmax,速度律动,慢板 60 BPM，A 小调,"60 BPM, A minor",,,0
+ZC-CJ-04133,1798205852,行板 74 BPM，D 小调,音乐说明_Minmax,速度律动,行板 74 BPM，D 小调,"74 BPM, D minor",,,0
+ZC-CJ-04134,1798205852,中板 88 BPM，C 大调,音乐说明_Minmax,速度律动,中板 88 BPM，C 大调,"88 BPM, C major",,,0
+ZC-CJ-04135,1798205852,中速 96 BPM，G 大调,音乐说明_Minmax,速度律动,中速 96 BPM，G 大调,"96 BPM, G major",,,0
+ZC-CJ-04136,1798205852,中快 108 BPM，F# 小调,音乐说明_Minmax,速度律动,中快 108 BPM，F# 小调,"108 BPM, F# minor",,,0
+ZC-CJ-04137,1798205852,快板 120 BPM，4/4,音乐说明_Minmax,速度律动,快板 120 BPM，4/4,"120 BPM, 4/4",,,0
+ZC-CJ-04138,1798205852,俱乐部 128 BPM，A 大调,音乐说明_Minmax,速度律动,俱乐部 128 BPM，A 大调,"128 BPM, A major",,,0
+ZC-CJ-04139,1798205852,高速 140 BPM，E 小调,音乐说明_Minmax,速度律动,高速 140 BPM，E 小调,"140 BPM, E minor",,,0
+ZC-CJ-04140,1798205852,朋克 168 BPM，E 大调,音乐说明_Minmax,速度律动,朋克 168 BPM，E 大调,"168 BPM, E major",,,0
+ZC-CJ-04141,1798205852,嘻哈 88 BPM，半拍律动,音乐说明_Minmax,速度律动,嘻哈 88 BPM，半拍律动,"88 BPM half-time, C minor",,,0
+ZC-CJ-04142,1798205852,摇摆 Swing，12/8,音乐说明_Minmax,速度律动,摇摆 Swing，12/8,"swing feel, 12/8",,,0
+ZC-CJ-04143,1798205852,Shuffle 12/8 布鲁斯,音乐说明_Minmax,速度律动,Shuffle 12/8 布鲁斯,12/8 shuffle blues,,,0
+ZC-CJ-04144,1798205852,无固定拍，自由速度,音乐说明_Minmax,速度律动,无固定拍，自由速度,"free tempo, no fixed pulse",,,0
+ZC-CJ-04145,1798205852,渐快（Accelerando）,音乐说明_Minmax,速度律动,渐快（Accelerando）,accelerando build,,,0
+ZC-CJ-04146,1798205852,切分 100 BPM，反拍重音,音乐说明_Minmax,速度律动,切分 100 BPM，反拍重音,"100 BPM, syncopated off-beats",,,0
+ZC-CJ-04147,1798205852,雷鬼 76 BPM，反拍,音乐说明_Minmax,速度律动,雷鬼 76 BPM，反拍,76 BPM reggae off-beat,,,0
+ZC-CJ-04148,1798205852,进行曲 120 BPM，正步,音乐说明_Minmax,速度律动,进行曲 120 BPM，正步,120 BPM march cadence,,,0
+ZC-CJ-04149,1798205852,华尔兹 3/4，90 BPM,音乐说明_Minmax,速度律动,华尔兹 3/4，90 BPM,"waltz in 3/4, 90 BPM",,,0
+ZC-CJ-04150,1798205852,半速副歌（Half-time）,音乐说明_Minmax,速度律动,半速副歌（Half-time）,half-time chorus,,,0
+ZC-CJ-04151,1798205852,Trap 140 BPM，双倍踩镲,音乐说明_Minmax,速度律动,Trap 140 BPM，双倍踩镲,"140 BPM trap, double-time hats",,,0
+ZC-CJ-04152,1798205852,Lo-fi 82 BPM，C 大调,音乐说明_Minmax,速度律动,Lo-fi 82 BPM，C 大调,"82 BPM lo-fi, C major",,,0
+ZC-CJ-04153,1798205852,Boom-Bap 92 BPM，F 小调,音乐说明_Minmax,速度律动,Boom-Bap 92 BPM，F 小调,"92 BPM boom-bap, F minor",,,0
+ZC-CJ-04154,1798205852,标准流行（主歌-副歌-桥段-终副歌-尾奏）,音乐说明_Minmax,歌曲结构,标准流行（主歌-副歌-桥段-终副歌-尾奏）,"standard pop form: verse, chorus, bridge, final chorus, outro",,,0
+ZC-CJ-04155,1798205852,短前奏快副歌，八秒进副歌,音乐说明_Minmax,歌曲结构,短前奏快副歌，八秒进副歌,short intro into a chorus within eight seconds,,,0
+ZC-CJ-04156,1798205852,圣歌式，副歌反复升调,音乐说明_Minmax,歌曲结构,圣歌式，副歌反复升调,anthem form with repeated key-lift choruses,,,0
+ZC-CJ-04157,1798205852,渐进堆叠，人声前留六十秒器乐,音乐说明_Minmax,歌曲结构,渐进堆叠，人声前留六十秒器乐,slow build with a sixty-second instrumental opening,,,0
+ZC-CJ-04158,1798205852,A/B 两段式循环,音乐说明_Minmax,歌曲结构,A/B 两段式循环,A/B loop form,,,0
+ZC-CJ-04159,1798205852,主歌主导叙事，副歌短,音乐说明_Minmax,歌曲结构,主歌主导叙事，副歌短,verse-driven storytelling with short choruses,,,0
+ZC-CJ-04160,1798205852,电子 build-drop，两段 drop,音乐说明_Minmax,歌曲结构,电子 build-drop，两段 drop,EDM build and two drops,,,0
+ZC-CJ-04161,1798205852,套曲式，八分钟长曲,音乐说明_Minmax,歌曲结构,套曲式，八分钟长曲,extended long-form suite for an eight-minute track,,,0
+ZC-CJ-04162,1798205852,十二小节布鲁斯循环,音乐说明_Minmax,歌曲结构,十二小节布鲁斯循环,twelve-bar blues cycle,,,0
+ZC-CJ-04163,1798205852,念白与歌唱交替,音乐说明_Minmax,歌曲结构,念白与歌唱交替,spoken and sung alternation,,,0
+ZC-CJ-04164,1798205852,器乐主导，含长独奏段,音乐说明_Minmax,歌曲结构,器乐主导，含长独奏段,instrument-led form with a long solo section,,,0
+ZC-CJ-04165,1798205852,突然结束，无淡出,音乐说明_Minmax,歌曲结构,突然结束，无淡出,abrupt ending with no fade,,,0
+ZC-CJ-04166,1798205852,模拟磁带暖染,音乐说明_Minmax,制作质感,模拟磁带暖染,warm analog tape saturation,,,0
+ZC-CJ-04167,1798205852,80 年代门限混响与鼓机,音乐说明_Minmax,制作质感,80 年代门限混响与鼓机,80s gated reverb and drum machines,,,0
+ZC-CJ-04168,1798205852,低保真颗粒（Lo-fi）,音乐说明_Minmax,制作质感,低保真颗粒（Lo-fi）,lo-fi grit and wow,,,0
+ZC-CJ-04169,1798205852,干净现代数字混音,音乐说明_Minmax,制作质感,干净现代数字混音,clean modern digital mix,,,0
+ZC-CJ-04170,1798205852,现场感，房间麦与串音,音乐说明_Minmax,制作质感,现场感，房间麦与串音,live-room bleed and mic feel,,,0
+ZC-CJ-04171,1798205852,厚重失真墙,音乐说明_Minmax,制作质感,厚重失真墙,thick wall of distortion,,,0
+ZC-CJ-04172,1798205852,极简留白,音乐说明_Minmax,制作质感,极简留白,minimal with lots of space,,,0
+ZC-CJ-04173,1798205852,宽阔立体声与长混响,音乐说明_Minmax,制作质感,宽阔立体声与长混响,wide stereo field with long reverbs,,,0
+ZC-CJ-04174,1798205852,俱乐部低频，Sub 强化,音乐说明_Minmax,制作质感,俱乐部低频，Sub 强化,club-ready sub-heavy low end,,,0
+ZC-CJ-04175,1798205852,复古黑胶噪底,音乐说明_Minmax,制作质感,复古黑胶噪底,vinyl crackle and hiss,,,0
+ZC-CJ-04176,1798205852,电影感管弦混音,音乐说明_Minmax,制作质感,电影感管弦混音,cinematic orchestral mix,,,0
+ZC-CJ-04177,1798205852,贴身近麦人声,音乐说明_Minmax,制作质感,贴身近麦人声,intimate close-mic vocal,,,0
+ZC-CJ-04178,1798205852,工业机械采样,音乐说明_Minmax,制作质感,工业机械采样,industrial mechanical samples,,,0
+ZC-CJ-04179,1798205852,单声道复古（Mono）,音乐说明_Minmax,制作质感,单声道复古（Mono）,mono vintage character,,,0
+ZC-CJ-04180,1798205852,中文（普通话）,音乐说明_Minmax,演唱语言,中文（普通话）,Mandarin Chinese,,,0
+ZC-CJ-04181,1798205852,英文,音乐说明_Minmax,演唱语言,英文,English,,,0
+ZC-CJ-04182,1798205852,粤语,音乐说明_Minmax,演唱语言,粤语,Cantonese,,,0
+ZC-CJ-04183,1798205852,日文,音乐说明_Minmax,演唱语言,日文,Japanese,,,0
+ZC-CJ-04184,1798205852,韩文,音乐说明_Minmax,演唱语言,韩文,Korean,,,0
+ZC-CJ-04185,1798205852,西班牙文,音乐说明_Minmax,演唱语言,西班牙文,Spanish,,,0
+ZC-CJ-04186,1798205852,多语言混唱,音乐说明_Minmax,演唱语言,多语言混唱,mixed languages,,,0
+ZC-CJ-04187,1798205852,无词吟唱（不涉及语言）,音乐说明_Minmax,演唱语言,无词吟唱（不涉及语言）,wordless vocalizing,,,0
+ZC-CJ-04188,1798205852,落日余晖里的倔强,音乐说明_Minmax,歌词主题,落日余晖里的倔强,stubbornness in the afterglow,,,0
+ZC-CJ-04189,1798205852,被规训城市里的一次越界,音乐说明_Minmax,歌词主题,被规训城市里的一次越界,breaking out of a systemized city,,,0
+ZC-CJ-04190,1798205852,凌晨四点的空街,音乐说明_Minmax,歌词主题,凌晨四点的空街,empty streets at four in the morning,,,0
+ZC-CJ-04191,1798205852,写给十年前自己的信,音乐说明_Minmax,歌词主题,写给十年前自己的信,a letter to yourself ten years ago,,,0
+ZC-CJ-04192,1798205852,一段没说出口的告别,音乐说明_Minmax,歌词主题,一段没说出口的告别,an unsaid goodbye,,,0
+ZC-CJ-04193,1798205852,小城车站的分别,音乐说明_Minmax,歌词主题,小城车站的分别,parting at a small-town station,,,0
+ZC-CJ-04194,1798205852,雨夜里的长跑,音乐说明_Minmax,歌词主题,雨夜里的长跑,a long run on a rainy night,,,0
+ZC-CJ-04195,1798205852,山野与归途,音乐说明_Minmax,歌词主题,山野与归途,mountains and the road home,,,0
+ZC-CJ-04196,1798205852,节庆与人群的狂欢,音乐说明_Minmax,歌词主题,节庆与人群的狂欢,festival crowds and celebration,,,0
+ZC-CJ-04197,1798205852,失去与重建,音乐说明_Minmax,歌词主题,失去与重建,loss and rebuilding,,,0
+ZC-CJ-04198,1798205852,对庸常生活的反讽,音乐说明_Minmax,歌词主题,对庸常生活的反讽,irony about ordinary life,,,0
+ZC-CJ-04199,1798205852,远方与出走,音乐说明_Minmax,歌词主题,远方与出走,distance and leaving,,,0
+ZC-CJ-04200,1798205852,江湖与侠义,音乐说明_Minmax,歌词主题,江湖与侠义,"rivers and lakes, chivalry",,,0
+ZC-CJ-04201,1798205852,雨夜独处,音乐说明_Minmax,歌词主题,雨夜独处,alone on a rainy night,,,0
