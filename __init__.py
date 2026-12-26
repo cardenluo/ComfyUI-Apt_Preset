@@ -687,6 +687,7 @@ NODE_CLASS_MAPPINGS= {
 "flow_AutoShutdown": flow_AutoShutdown,   
 "flow_tensor_Unify":flow_tensor_Unify, 
 "flow_ChangeDetector":flow_ChangeDetector,
+"flow_team_control":flow_team_control,
 
 #----------------------外部导入节点-register-----------------------
 

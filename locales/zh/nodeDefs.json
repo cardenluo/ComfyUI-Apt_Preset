@@ -11335,6 +11335,15 @@
 },
 
   
+"flow_team_control": {
+    "display_name": "flow_组控制器",
+    "inputs": {
+        "group_names": {
+            "name": "组名称"
+        }
+    }
+},
+
 "flow_ChangeDetector": {
     "display_name": "flow_变化检测器",
     "inputs": {

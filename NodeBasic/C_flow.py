@@ -4426,6 +4426,31 @@ class flow_ChangeDetector:
 #endregion---------------loop team-------------
 
 
+class flow_team_control:
+    @classmethod
+    def INPUT_TYPES(s):
+        return {
+            "required": {
+                "group_names": ("STRING", {
+                    "default": "",
+                    "multiline": True,
+                    "label": "组名称",
+                    "placeholder": "每行输入一个组名，匹配画布中的组后显示开关",
+                }),
+            }
+        }
+
+    RETURN_TYPES = ()
+    OUTPUT_NODE = True
+    FUNCTION = "control"
+    CATEGORY = "Apt_Preset/flow"
+    DESCRIPTION = "输入组名称，匹配画布中的组后生成 Enable 开关；关闭时 bypass 该组内的节点。"
+
+    def control(self, group_names):
+        return ()
+
+
+
 
 
 
