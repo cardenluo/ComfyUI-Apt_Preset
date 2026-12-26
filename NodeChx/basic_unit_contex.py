@@ -53,6 +53,13 @@ def _uc_conditioning_is_empty(conditioning):
     return True
 
 
+def _uc_empty_audio_latent(conditioning, batch_size):
+    audio_codes = conditioning[0][1].get("audio_codes") if conditioning else None
+    if audio_codes is None:
+        raise ValueError("UC_ksampler needs ACE Music Flash conditioning with audio_codes to create the fallback audio latent")
+    return {"samples": torch.zeros((batch_size, 128, audio_codes.shape[-1]), dtype=torch.float32), "type": "audio", "sample_rate": 48000}
+
+
 def _uc_crop_spatial(value, axis, start, end):
     if not torch.is_tensor(value) or value.ndim != 4:
         return value
@@ -407,14 +414,17 @@ class UC_ksampler:
                 batch_size = 1
                 width = 1024
                 height = 1024
-            if ratio_selected not in ("None", "customer_WxH", self.custom_ratio):
-                width = self.ratio_dict[ratio_selected]["width"]
-                height = self.ratio_dict[ratio_selected]["height"]
-            width = max(int(width / 8) * 8, 64)
-            height = max(int(height / 8) * 8, 64)
-            black_tensor = pil2tensor(Image.new("RGB", (width, height), color=(0, 0, 0)))
-            latent = VAEEncode().encode(vae, black_tensor)[0]
-            latent["samples"] = comfy.utils.repeat_to_batch_size(latent["samples"], batch_size)
+            if isinstance(vae.first_stage_model, AceMusicFlashDecoder):
+                latent = _uc_empty_audio_latent(positive, batch_size)
+            else:
+                if ratio_selected not in ("None", "customer_WxH", self.custom_ratio):
+                    width = self.ratio_dict[ratio_selected]["width"]
+                    height = self.ratio_dict[ratio_selected]["height"]
+                width = max(int(width / 8) * 8, 64)
+                height = max(int(height / 8) * 8, 64)
+                black_tensor = pil2tensor(Image.new("RGB", (width, height), color=(0, 0, 0)))
+                latent = VAEEncode().encode(vae, black_tensor)[0]
+                latent["samples"] = comfy.utils.repeat_to_batch_size(latent["samples"], batch_size)
 
         if latent_mask is None:
             latent_mask = context.get("mask")
@@ -579,14 +589,17 @@ class UC_ksampler_custom:
                 batch_size = 1
                 width = 512
                 height = 512
-            if ratio_selected not in ("None", "customer_WxH", self.custom_ratio):
-                width = self.ratio_dict[ratio_selected]["width"]
-                height = self.ratio_dict[ratio_selected]["height"]
-            width = max(int(width / 8) * 8, 64)
-            height = max(int(height / 8) * 8, 64)
-            black_tensor = pil2tensor(Image.new("RGB", (width, height), color=(0, 0, 0)))
-            latent = VAEEncode().encode(vae, black_tensor)[0]
-            latent["samples"] = comfy.utils.repeat_to_batch_size(latent["samples"], batch_size)
+            if isinstance(vae.first_stage_model, AceMusicFlashDecoder):
+                latent = _uc_empty_audio_latent(positive, batch_size)
+            else:
+                if ratio_selected not in ("None", "customer_WxH", self.custom_ratio):
+                    width = self.ratio_dict[ratio_selected]["width"]
+                    height = self.ratio_dict[ratio_selected]["height"]
+                width = max(int(width / 8) * 8, 64)
+                height = max(int(height / 8) * 8, 64)
+                black_tensor = pil2tensor(Image.new("RGB", (width, height), color=(0, 0, 0)))
+                latent = VAEEncode().encode(vae, black_tensor)[0]
+                latent["samples"] = comfy.utils.repeat_to_batch_size(latent["samples"], batch_size)
 
         positive = _apt_second_pass_positive(positive, context_latent, latent)
 
