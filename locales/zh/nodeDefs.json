@@ -4148,6 +4148,32 @@
       }
     }
   },
+  "pipe_pack": {
+    "display_name": "pipe_打包",
+    "inputs": {
+      "PipeAny": {
+        "name": "PipeAny"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "PipeAny"
+      }
+    }
+  },
+  "pipe_unpack": {
+    "display_name": "pipe_解包",
+    "inputs": {
+      "PipeAny": {
+        "name": "PipeAny"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "PipeAny"
+      }
+    }
+  },
   "unpack_box2": {
     "display_name": "unpack_边界框解包",
     "inputs": {

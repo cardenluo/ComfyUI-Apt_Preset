@@ -294,6 +294,8 @@ NODE_CLASS_MAPPINGS= {
 "CN_preset1_Unpack": Unpack_CN,
 "photoshop_preset_pack": photoshop_preset,
 "photoshop_preset_Unpack": Unpack_photoshop,
+"pipe_pack": pipe_pack,
+"pipe_unpack": pipe_unpack,
 "unpack_box2": unpack_box2,
 
 
