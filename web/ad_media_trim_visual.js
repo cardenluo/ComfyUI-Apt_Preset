@@ -28,9 +28,9 @@ async function resolveMedia(path) {
 }
 
 function formatSec(sec) {
-  const v = Math.max(0, Number(sec || 0));
-  const m = Math.floor(v / 60);
-  const s = (v % 60).toFixed(2).padStart(5, "0");
+  const centiseconds = Math.round(Math.max(0, Number(sec || 0)) * 100);
+  const m = Math.floor(centiseconds / 6000);
+  const s = ((centiseconds % 6000) / 100).toFixed(2).padStart(5, "0");
   return `${String(m).padStart(2, "0")}:${s}`;
 }
 
